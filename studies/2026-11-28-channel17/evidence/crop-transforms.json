@@ -1,0 +1,41 @@
+[
+  {
+    "source": "frames/frame_011.jpg",
+    "box_xyxy": [
+      100,
+      1030,
+      370,
+      1230
+    ],
+    "rotation_degrees": 180,
+    "resize_factor": 3,
+    "output": "details/frame_011-label.jpg",
+    "ai_enhancement": false
+  },
+  {
+    "source": "frames/frame_026.jpg",
+    "box_xyxy": [
+      270,
+      345,
+      495,
+      490
+    ],
+    "rotation_degrees": 180,
+    "resize_factor": 3,
+    "output": "details/frame_026-label.jpg",
+    "ai_enhancement": false
+  },
+  {
+    "source": "originals/5213442487886753113.jpg",
+    "box_xyxy": [
+      75,
+      950,
+      285,
+      1090
+    ],
+    "rotation_degrees": 180,
+    "resize_factor": 3,
+    "output": "details/photo2-label.jpg",
+    "ai_enhancement": false
+  }
+]

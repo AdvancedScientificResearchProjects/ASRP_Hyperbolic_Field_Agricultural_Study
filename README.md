@@ -1,5 +1,8 @@
 **English | [Русский](README.ru.md)**
 
+> **New · 2026-11-28:** [Valeria's seedlings: CH17, crystals and coils (RU report)](studies/2026-11-28-channel17/README.md) · [27-frame storyboard](studies/2026-11-28-channel17/GALLERY.md) · [Published article review (RU)](studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md) · [Research log](studies/README.md).
+> Preliminary observation, not evidence of efficacy; hierarchy review partially blocked by provider authentication. The new 2 photos and 1 video are separate from the historical 23 photos below.
+
 <div align="center">
 
 <img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="Hyperbolic field on plants: a grid of the 13 planned trial groups, every cell empty, reading 0 of 13 groups with data; title; three figures: 13 groups with 13 empty, 23 pilot photos, 10 runs on one frame (generated illustration)">

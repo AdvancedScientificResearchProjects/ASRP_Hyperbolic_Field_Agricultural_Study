@@ -1,0 +1,227 @@
+{
+  "lead_agent": "GLOBAL_ORCHESTRATOR",
+  "domain_orchestrator": null,
+  "domain_agents": [
+    "RESEARCH_METHODOLOGIST",
+    "EVIDENCE_REVIEWER"
+  ],
+  "engineering_agents": [
+    "CLINICAL_DATA_ENGINEER",
+    "NEURAL_ML_ENGINEER",
+    "DEVELOPER_EXPERIENCE_SPECIALIST"
+  ],
+  "optional_support_team": [
+    "CREATIVE_ART_DIRECTOR",
+    "BRAND_DESIGNER",
+    "TYPOGRAPHER",
+    "SCRIPTWRITER_STORYBOARD_ARTIST",
+    "PRESENTATION_DESIGNER",
+    "MOTION_DESIGNER",
+    "HARD_SURFACE_3D_MODELER",
+    "CONCEPT_ARTIST_INDUSTRIAL_DESIGNER",
+    "CINEMATOGRAPHER_3D_LIGHTING",
+    "VIDEO_EDITOR",
+    "COLORIST",
+    "SOUND_DESIGNER",
+    "VISUAL_DESIGN_REVIEWER",
+    "SOLID_MODELLING_ASSEMBLY_ENGINEER",
+    "PHOTOREALISTIC_ENGINEERING_VISUALIZATION_ENGINEER",
+    "COLOR_SCIENTIST",
+    "AUDIO_ENGINEER"
+  ],
+  "research_agents": [
+    "EVIDENCE_REVIEWER",
+    "STATISTICIAN",
+    "RESEARCH_METHODOLOGIST"
+  ],
+  "review_agents": [
+    "EVIDENCE_REVIEWER",
+    "TOOL_INTEGRATION_REVIEWER",
+    "RED_TEAM_AGENT",
+    "MEDICAL_SAFETY_REVIEWER"
+  ],
+  "minimal_team": [
+    "RESEARCH_METHODOLOGIST",
+    "EVIDENCE_REVIEWER",
+    "TOOL_INTEGRATION_REVIEWER"
+  ],
+  "missing_expertise": [
+    {
+      "name": "CREATIVE_ART_DIRECTOR",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'brief' (design.art_direction, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "BRAND_DESIGNER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'brand' (design.brand, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "TYPOGRAPHER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'typography' (design.typography, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "SCRIPTWRITER_STORYBOARD_ARTIST",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'script' (design.storyboard, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "PRESENTATION_DESIGNER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'slides' (design.presentation, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "MOTION_DESIGNER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'motion' (design.motion, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "HARD_SURFACE_3D_MODELER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'model' (model.hard_surface, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "CONCEPT_ARTIST_INDUSTRIAL_DESIGNER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'concept' (design.concept, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "CINEMATOGRAPHER_3D_LIGHTING",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'lighting' (render.lighting, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "VIDEO_EDITOR",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'edit' (video.edit, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "COLORIST",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'grade' (video.grade, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "SOUND_DESIGNER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'sound' (audio.sound_design, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "VISUAL_DESIGN_REVIEWER",
+      "level": "L3_SPECIALTY",
+      "reason": "owns stage 'review' (design.review, IMPLEMENTED) of design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "SOLID_MODELLING_ASSEMBLY_ENGINEER",
+      "level": "L2_DISCIPLINE",
+      "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "PHOTOREALISTIC_ENGINEERING_VISUALIZATION_ENGINEER",
+      "level": "L2_DISCIPLINE",
+      "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "COLOR_SCIENTIST",
+      "level": "L2_DISCIPLINE",
+      "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "AUDIO_ENGINEER",
+      "level": "L2_DISCIPLINE",
+      "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+      "represented": true,
+      "selected": false
+    }
+  ],
+  "failure_mode_specialists": [
+    {
+      "failure_mode": "calibration_error",
+      "reason": "physical laboratory measurement is required",
+      "suggested_agents": [
+        "METROLOGIST",
+        "CALIBRATION_ENGINEER",
+        "MEASUREMENT_UNCERTAINTY_SPECIALIST"
+      ],
+      "requires_measurement": true
+    },
+    {
+      "failure_mode": "sensor_failure",
+      "reason": "instrument and sampling chain must be checked",
+      "suggested_agents": [
+        "SENSOR_SYSTEMS_ENGINEER",
+        "INSTRUMENT_FAILURE_SPECIALIST"
+      ],
+      "requires_measurement": true
+    }
+  ],
+  "unknown_unknown_question": "Which unknown expertise could materially affect this problem but is currently absent from the selected team?",
+  "discovery_status": "GAPS_FOUND",
+  "analysis": {
+    "repository": "/mnt/transcend/ASRP/GitHub/ASRP_Hyperbolic_Field_Agricultural_Study",
+    "file_count": 216,
+    "languages": {
+      "other": 148,
+      "markdown": 37,
+      "json": 10,
+      "python": 21
+    },
+    "signals": [
+      "CLINICAL",
+      "MEDICAL",
+      "PYTORCH",
+      "REACT",
+      "SECURITY"
+    ],
+    "dependency_files": [
+      "scripts/llm_analysis/requirements.txt"
+    ],
+    "has_tests": true,
+    "has_readme": true,
+    "analysis": "deterministic filename/text signal scan; no source code execution",
+    "scan_truncated": false,
+    "scan_file_cap": 20000
+  },
+  "task": "Seedling morphology visual phenotyping and controlled experimental design",
+  "sparse_routing": true,
+  "escalation": [
+    "low confidence",
+    "high disagreement",
+    "missing data",
+    "dangerous domain",
+    "unsupported conclusion"
+  ],
+  "execution_policy": "Use deterministic software first; record trace; require review before clinical decisions."
+}

@@ -1,0 +1,268 @@
+{
+  "proposal": {
+    "proposal_id": "NEW_AGENT_PROPOSAL_PLANT_VISUAL_PHENOTYPING_SPECIALIST",
+    "status": "NEW_AGENT_PROPOSAL",
+    "lifecycle": "COLD",
+    "candidate": {
+      "name": "PLANT_VISUAL_PHENOTYPING_SPECIALIST",
+      "reason": "Capability discovered during task-driven unknown-unknown review.",
+      "scope": "Narrow scope requires domain research before implementation.",
+      "parent_specialty": "UNKNOWN",
+      "unique_capabilities": [],
+      "tools": [],
+      "datasets": [],
+      "models": [],
+      "knowledge_sources": [],
+      "overlap": "NOT ASSESSED",
+      "expected_value": "NOT ASSESSED"
+    },
+    "worthiness": {
+      "candidate": "PLANT_VISUAL_PHENOTYPING_SPECIALIST",
+      "dimensions": {
+        "relevance": 0.0,
+        "uniqueness": 0.0,
+        "tool_availability": 0.0,
+        "knowledge_uniqueness": 0.0,
+        "future_use": 0.0,
+        "cross_project_usefulness": 0.0,
+        "executionability": 0.0
+      },
+      "score": 0,
+      "decision": "DO_NOT_INSTANTIATE",
+      "evidence_required": [
+        "specialty justification",
+        "scope and overlap analysis",
+        "tool/dataset/model/source evidence",
+        "execution fixture",
+        "independent review"
+      ]
+    },
+    "discovery": {
+      "status": "GAPS_FOUND",
+      "unknown_unknown_question": "Which unknown expertise could materially affect this problem but is currently absent from the selected team?",
+      "team_template": "design_media_studio.v1",
+      "orchestrator": "CREATIVE_ART_DIRECTOR",
+      "missing_expertise": [
+        {
+          "name": "DICOM_METADATA_SPECIALIST",
+          "level": "L6_METHOD_SPECIALIST",
+          "reason": "metadata integrity",
+          "represented": false,
+          "selected": false,
+          "lifecycle": "COLD",
+          "next_action": "create NEW_AGENT_PROPOSAL, research tools/sources, review before promotion"
+        },
+        {
+          "name": "IMAGE_REGISTRATION_SPECIALIST",
+          "level": "L6_METHOD_SPECIALIST",
+          "reason": "spatial transform validation",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "MEDICAL_IMAGE_QA_SPECIALIST",
+          "level": "L8_FAILURE_MODE_SPECIALIST",
+          "reason": "image artifacts and protocol failures",
+          "represented": false,
+          "selected": false,
+          "lifecycle": "COLD",
+          "next_action": "create NEW_AGENT_PROPOSAL, research tools/sources, review before promotion"
+        },
+        {
+          "name": "CREATIVE_ART_DIRECTOR",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'brief' (design.art_direction, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "BRAND_DESIGNER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'brand' (design.brand, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "TYPOGRAPHER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'typography' (design.typography, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "SCRIPTWRITER_STORYBOARD_ARTIST",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'script' (design.storyboard, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "PRESENTATION_DESIGNER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'slides' (design.presentation, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "MOTION_DESIGNER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'motion' (design.motion, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "HARD_SURFACE_3D_MODELER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'model' (model.hard_surface, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "CONCEPT_ARTIST_INDUSTRIAL_DESIGNER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'concept' (design.concept, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "CINEMATOGRAPHER_3D_LIGHTING",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'lighting' (render.lighting, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "VIDEO_EDITOR",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'edit' (video.edit, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "COLORIST",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'grade' (video.grade, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "SOUND_DESIGNER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'sound' (audio.sound_design, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "VISUAL_DESIGN_REVIEWER",
+          "level": "L3_SPECIALTY",
+          "reason": "owns stage 'review' (design.review, IMPLEMENTED) of design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "SOLID_MODELLING_ASSEMBLY_ENGINEER",
+          "level": "L2_DISCIPLINE",
+          "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "PHOTOREALISTIC_ENGINEERING_VISUALIZATION_ENGINEER",
+          "level": "L2_DISCIPLINE",
+          "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "COLOR_SCIENTIST",
+          "level": "L2_DISCIPLINE",
+          "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        },
+        {
+          "name": "AUDIO_ENGINEER",
+          "level": "L2_DISCIPLINE",
+          "reason": "team lead / consultant or reviewer in design_media_studio.v1",
+          "represented": true,
+          "selected": false
+        }
+      ],
+      "failure_mode_specialists": [
+        {
+          "failure_mode": "environmental_interference",
+          "reason": "measurement anomaly may be external to physiology",
+          "suggested_agents": [
+            "ENVIRONMENTAL_SCIENTIST",
+            "INDOOR_ENVIRONMENT_SPECIALIST",
+            "EMC_SPECIALIST"
+          ],
+          "requires_measurement": false
+        },
+        {
+          "failure_mode": "sampling_error",
+          "reason": "signal chain may create digital artifact",
+          "suggested_agents": [
+            "SAMPLING_THEORY_SPECIALIST",
+            "ALIASING_SPECIALIST",
+            "TIME_SERIES_STATISTICIAN",
+            "ADC_SPECIALIST"
+          ],
+          "requires_measurement": false
+        },
+        {
+          "failure_mode": "calibration_error",
+          "reason": "physical laboratory measurement is required",
+          "suggested_agents": [
+            "METROLOGIST",
+            "CALIBRATION_ENGINEER",
+            "MEASUREMENT_UNCERTAINTY_SPECIALIST"
+          ],
+          "requires_measurement": true
+        },
+        {
+          "failure_mode": "sensor_failure",
+          "reason": "instrument and sampling chain must be checked",
+          "suggested_agents": [
+            "SENSOR_SYSTEMS_ENGINEER",
+            "INSTRUMENT_FAILURE_SPECIALIST"
+          ],
+          "requires_measurement": true
+        },
+        {
+          "failure_mode": "protocol_error",
+          "reason": "metadata/protocol mismatch can alter interpretation",
+          "suggested_agents": [
+            "DEVICE_PROTOCOL_SPECIALIST",
+            "PROTOCOL_ENGINEER"
+          ],
+          "requires_measurement": false
+        },
+        {
+          "failure_mode": "software_error",
+          "reason": "conversion and registration need verification",
+          "suggested_agents": [
+            "SOFTWARE_TESTING_SPECIALIST",
+            "DATA_VALIDATION_SPECIALIST"
+          ],
+          "requires_measurement": false
+        }
+      ],
+      "not_implemented_stages": [],
+      "requires_domain_research": true
+    },
+    "approval_required": true,
+    "required_before_promotion": [
+      "specialty justification",
+      "overlap analysis",
+      "tool/source/model evidence",
+      "execution fixture",
+      "integration test",
+      "independent domain review",
+      "red-team report",
+      "license/security review"
+    ],
+    "asrp_attribution": "Created and architected for ASRP by CEO & Founder Denis Banchenko."
+  },
+  "path": "/mnt/transcend/ASRP/GitHub/ASRP_Agents_Hierarchy/.state/agent-proposals/new_agent_proposal_plant_visual_phenotyping_specialist.json"
+}

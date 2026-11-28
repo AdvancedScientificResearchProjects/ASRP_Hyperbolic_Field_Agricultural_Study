@@ -1,0 +1,27 @@
+{
+ "action": "command.run",
+ "owner": "EEG_SPECIALIST",
+ "orchestrator": "NEUROSCIENCE_BCI_ORCHESTRATOR",
+ "consult": [],
+ "reviewer": "peer of the executor",
+ "params": {},
+ "title": {
+  "ru": "Welch band power and 95% spectral edge frequency",
+  "en": "Welch band power and 95% spectral edge frequency"
+ },
+ "routing_score": 8.4835,
+ "alternatives": [
+  {
+   "agent": "AURA_PHENOMENOLOGY",
+   "score": 8.2815
+  },
+  {
+   "agent": "PHENOTYPING_SPECIALIST",
+   "score": 8.2091
+  },
+  {
+   "agent": "BIOSIGNAL_VISUALIZATION_SPECIALIST",
+   "score": 7.9854
+  }
+ ]
+}

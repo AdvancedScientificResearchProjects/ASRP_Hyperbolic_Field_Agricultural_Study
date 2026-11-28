@@ -1,0 +1,41 @@
+{
+  "schema": "local.media-processing.v1",
+  "not_a_hierarchy_receipt": true,
+  "created_utc": "2026-11-28T22:50:54.642417+00:00",
+  "script_sha256": "c055e2aed78b2d34c860a12515108e032d03bdf57db97f7d9317334c24dd0535",
+  "tools": {
+    "ffmpeg": "ffmpeg version n9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "Pillow": "13.0.0",
+    "numpy": "2.5.1"
+  },
+  "originals": [
+    {
+      "path": "originals/-1995808606098125509.mp4",
+      "bytes": 5163763,
+      "sha256": "7d7b73187778ec83fc9e58e941beeb266b52a03e3ea6bd22875d18486442c558"
+    },
+    {
+      "path": "originals/5213442487886753112.jpg",
+      "bytes": 41372,
+      "sha256": "b7c2f1fa6696fb1b3aabf75704ff80fd1ca8922ff2a4a03276d39f800419cd6a",
+      "width": 589,
+      "height": 1280,
+      "exif_present": false
+    },
+    {
+      "path": "originals/5213442487886753113.jpg",
+      "bytes": 49812,
+      "sha256": "e0d5a12165c75177b5f1ed6e6275653142600c4b828a4285dd96c72588828a2d",
+      "width": 589,
+      "height": 1280,
+      "exif_present": false
+    }
+  ],
+  "frame_count": 27,
+  "sampling": "original n=0,15,...,390; t=n/30 seconds",
+  "limitations": [
+    "No biological effect measurement",
+    "No independent agent review",
+    "Audio preserved, not transcribed"
+  ]
+}

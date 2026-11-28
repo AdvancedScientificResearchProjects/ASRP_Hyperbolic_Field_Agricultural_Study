@@ -1,0 +1,9 @@
+test_frames (test_channel17.Channel17Test.test_frames) ... ok
+test_local_links (test_channel17.Channel17Test.test_local_links) ... ok
+test_originals (test_channel17.Channel17Test.test_originals) ... ok
+test_provider_failure_not_hidden (test_channel17.Channel17Test.test_provider_failure_not_hidden) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.096s
+
+OK

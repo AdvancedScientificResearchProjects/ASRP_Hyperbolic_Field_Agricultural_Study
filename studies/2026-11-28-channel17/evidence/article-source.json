@@ -1,0 +1,15 @@
+{
+  "retrieved_date": "2026-11-28",
+  "api_url": "https://asrp.science/rest/public/documents/fc1c4fbd-045d-453b-8ed9-92f081d10884",
+  "title": {
+    "en": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)",
+    "ru": "Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Объединённый отчёт по трём экспериментальным исследованиям)"
+  },
+  "doi_in_pdf": "10.66082/asrp-2026-003",
+  "publishDate": "2026-07-19T19:32:10.939Z",
+  "pdf_url": "https://asrp.science/storage/researches/fc1c4fbd-045d-453b-8ed9-92f081d10884/5WWuI-XtOB2pXORPtBJTS.pdf",
+  "pdf_sha256": "33687db9a296c12e5f357ee804c2de86dfa74ccc5eb2dd4523ee04015cbcaa84",
+  "pages": 11,
+  "extraction": "pdftotext -layout",
+  "read_status": "Full extracted Russian text read; figures not independently audited"
+}

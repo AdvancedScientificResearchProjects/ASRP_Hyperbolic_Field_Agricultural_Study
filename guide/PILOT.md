@@ -1,5 +1,7 @@
 **English | [Русский](PILOT.ru.md)**
 
+> **Separate new series:** [2026-11-28, Valeria's CH17 seedlings](../studies/2026-11-28-channel17/README.md): 1 video, 2 photos and 27 extracted frames. Not included in the historical counts below; treatment assignments remain provisional. [Published article review](../studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md).
+
 [← Hyperbolic Field Agricultural Study](../README.md) · [Guide index](README.md)
 
 <div align="center">

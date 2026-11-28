@@ -1,0 +1,71 @@
+{
+  "status": "GAPS_FOUND",
+  "unknown_unknown_question": "Which unknown expertise could materially affect this problem but is currently absent from the selected team?",
+  "missing_expertise": [
+    {
+      "name": "DICOM_METADATA_SPECIALIST",
+      "level": "L6_METHOD_SPECIALIST",
+      "reason": "metadata integrity",
+      "represented": false,
+      "selected": false,
+      "lifecycle": "COLD",
+      "next_action": "create NEW_AGENT_PROPOSAL, research tools/sources, review before promotion"
+    },
+    {
+      "name": "IMAGE_REGISTRATION_SPECIALIST",
+      "level": "L6_METHOD_SPECIALIST",
+      "reason": "spatial transform validation",
+      "represented": true,
+      "selected": false
+    },
+    {
+      "name": "MEDICAL_IMAGE_QA_SPECIALIST",
+      "level": "L8_FAILURE_MODE_SPECIALIST",
+      "reason": "image artifacts and protocol failures",
+      "represented": false,
+      "selected": false,
+      "lifecycle": "COLD",
+      "next_action": "create NEW_AGENT_PROPOSAL, research tools/sources, review before promotion"
+    }
+  ],
+  "failure_mode_specialists": [
+    {
+      "failure_mode": "calibration_error",
+      "reason": "physical laboratory measurement is required",
+      "suggested_agents": [
+        "METROLOGIST",
+        "CALIBRATION_ENGINEER",
+        "MEASUREMENT_UNCERTAINTY_SPECIALIST"
+      ],
+      "requires_measurement": true
+    },
+    {
+      "failure_mode": "sensor_failure",
+      "reason": "instrument and sampling chain must be checked",
+      "suggested_agents": [
+        "SENSOR_SYSTEMS_ENGINEER",
+        "INSTRUMENT_FAILURE_SPECIALIST"
+      ],
+      "requires_measurement": true
+    },
+    {
+      "failure_mode": "protocol_error",
+      "reason": "metadata/protocol mismatch can alter interpretation",
+      "suggested_agents": [
+        "DEVICE_PROTOCOL_SPECIALIST",
+        "PROTOCOL_ENGINEER"
+      ],
+      "requires_measurement": false
+    },
+    {
+      "failure_mode": "software_error",
+      "reason": "conversion and registration need verification",
+      "suggested_agents": [
+        "SOFTWARE_TESTING_SPECIALIST",
+        "DATA_VALIDATION_SPECIALIST"
+      ],
+      "requires_measurement": false
+    }
+  ],
+  "requires_domain_research": true
+}

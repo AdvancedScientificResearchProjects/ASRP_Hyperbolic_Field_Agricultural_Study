@@ -1,5 +1,7 @@
 **English | [Русский](README.ru.md)**
 
+> **Latest:** [2026-11-28 CH17 seedlings: report, video and storyboard](../studies/2026-11-28-channel17/README.md) · [Research log](../studies/README.md).
+
 [← Hyperbolic Field Agricultural Study](../README.md)
 
 <div align="center">
