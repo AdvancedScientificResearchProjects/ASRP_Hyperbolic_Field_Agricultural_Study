@@ -3237,11 +3237,13 @@ findings:
     нет. Для проверки владельцем.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. Four study pages state it in matching words. Legal status is the study's own statement;
+      no register check made. Owner list item.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3697,11 +3699,13 @@ findings:
   - Прежний README в archive/ надёжно описывает протокол.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Checked: protocols/ holds only .gitkeep and the exp29 protocol; no file in the repository
+      holds the v8.3 text.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3915,16 +3919,20 @@ findings:
   alternatives_ru:
   - Кристалл может быть назван в документе вне репозитория.
   assumptions_en:
-  - Only README.md was meant by the cited line.
+  - The cited line README.md:121 of OPEN.md now lives in archive/README_2026-11-19_pre-showcase.md:121
+    (row G7), which names no crystal.
   assumptions_ru:
-  - Цитируемая строка относится только к README.md.
+  - Строка README.md:121, на которую ссылается OPEN.md, теперь находится в archive/README_2026-11-19_pre-showcase.md:121
+    (строка G7), и кристалл в ней не назван.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Checked archive/README_2026-11-19_pre-showcase.md:121 (row G7) and the guide: no crystal
+      is named. Template assumption replaced.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4284,11 +4292,13 @@ findings:
   - Сводка README совпадает с manifest.json.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Recounted data/photos/manifest.json: 23 entries, format JPEG 18 / HEIC 5, subjects plants
+      15, pea 4, chickpea 2, microgreens 2, dates 2026-05-02 to 2026-06-10.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4399,20 +4409,22 @@ findings:
   - Свободный текст манифеста относится к партии 2026-06-10.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. data/photos/README.md:79 and guide/PILOT.md:26-27 say it in the same words; manifest
+      rows 22-23 agree.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound
-  claim_en: In the 2026-06-04 control frame (id 21) the microgreen tray shows heavy white mould, which
-    the study calls an uncontrolled confound, not a treatment effect.
-  claim_ru: В контрольном кадре 2026-06-04 (id 21) на лотке микрозелени видна обильная белая плесень,
-    которую исследование называет неконтролируемым конфаундером, а не эффектом обработки.
+  claim_en: The study reports that in the 2026-06-04 control frame (id 21) the microgreen tray shows heavy
+    white mould and calls it an uncontrolled confound, not a treatment effect.
+  claim_ru: По данным исследования, в контрольном кадре 2026-06-04 (id 21) на лотке микрозелени видна
+    обильная белая плесень; исследование называет её неконтролируемым конфаундером, а не эффектом обработки.
   type: observation
   polarity: 'null'
   scope_en: One control frame of a pea/microgreen tray set, 2026-06-04
@@ -4485,11 +4497,14 @@ findings:
   - Рукописные подписи верны, и пара снята одновременно.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording: the mould is the study''s reading, so the claim is now attributed. The
+      photo (jpg/2026-06-04_pea_02.jpg, label "Не облучены") shows white fuzzy tufts around germinating
+      microgreen seeds; from one photo this could also be root hairs, as the first alternative says.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4728,12 +4743,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-incoming-macro-three-coding-systems
-  claim_en: Ground truth for the macro photos exists but in three inconsistent coding systems (soak by
-    irradiation words, 2x2 codes 29.1-29.4, tray overlays 17/F/R/O/FRAC) that must be reconciled into
-    one table before morphometry.
-  claim_ru: Разметка истины для макрофото существует, но в трёх несогласованных системах кодирования (слова
-    о замачивании и облучении, коды 2x2 29.1-29.4, надписи на лотках 17/F/R/O/FRAC), которые нужно свести
-    в одну таблицу до морфометрии.
+  claim_en: The notes on the 2026-07-08 incoming batch report that ground truth for the macro photos exists
+    but in three inconsistent coding systems (soak by irradiation words, 2x2 codes 29.1-29.4, tray overlays
+    17/F/R/O/FRAC) that must be reconciled into one table before morphometry.
+  claim_ru: В заметках к входящей партии 2026-07-08 сказано, что разметка истины для макрофото есть, но
+    в трёх несогласованных системах кодирования (слова о замачивании и облучении, коды 2x2 29.1-29.4,
+    надписи на лотках 17/F/R/O/FRAC), и до морфометрии их нужно свести в одну таблицу.
   type: observation
   polarity: 'null'
   scope_en: Macro growth and first-day frames
@@ -4799,11 +4814,14 @@ findings:
   - Подсчёт систем кодирования в заметках партии верен.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass after rewording to attribute the statement to the incoming-batch notes (the agent did
+      not check the photos). The exp29 set-up report (report_ru.md:27-28) independently notes two of the
+      three grids do not match.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -6023,6 +6041,11 @@ findings:
       white-balance dependent'
     quote_lang: en
     relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
+    quote: The "greener" lean seen on the small set does not replicate.
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -6032,18 +6055,16 @@ findings:
     exposure and magnification show no greener tone in treated leaves.
   falsifiable_by_ru: Снимки контрольных и обработанных листьев в одном кадре с фиксированным балансом
     белого, экспозицией и увеличением не показывают более зелёного тона у обработанных.
-  alternatives_en: &id001
+  alternatives_en:
   - Phone white balance and exposure differ between frames and may produce the colour difference (the
-    report itself says the greenest frame is a control).
-  - Different capture zoom, focus and lighting between control and treated frames.
-  - Phone white balance and exposure differed between frames; greenness differences may come from capture
-    settings.
-  alternatives_ru: &id002
-  - Баланс белого и экспозиция телефона различаются между кадрами и могут давать разницу цвета (отчёт
-    сам отмечает, что самый зелёный кадр - контрольный).
-  - Разный зум, фокус и освещение у контрольных и обработанных кадров.
-  - Баланс белого и экспозиция телефона различались между кадрами; разница зелени может быть следствием
-    настроек съёмки.
+    report itself says the greenest frame is a control, 246370).
+  - Control and treated frames differ in capture zoom, focus and lighting, so the tone gap may follow
+    capture, not the leaf.
+  alternatives_ru:
+  - Баланс белого и экспозиция телефона различаются между кадрами и могут сами давать разницу цвета (отчёт
+    сам пишет, что самый зелёный кадр - контрольный, 246370).
+  - Контрольные и обработанные кадры сняты с разным увеличением, фокусом и светом, поэтому разница тона
+    может идти от съёмки, а не от листа.
   assumptions_en:
   - Frame captions (control / channel 17 / 17+18+fractal) are correct as given by the researcher.
   - The group assignment (3 vs 5) as given in the report is correct; the key lists 9 frames, an open inconsistency.
@@ -6052,11 +6073,14 @@ findings:
   - Распределение по группам (3 и 5) по отчёту верно; ключ перечисляет 9 кадров, это открытое несоответствие.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass: the claim is worded as what the 07-02 report states and the quotes support it. Duplicate
+      alternative removed. Added qualifying evidence: the 07-03 report says the greener lean does not
+      replicate on 52 frames.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -6094,8 +6118,18 @@ findings:
     group values, or a standardised re-capture removes the gap.
   falsifiable_by_ru: Пересчёт ExG скриптом scripts/color_greenness.py на тех же 8 кадрах даёт другие групповые
     значения, либо стандартизированная пересъёмка убирает разрыв.
-  alternatives_en: *id001
-  alternatives_ru: *id002
+  alternatives_en: &id001
+  - Phone white balance and exposure differ between frames and may produce the colour difference (the
+    report itself says the greenest frame is a control).
+  - Different capture zoom, focus and lighting between control and treated frames.
+  - Phone white balance and exposure differed between frames; greenness differences may come from capture
+    settings.
+  alternatives_ru: &id002
+  - Баланс белого и экспозиция телефона различаются между кадрами и могут давать разницу цвета (отчёт
+    сам отмечает, что самый зелёный кадр - контрольный).
+  - Разный зум, фокус и освещение у контрольных и обработанных кадров.
+  - Баланс белого и экспозиция телефона различались между кадрами; разница зелени может быть следствием
+    настроек съёмки.
   assumptions_en:
   - ExG is a valid proxy of greenness on uncalibrated phone frames.
   - Group values are means over frames (the report says only that medians are unstable).
@@ -6286,11 +6320,12 @@ findings:
   - Кадр 246370 верно помечен как контроль (blind_key.tsv).
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. Quote matches the claim in EN and RU; blind_key.tsv:8 confirms 246370 is a control.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -6724,12 +6759,13 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-microscopy-prelim-status
-  claim_en: 'The study classes the microscopy analysis as preliminary: direction of greenness is confirmed
-    by colour metrics and blind models, no difference in cell size or shape, and a standardised capture
-    is needed to confirm greenness as an effect.'
-  claim_ru: 'Исследование относит микроскопический анализ к предварительному: направление зелёности подтверждается
-    цветовыми метриками и слепыми моделями, различий размера и формы клеток нет, а для подтверждения зелёности
-    как эффекта нужна стандартизированная съёмка.'
+  claim_en: 'The 07-02 microscopy report classes its analysis as preliminary: its status line says greenness
+    is confirmed in direction by colour metrics and blind models and that a standardised capture is needed
+    to confirm it as an effect; its body says cell shape does not differ and cell size could not be measured.'
+  claim_ru: 'Микроскопический отчёт 07-02 относит свой анализ к предварительным: в строке статуса сказано,
+    что направление зелёности подтверждено цветовыми метриками и слепыми моделями и что для подтверждения
+    её как эффекта нужна стандартизированная съёмка; в тексте сказано, что форма клеток не различается,
+    а размер клеток измерить не удалось.'
   type: review-statement
   polarity: 'null'
   scope_en: 8 unique uncalibrated phone-through-eyepiece frames of broccoli microgreen leaf epidermis
@@ -6752,6 +6788,11 @@ findings:
     quote: This is a **preliminary analysis, not a final measurement**.
     quote_lang: en
     relation: supports
+  - source: exp-microscopy-cell-structure-2026-07-02
+    locator: reports/2026-07-02_microscopy-cell-structure/report_en.md:15
+    quote: '**No difference in cell shape; cell size could not be reliably measured on these frames.**'
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -6764,20 +6805,26 @@ findings:
     где обработанные кадры остаются зеленее контроля, вывел бы направление «зеленее» из разряда предварительных;
     повтор без этого подтвердил бы статус «предварительно».
   alternatives_en:
-  - Report header says 'no difference in cell size/shape' while the body says size was not measured; the
-    body wording is the stricter one.
+  - The status line says 'no difference in cell size/shape' while the body says size was not measured;
+    a reader of the status line alone would take an unmeasured quantity as a null result.
   alternatives_ru:
-  - Заголовок отчёта говорит «нет различий размера/формы», тогда как в тексте размер не измерялся; формулировка
-    текста строже.
-  assumptions_en: *id005
-  assumptions_ru: *id006
+  - В строке статуса написано «нет различий в размере/форме клеток», а в тексте - что размер не измерен;
+    читатель одной строки статуса примет неизмеренную величину за нулевой результат.
+  assumptions_en:
+  - The 8 frames (3 control, 5 treated) are the frames the report analysed; blind_key.tsv lists 9, an
+    open inconsistency.
+  assumptions_ru:
+  - Отчёт анализировал 8 кадров (3 контроль, 5 обработка); в blind_key.tsv их 9 - это открытое расхождение.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording: the old claim said "no difference in cell size", which the report body
+      contradicts (size not measurable). Template assumption about the Russian-only protocol removed;
+      it does not apply to this report.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -6882,11 +6929,13 @@ findings:
   assumptions_ru: *id006
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. protocols/2026-06-29_exp29-irradiated-germination.md:6 and :10 state the 2x2 design and
+      frozen water for all groups.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -7095,12 +7144,13 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-exp29-setup-no-effect
-  claim_en: At set-up (12 h soak) no visible effect of seed or water irradiation is seen or can be expected;
-    three independent LLM observers found no objective advantage of the 'irradiated' groups, and small
-    differences in sprout count between trays are within natural scatter.
-  claim_ru: На стадии закладки (замачивание 12 ч) видимого эффекта облучения семян или воды нет и быть
-    не может; три независимых LLM-наблюдателя не увидели объективного преимущества «облучённых» групп,
-    а мелкие различия числа корешков между лотками в пределах естественного разброса.
+  claim_en: The exp29 set-up report states that at set-up (12 h soak) no visible effect of seed or water
+    irradiation is present or can be expected; its three vision-LLM observers each saw no objective advantage
+    of the 'irradiated' groups, and it calls the small differences in rootlet count between trays natural
+    scatter.
+  claim_ru: Отчёт о закладке exp29 сообщает, что на стадии закладки (замачивание 12 ч) видимого эффекта
+    облучения семян или воды нет и быть не может; три vision-LLM-наблюдателя не увидели объективного преимущества
+    «облучённых» групп, а мелкие различия числа корешков между лотками отчёт относит к естественному разбросу.
   type: null-result
   polarity: 'null'
   scope_en: 16 set-up photos, 3 LLM observers, 2026-06-29; soaking stage only
@@ -7161,11 +7211,14 @@ findings:
   - Три наблюдателя были независимы и не знали, какая группа 'должна' победить.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording: attributed to the report (the observers are LLM agents, independence
+      is the report''s word); "sprout count" corrected to rootlet count (корешков). The report itself
+      says the blue trays use a different 2x2 grid than containers 29.1-29.4.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -7531,15 +7584,21 @@ findings:
   alternatives_ru:
   - 13 папок — лишь схема именования будущей структуры, и итоговое испытание может использовать иную группировку
     (например, без комбинированного режима).
-  assumptions_en: *id005
-  assumptions_ru: *id006
+  assumptions_en:
+  - The 13 folders under data/ (control plus ch17/ch19/ch21 by direct/water/crystal/combined) hold only
+    .gitkeep files, as checked in the repository on 2026-12-07.
+  assumptions_ru:
+  - 13 папок в data/ (control и ch17/ch19/ch21 по direct/water/crystal/combined) содержат только файлы
+    .gitkeep - проверено в репозитории 2026-12-07.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Checked git ls-files: each of the 13 bins holds only photos/.gitkeep. Template assumption
+      replaced.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -7648,12 +7707,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-pattern-embedding-dinov2-classifier-balanced-accuracy
-  claim_en: A logistic-regression classifier on frozen DINOv2 ViT-S/14 embeddings separates control from
-    treated frames with balanced accuracy 0.921 (permutation p=0.001, 1000 label permutations, 5-fold
-    stratified CV).
-  claim_ru: Логистическая регрессия на замороженных эмбеддингах DINOv2 ViT-S/14 различает контрольные
-    и обработанные кадры со сбалансированной точностью 0,921 (permutation p=0,001; 1000 перестановок меток;
-    5-fold стратифицированная валидация).
+  claim_en: The 07-03 report states that a logistic-regression classifier on frozen DINOv2 ViT-S/14 embeddings
+    separates control from treated frames with balanced accuracy 0.921 (permutation p=0.001, 1000 label
+    permutations, 5-fold stratified CV at frame level), and that both numbers are inflated by sample-level
+    leakage.
+  claim_ru: Отчёт 07-03 сообщает, что логистическая регрессия на замороженных эмбеддингах DINOv2 ViT-S/14
+    различает контрольные и обработанные кадры со сбалансированной точностью 0,921 (permutation p=0,001;
+    1000 перестановок меток; 5-fold стратифицированная валидация по кадрам) и что обе цифры завышены утечкой
+    на уровне образца.
   type: observation
   polarity: positive
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control,
@@ -7667,16 +7728,18 @@ findings:
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
     quote: '| Embeddings → class (LogReg) | **0.921** | **0.001** |'
+    quote_lang: en
     relation: supports
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:47
     quote: The classes are **distinguishable** in DINOv2 feature space (92%, p=0.001).
+    quote_lang: en
     relation: supports
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_ru.md:42
     quote: Эмбеддинги → класс (LogReg) | **0.921** | **0.001**
-    relation: supports
     quote_lang: ru
+    relation: supports
   - source: study-guide-evidence
     locator: guide/EVIDENCE.md:36
     quote: balanced accuracy 0.921, permutation p=0.001, frame-level and leakage-inflated by the report's
@@ -7688,6 +7751,11 @@ findings:
     quote: classifier balanced accuracy 0.921, permutation p=0.001
     quote_lang: en
     relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
+    quote: so **both the 92% and the p are inflated by sample-level leakage**
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -7706,18 +7774,14 @@ findings:
     образца. Отсутствие разделения при независимой повторной съёмке обеих групп тоже опровергло бы его.
   alternatives_en:
   - Frames of one sample fall into both train and test folds, so the model may learn sample appearance;
-    the study itself says the 92% and p are inflated by this leakage.
-  - Control and treated are different physical samples or sessions, so the classifier detects batch (focus,
-    section thickness, vignette, device, session) rather than treatment.
-  - Frames from the same capture session share lighting and camera state, so the classifier may separate
-    sessions, not treatments.
+    the report itself says the 92% and p are inflated by this leakage.
+  - Control and treated frames come from different physical samples or capture sessions, so the classifier
+    may detect batch (focus, section thickness, vignette, device, session) rather than treatment.
   alternatives_ru:
-  - Кадры одного образца попадают и в обучающую, и в тестовую часть фолда, поэтому модель может учить
-    «вид образца»; исследование само указывает, что 92 % и p завышены из-за такой утечки.
-  - Контроль и обработка - разные физические образцы или сессии, и классификатор ловит партию (фокус,
-    толщина среза, виньетирование, устройство, сессия), а не эффект обработки.
-  - Кадры одной сессии имеют общее освещение и состояние камеры, так что классификатор может разделять
-    сессии, а не группы воздействия.
+  - Кадры одного образца попадают и в обучающую, и в тестовую часть фолда, поэтому модель может выучить
+    внешний вид образца; отчёт сам пишет, что 92 % и p завышены этой утечкой.
+  - Контрольные и обработанные кадры взяты с разных образцов или сессий съёмки, поэтому классификатор
+    может различать партию (фокус, толщину среза, виньетку, устройство, сессию), а не обработку.
   assumptions_en:
   - Frozen DINOv2 embeddings of eyepiece photos carry class information relevant to the question asked.
   - Frame-level cross-validation is an acceptable first screen, though not valid inference.
@@ -7728,11 +7792,14 @@ findings:
   - В пермутационном тесте кадры считаются независимыми, что отчёт называет псевдорепликацией.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording: attributed to the report and the leakage caveat (report_en.md:49) added
+      to the claim. Embeddings are not committed, so the 0.921 cannot be recomputed: E1. Duplicate alternative
+      merged.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8066,10 +8133,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-nuclear-area-fraction-higher-treated
-  claim_en: Treated frames show a higher nuclear area fraction than control (median 0.146 vs 0.094, +55%;
-    Mann-Whitney p=0.028; Cliff's delta +0.38, medium).
-  claim_ru: У обработанных кадров доля площади ядер выше, чем у контроля (медиана 0,146 против 0,094,
-    +55 %; Mann-Whitney p=0,028; Cliff's delta +0,38, средний эффект).
+  claim_en: The 07-03 report gives a higher frame-level nuclear area fraction for treated than control
+    frames (median 0.146 vs 0.094, +55%; Mann-Whitney p=0.028; Cliff's delta +0.38), uncorrected; under
+    Bonferroni (x3) the report itself calls this result marginal.
+  claim_ru: Отчёт 07-03 даёт для обработанных кадров более высокую долю площади ядер на уровне кадров,
+    чем для контроля (медиана 0,146 против 0,094, +55 %; Mann-Whitney p=0,028; Cliff's delta +0,38) без
+    поправки; с поправкой Bonferroni (x3) отчёт сам называет этот результат пограничным.
   type: observation
   polarity: positive
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control,
@@ -8077,17 +8146,14 @@ findings:
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:55
     quote: '| **Nuclear area fraction** (dimensionless) | 0.094 | 0.146 | **+55%** | 0.028 | **+0.38**
       (medium) |'
-    relation: supports
-  - source: exp-pattern-embedding-2026-07-03
-    locator: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:211
-    quote: '"nuclear_area_frac": 0.1508,'
+    quote_lang: en
     relation: supports
   - source: study-guide-evidence
     locator: guide/EVIDENCE.md:37
@@ -8095,6 +8161,11 @@ findings:
       committed `per_frame_metrics.json`
     quote_lang: en
     relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
+    quote: Under Bonferroni (÷3) the nuclear area fraction (p=0.028) becomes **marginal** (0.028×3 > 0.05)
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -8110,13 +8181,13 @@ findings:
   falsifiable_by_ru: Анализ на уровне листа, в котором различие исчезает, или повтор со стандартизованной
     съёмкой без различия.
   alternatives_en:
-  - Sample/session differences; blob-LoG responds to focus and exposure, which differ between sets.
-  - Pseudoreplication inflates the apparent significance.
-  - Differences in focus, stain or capture session could change nuclei segmentation.
+  - Blob-LoG responds to focus and exposure, which differ between the control and treated capture sets,
+    so the fraction may track capture, not nuclei.
+  - The 52 frames come from few leaves, so the frame-level p-value is inflated by pseudoreplication.
   alternatives_ru:
-  - Различия образцов/сессий; blob-LoG зависит от фокуса и экспозиции, которые различаются между наборами.
-  - Псевдорепликация завышает кажущуюся значимость.
-  - Различия фокуса, окраски или сессии съёмки могут менять сегментацию ядер.
+  - Blob-LoG реагирует на фокус и экспозицию, которые различаются между наборами контроля и обработки,
+    поэтому доля может отражать съёмку, а не ядра.
+  - 52 кадра взяты с небольшого числа листьев, поэтому p-value на уровне кадров завышен псевдорепликацией.
   assumptions_en:
   - Blob-LoG on dark bodies finds nuclei and not other dark structures.
   - Frames are independent observations.
@@ -8125,11 +8196,16 @@ findings:
   - Кадры независимы.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording. Recomputed from per_frame_metrics.json (34 control, 18 treated): medians
+      0.0938 vs 0.1457, two-sided MWU p=0.0276, Cliff delta +0.376, Bonferroni x3 = 0.083. The frame-level
+      statistic is reproducible on committed data: E2 for the statistic, not for any treatment effect.
+      The single-frame value quote (per_frame_metrics.json:211) was removed: one frame cannot support
+      a median. Bonferroni caveat added.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8299,10 +8375,10 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-coherence-density-survive-bonferroni
-  claim_en: Structure-tensor coherence (p=0.003) and nuclei density (p=0.002) survive Bonferroni correction
-    (divide by 3).
-  claim_ru: Когерентность структурного тензора (p=0,003) и плотность ядер (p=0,002) проходят поправку
-    Bonferroni (÷3).
+  claim_en: In the 07-03 report, frame-level structure-tensor coherence (p=0.003) and nuclei density (p=0.002)
+    stay below 0.05 after Bonferroni correction (x3); the tests treat frames as independent.
+  claim_ru: В отчёте 07-03 когерентность структурного тензора (p=0,003) и плотность ядер (p=0,002) на
+    уровне кадров остаются ниже 0,05 после поправки Bonferroni (x3); тесты считают кадры независимыми.
   type: observation
   polarity: positive
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control,
@@ -8310,12 +8386,13 @@ findings:
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
     quote: coherence (0.003) and nuclei density (0.002) survive
+    quote_lang: en
     relation: supports
   - source: study-guide-evidence
     locator: guide/EVIDENCE.md:47
@@ -8333,11 +8410,14 @@ findings:
   - Кадровые p-значения пригодны для поправки (неверно при псевдорепликации).
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording. Recomputed from per_frame_metrics.json: coherence MWU p=0.0024 (x3=0.007),
+      nuclei density p=0.0017 (x3=0.005). Reproducible on committed data: E2 for the frame-level statistic
+      only; the report says density is zoom-dependent and all tests are pseudoreplicated.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8482,10 +8562,10 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-llm-panel-chance-classification
-  claim_en: In a blind panel of 6 LLM passes over 16 balanced frames (8 control, 8 treated), forced classification
-    into treated or control was at chance (51%).
-  claim_ru: В слепой панели из 6 проходов LLM по 16 сбалансированным кадрам (8 контроль, 8 обработка)
-    форсированная классификация была на уровне случая (51 %).
+  claim_en: The 07-03 report states that in a blind panel of 6 LLM passes over 16 balanced frames (8 control,
+    8 treated), forced classification into treated or control was at chance (51%).
+  claim_ru: Отчёт 07-03 сообщает, что в слепой панели из 6 проходов LLM по 16 сбалансированным кадрам
+    (8 контроль, 8 обработка) принудительная классификация была на уровне случая (51 %).
   type: null-result
   polarity: 'null'
   scope_en: 16 frames (8/8), 6 passes of one vision-model family, neutral names, labels mapped after scoring
@@ -8499,10 +8579,12 @@ findings:
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
     quote: 'Forced classification — **51%** (chance): from appearance alone the models cannot reliably
       tell treated from control.'
+    quote_lang: en
     relation: supports
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:89
     quote: '**Low power:** n=18 in the smaller class; the LLM channel is at chance (51%).'
+    quote_lang: en
     relation: supports
   - source: study-guide-evidence
     locator: guide/EVIDENCE.md:38
@@ -8540,11 +8622,13 @@ findings:
   - Метки были скрыты от панели до фиксации оценок (указано в заметке о происхождении).
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after attribution. The 6 passes are stated at report_en.md:31 (method 5). Panel outputs
+      are not committed, so the 51% cannot be recomputed: E1.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8682,10 +8766,10 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-greener-lean-small-set-not-replicated
-  claim_en: The greener lean seen on the earlier 8-frame microscopy set does not replicate on the 52-frame
-    set.
-  claim_ru: Склонность к «более зелёному» на раннем наборе из 8 кадров не воспроизводится на наборе из
-    52 кадров.
+  claim_en: The 07-03 report states that the greener lean seen on the earlier 8-frame microscopy set does
+    not replicate on the 52-frame set (g_chroma 0.514 vs 0.517).
+  claim_ru: Отчёт 07-03 сообщает, что склонность к «более зелёному» на раннем наборе из 8 кадров не воспроизводится
+    на наборе из 52 кадров (g_chroma 0,514 против 0,517).
   type: null-result
   polarity: negative
   scope_en: 8-frame pilot vs 52-frame set, both uncalibrated
@@ -8697,6 +8781,7 @@ findings:
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
     quote: The "greener" lean seen on the small set does not replicate.
+    quote_lang: en
     relation: supports
   - source: study-guide-evidence
     locator: guide/EVIDENCE.md:39
@@ -8721,11 +8806,13 @@ findings:
   - Наборы снимались в разных условиях, поэтому невоспроизведение может отражать различия съёмки.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after attribution. g_chroma values are not in per_frame_metrics.json, so not recomputed:
+      E1.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8908,6 +8995,7 @@ findings:
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:98
     quote: '**No causal claim** — no randomization or standardized capture.'
+    quote_lang: en
     relation: supports
   independence:
     independent_sources: 0
@@ -8916,11 +9004,12 @@ findings:
     circular: 'no'
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. report_en.md:98 says it verbatim; the report header (line 8) repeats "no causal claim".
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8939,10 +9028,12 @@ findings:
   assumptions_ru:
   - Автор отчёта знает, как были сняты и распределены 52 кадра.
 - id: f-pattern-embedding-pseudoreplication-first-order-limit
-  claim_en: The replication unit should be the leaf or plant, not the frame; without leaf labels power
-    is overstated and the class may partly encode specific samples (a first-order limitation).
-  claim_ru: Единицей репликации должен быть лист или растение, а не кадр; без разметки по листьям мощность
-    завышена, а «класс» может частично кодировать конкретные образцы (ограничение первого порядка).
+  claim_en: 'The 07-03 report names pseudoreplication as its first-order limitation: the replication unit
+    should be the leaf or plant, not the frame, and without leaf labels power is overstated and the class
+    may partly encode specific samples.'
+  claim_ru: 'Отчёт 07-03 называет псевдорепликацию ограничением первого порядка: единицей репликации должен
+    быть лист или растение, а не кадр; без разметки по листьям мощность завышена, а «класс» может частично
+    кодировать конкретные образцы.'
   type: review-statement
   polarity: negative
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control,
@@ -8957,6 +9048,7 @@ findings:
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:94
     quote: the replication unit should be leaf/plant, not frame; without these labels power is overstated
       and "class" may partly encode specific samples. First-order limitation.
+    quote_lang: en
     relation: supports
   independence:
     independent_sources: 0
@@ -8965,11 +9057,12 @@ findings:
     circular: 'no'
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass after attribution to the report.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -9253,10 +9346,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-radish-blind-llm-ten-of-ten
-  claim_en: In a blind panel of 10 runs of one vision model on one frame, the model placed the more vigorous
-    growth on the treated side in all 10 runs (5 of 5 per orientation).
-  claim_ru: В слепой панели из 10 прогонов одной vision-модели на одном кадре модель отнесла более активный
-    рост к обработанной стороне во всех 10 прогонах (5 из 5 в каждой ориентации).
+  claim_en: In the radish blind panel, 10 runs of one vision model (Claude Opus 4.8) on one frame all
+    placed the more vigorous growth on the side the researcher labelled treated (5 of 5 in each orientation,
+    confidence 60-70).
+  claim_ru: В слепой панели по редису все 10 прогонов одной vision-модели (Claude Opus 4.8) на одном кадре
+    отнесли более активный рост к стороне, которую исследователь пометил как обработанную (5 из 5 в каждой
+    ориентации, уверенность 60-70).
   type: observation
   polarity: positive
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and
@@ -9264,7 +9359,7 @@ findings:
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль
     рядом, 10 слепых прогонов
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: case
   evidence:
   - source: exp-radish-blind-llm-2026-06-16
@@ -9314,20 +9409,16 @@ findings:
     сторону, либо пересчёт runs.json, при котором находится прогон, помеченный верным, но выбравший не
     обработанную половину.
   alternatives_en:
-  - The ten runs are one model on one image, so the result may only show that this model reliably prefers
-    the same visual feature of this frame, whatever its cause (lighting, sowing density, tray position).
-  - The model may respond to a fixed visual feature of this frame (lighting, sowing density), not to the
-    treatment.
-  - One model on one image may only show a stable preference for one visual feature of that frame, such
-    as lighting or sowing density.
+  - The model may respond to a fixed in-frame feature of this one image that mirrors with it (lighting
+    gradient, sowing density, tray position), not to the treatment; the report names this confound itself.
+  - Ten runs of one model on one image measure consistency of that model, so 10/10 may reflect a stable
+    model preference rather than ten independent judgements.
   alternatives_ru:
-  - Десять прогонов - одна модель на одном изображении, поэтому результат может лишь показывать, что модель
-    устойчиво предпочитает один и тот же визуальный признак этого кадра, какова бы ни была его причина
-    (освещение, плотность посева, позиция лотка).
-  - Модель может реагировать на постоянный визуальный признак этого кадра (освещение, плотность посева),
-    а не на воздействие.
-  - Одна модель на одном изображении может лишь показывать устойчивое предпочтение одного визуального
-    признака кадра, например освещения или плотности посева.
+  - Модель может реагировать на постоянную особенность этого одного кадра, которая отражается вместе с
+    ним (градиент освещения, плотность посева, положение лотка), а не на обработку; отчёт сам называет
+    этот конфаундер.
+  - Десять прогонов одной модели на одном кадре измеряют устойчивость этой модели, поэтому 10/10 может
+    отражать её стабильное предпочтение, а не десять независимых суждений.
   assumptions_en:
   - The researcher label (treated = right) is correct.
   - Each run was truly blind to the treatment and independent in context.
@@ -9340,11 +9431,15 @@ findings:
   - Сводка верно повторяет отчёт по редису.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Recomputed from results/llm_blind/runs.json: 10 runs, winner equals treated_side in
+      5/5 (A) and 5/5 (B), confidence 60-70. The count is reproducible on committed data: E2 for the panel
+      outcome only; "treated" is the researcher label (KEY.json). Three overlapping alternatives merged
+      into two.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -9547,12 +9642,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-pixel-metrics-disagree
-  claim_en: 'Preliminary pixel metrics (green-canopy cover and a leaf-morphology metric) did not reproduce
-    the model''s stated canopy and leaf-size advantage: the canopy-cover check found no difference between
-    the two sides and the leaf-morphology metric did not favour the treated side.'
-  claim_ru: 'Предварительные пиксельные метрики (покрытие зелёным пологом и метрика морфологии листа)
-    не воспроизвели заявленное моделью преимущество по пологу и размеру листа: проверка покрытия полога
-    не нашла разницы между сторонами, а метрика морфологии листа не была в пользу обработанной стороны.'
+  claim_en: 'The radish report states that preliminary pixel metrics (green-canopy cover and a leaf-morphology
+    metric) did not reproduce the model''s stated canopy and leaf-size advantage: the canopy-cover check
+    found no difference between the two sides and the leaf-morphology metric did not favour the treated
+    side.'
+  claim_ru: 'Отчёт по редису сообщает, что предварительные пиксельные метрики (покрытие зелёным пологом
+    и метрика морфологии листа) не воспроизвели заявленное моделью преимущество по пологу и размеру листа:
+    проверка покрытия не нашла разницы между сторонами, а метрика морфологии листа не была в пользу обработанной
+    стороны.'
   type: null-result
   polarity: negative
   scope_en: Same single frame; metric names and numeric values are not given in the files read; the pixel
@@ -9618,11 +9715,13 @@ findings:
     которые называет модель в обоснованиях.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after attribution: the pixel analysis (code, thresholds, values) is not in the repository,
+      so the record can only say what the report states; E1.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -9683,10 +9782,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-single-model-family
-  claim_en: Ten runs of one model family (Claude Opus 4.8) measure consistency, not independent agreement;
-    no other model family (for example Gemini or GPT) has been run.
-  claim_ru: Десять прогонов одного семейства модели (Claude Opus 4.8) измеряют устойчивость, а не независимое
-    согласие; другие семейства моделей (например, Gemini или GPT) не запускались.
+  claim_en: The radish report states that its ten runs of one model family (Claude Opus 4.8) measure consistency,
+    not independent agreement, and that no other model family (for example Gemini or GPT) had been run
+    as of the report.
+  claim_ru: Отчёт по редису указывает, что его десять прогонов одного семейства моделей (Claude Opus 4.8)
+    измеряют устойчивость, а не независимое согласие, и что другие семейства моделей (например, Gemini
+    или GPT) на момент отчёта не запускались.
   type: review-statement
   polarity: negative
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and
@@ -9730,15 +9831,11 @@ findings:
     или обратными вердиктами показали бы, что результат специфичен для модели; то же направление ослабило
     бы это ограничение.
   alternatives_en:
-  - A shared bias of vision models toward denser, greener-looking regions would make different model families
-    agree without any treatment effect.
-  - The model may base its verdict on features that pixel metrics do not capture, such as colour tone
-    or leaf shape.
+  - Runs of other model families may have been made after 2026-06-16 and not committed; results/llm_blind/runs.json
+    holds only the Opus runs.
   alternatives_ru:
-  - Общее смещение vision-моделей к более плотным и зелёным областям привело бы к согласию разных семейств
-    без какого-либо эффекта обработки.
-  - Модель может опираться на признаки, которые пиксельные метрики не улавливают, например тон цвета или
-    форму листа.
+  - Прогоны других семейств моделей могли быть сделаны после 2026-06-16 и не закоммичены; results/llm_blind/runs.json
+    содержит только прогоны Opus.
   assumptions_en:
   - Runs of the same model on the same frame share the same systematic error, so they are not independent
     samples.
@@ -9747,11 +9844,13 @@ findings:
     выборки.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass after scoping to the report date. The second alternative (features pixel metrics miss)
+      did not address this claim and was replaced.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -10220,11 +10319,12 @@ findings:
     свет, позиция).
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass. report_en.md:107 and :117 say it verbatim; RU twin matches.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -10570,11 +10670,11 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-no-rct-results
-  claim_en: 'No quantitative RCT results exist: all 13 group bins in data/ are empty placeholders (13
-    of 13), no photo is attributed to a treatment-mode bin, and CH19 and CH21 have no photographs.'
-  claim_ru: 'Количественных результатов РКИ нет: все 13 групповых папок в data/ — пустые заглушки (13
-    из 13), ни одно фото не отнесено к папке режима воздействия, а у каналов CH19 и CH21 нет ни одной
-    фотографии.'
+  claim_en: 'The repository holds no quantitative RCT results: all 13 group bins in data/ are empty placeholders
+    (13 of 13), no photo is attributed to a treatment-mode bin, and CH19 and CH21 have no photographs.'
+  claim_ru: 'В репозитории нет количественных результатов РКИ: все 13 групповых папок в data/ - пустые
+    заглушки (13 из 13), ни одно фото не отнесено к папке режима воздействия, а у каналов CH19 и CH21
+    нет ни одной фотографии.'
   type: null-result
   polarity: negative
   scope_en: State of the repository on 2026-12-07 as reported by the study
@@ -10643,17 +10743,17 @@ findings:
     быть закоммичены.
   assumptions_en:
   - The empty-bin count describes the committed repository, not the whole project.
-  - The design is read from the Russian-only protocol, which these pages summarise.
   assumptions_ru:
-  - Подсчёт пустых папок относится к закоммиченному репозиторию, а не ко всему проекту.
-  - План прочитан из протокола только на русском языке, который эти страницы пересказывают.
+  - Подсчёт пустых папок описывает закоммиченный репозиторий, а не весь проект.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after scoping to the repository. Checked git ls-files: the 13 bins hold only .gitkeep.
+      Template assumption about the Russian-only protocol removed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11191,11 +11291,12 @@ findings:
   - Протокол определяет, как считаются T50 и однородность; прочитанные файлы — нет.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. guide/STUDY.md:58 lists the three primary measurements. E0 is right: a plan, no data.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11247,10 +11348,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-measures-none-done
-  claim_en: None of the planned primary and secondary measurements has been taken in the repository; the
-    pilot reports use image-derived proxies (green fraction, nuclei area, embeddings) instead.
-  claim_ru: Ни одно из плановых первичных и вторичных измерений в репозитории не выполнено; отчёты пилота
-    используют вместо них производные от изображений показатели (доля зелени, площадь ядер, эмбеддинги).
+  claim_en: The study states that none of the planned primary and secondary measurements has been taken
+    in the repository and that the pilot reports use image-derived proxies (green fraction, nuclei area,
+    embeddings) instead.
+  claim_ru: Исследование указывает, что ни одно из плановых первичных и вторичных измерений в репозитории
+    не выполнено, а отчёты пилота используют вместо них производные от изображений показатели (доля зелени,
+    площадь ядер, эмбеддинги).
   type: null-result
   polarity: negative
   scope_en: Repository state
@@ -11287,11 +11390,13 @@ findings:
   - Репозиторий — полная запись исследования; измерения не хранятся в другом месте.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after attribution. Spot check agrees: no committed file holds T50, germination counts,
+      heights, SPAD or biomass; the exp29 set-up report mentions rootlet counts only qualitatively.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11470,8 +11575,10 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-emitter-not-described
-  claim_en: The emitter hardware is not described anywhere in the repository.
-  claim_ru: Аппаратура излучателя нигде в репозитории не описана.
+  claim_en: The study states that the emitter hardware is not described anywhere in the repository; a
+    search finds only exposure settings (distance 10 cm, 60 min) and links to patent application KZ 2025/1095.1.
+  claim_ru: Исследование указывает, что аппаратура излучателя нигде в репозитории не описана; поиск находит
+    только параметры воздействия (расстояние 10 см, 60 мин) и ссылки на патентную заявку KZ 2025/1095.1.
   type: null-result
   polarity: negative
   scope_en: Repository state
@@ -11485,6 +11592,11 @@ findings:
     quote: The emitter hardware itself is not described anywhere in the repository.
     quote_lang: en
     relation: supports
+  - source: study-guide-design
+    locator: guide/DESIGN.md:51
+    quote: '| **Distance from emitter** | 10 cm |'
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -11507,23 +11619,26 @@ findings:
   - Поиск охватывал все файлы репозитория, включая руководство и протоколы.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass after narrowing. git grep for emitter/излучател over the repository (outside knowledge/)
+      finds only the distance row, patent links and diagram text; no hardware description.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-pilot-no-rct-data-six-parts
-  claim_en: The pilot layer, collected between 2026-05-02 and 2026-07-08, has six parts (23 tray photographs,
-    exp29, a blind-model comparison on one radish frame, two microscopy analyses, a percipient layer,
-    an incoming batch); the reports call every part preliminary and none is a controlled, replicated result.
-  claim_ru: Слой пилота, собранный с 2026-05-02 по 2026-07-08, состоит из шести частей (23 фото лотков,
-    exp29, слепое сравнение моделью на одном кадре редиса, два микроскопических анализа, перцепиентный
-    слой, входящая партия); отчёты называют каждую часть предварительной, и ни одна не является контролируемым
-    воспроизведённым результатом.
+  claim_en: The study guide states that the pilot layer, collected between 2026-05-02 and 2026-07-08,
+    has six parts (23 tray photographs, exp29, a blind-model comparison on one radish frame, two microscopy
+    analyses, a percipient layer, an incoming batch), that the reports call every part preliminary, and
+    that none is a controlled, replicated result.
+  claim_ru: Путеводитель исследования указывает, что слой пилота, собранный с 2026-05-02 по 2026-07-08,
+    состоит из шести частей (23 фото лотков, exp29, слепое сравнение моделью на одном кадре редиса, два
+    микроскопических анализа, перцепиентный слой, входящая партия), что отчёты называют каждую часть предварительной
+    и что ни одна не является контролируемым воспроизведённым результатом.
   type: review-statement
   polarity: 'null'
   scope_en: Pilot layer as summarised by the study
@@ -11566,11 +11681,13 @@ findings:
   - Перечисленные шесть частей — весь пилотный слой.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: Pass after attribution to guide/PILOT.md:19. Each report read in this pass (radish, 07-02,
+      07-03, exp29 set-up, photo README) calls itself preliminary or observational.
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11675,14 +11792,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-pilot-data-no-effect-support
-  claim_en: Nothing in the current data supports any effect-size, germination-percentage, dose-response
-    or channel-specific claim.
-  claim_ru: Ничто в текущих данных не подтверждает утверждений о величине эффекта, проценте прорастания,
-    дозо-зависимости или специфике канала.
+  claim_en: The study states that nothing in the current photo data supports any effect-size, germination-percentage,
+    dose-response or channel-specific claim.
+  claim_ru: Исследование указывает, что ничто в текущих фотоданных не подтверждает утверждений о величине
+    эффекта, проценте прорастания, дозо-зависимости или специфике канала.
   type: null-result
   polarity: negative
-  scope_en: Current repository data
-  scope_ru: Текущие данные репозитория
+  scope_en: Photo set in data/ (the caveat sits in the photo-set section of guide/PILOT.md)
+  scope_ru: Набор фото в data/ (оговорка стоит в разделе о фото в guide/PILOT.md)
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -11719,11 +11836,14 @@ findings:
   - Рассмотренные данные — все данные репозитория.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after narrowing. The caveat sits under "The photo set" and points to data/README.md.
+      Read as covering all repository data it would be too broad: the 07-03 report gives frame-level effect
+      sizes (Cliff delta) for microscopy, although not as treatment effects.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11772,10 +11892,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-frames-separable-not-effect
-  claim_en: 'The study holds that a separable set of frames is not an effect: the 52-frame classifier
-    was trained and tested on frames from a few captures, which the report calls pseudoreplication.'
-  claim_ru: 'Исследование считает, что разделимый набор кадров не есть эффект: классификатор на 52 кадрах
-    обучался и проверялся на кадрах из нескольких съёмок, что отчёт называет псевдорепликацией.'
+  claim_en: 'The study guide holds that a separable set of frames is not an effect: the 52-frame classifier
+    was validated at frame level, where frames of one sample can fall into both train and test folds,
+    which the report calls pseudoreplication.'
+  claim_ru: 'Путеводитель исследования считает, что разделимый набор кадров - ещё не эффект: классификатор
+    на 52 кадрах проверялся на уровне кадров, где кадры одного образца могут попасть и в обучающую, и
+    в тестовую часть, и отчёт называет это псевдорепликацией.'
   type: review-statement
   polarity: negative
   scope_en: Interpretation rule for the 52-frame classifier
@@ -11788,6 +11910,11 @@ findings:
     locator: guide/EVIDENCE.md:63
     quote: 'a **separable set of frames is not an effect**: the 52-frame classifier was trained and tested
       on frames from a few captures, which the report calls pseudoreplication'
+    quote_lang: en
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
+    quote: frames of the same sample can fall into both train and test of a fold
     quote_lang: en
     relation: supports
   independence:
@@ -11809,16 +11936,20 @@ findings:
   - Несколько съёмок могут действительно различаться по воздействию, и различимость может отчасти отражать
     настоящий эффект, который проверка на уровне кадров не выделяет.
   assumptions_en:
-  - The frames come from only a few captures, as the report states.
+  - The phrase "a few captures" in guide/EVIDENCE.md:63 is the guide's own summary; the report states
+    only that frames carry no leaf labels and that frames of one sample can share folds.
   assumptions_ru:
-  - Кадры получены лишь из нескольких съёмок, как сказано в отчёте.
+  - Слова «несколько съёмок» в guide/EVIDENCE.md:63 - собственное резюме путеводителя; отчёт говорит лишь,
+    что у кадров нет разметки по листьям и что кадры одного образца могут оказаться в одном фолде.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass after rewording: "trained and tested on frames from a few captures" is not in the report,
+      so the claim now uses the report''s own description (report_en.md:49), added as evidence.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -11972,11 +12103,13 @@ findings:
   - Статус задач взят из списка прежнего README, а не из живого трекера.
   verification:
     mechanical: pass
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: 'Pass. Checked archive/README_2026-11-19_pre-showcase.md:279-283: issues #4-#8 Open, due Q2
+      2026 to Q3 2026; duration 196-226 days (~7 months) at line 100. Live tracker not checked.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
