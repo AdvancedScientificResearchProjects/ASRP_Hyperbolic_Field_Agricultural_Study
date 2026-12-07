@@ -1467,6 +1467,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
 - id: f-channel17-series-article-biomass-kale-radish
+  tier: core
+  basis: study-text
   claim_en: The ASRP article reports self-reported biomass of about +34% for kale and about -21% for radish,
     three replicates each; the study states the sign depends on the data and a negative result cannot
     be renamed positive.
@@ -3589,6 +3591,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-no-main-experiment-recorded
+  tier: core
+  basis: study-text
   claim_en: 'Phase issues #4 to #8 are open with Q2-Q3 2026 due dates and the plan expects the main experiment
     to start in June 2026, but the repository records no main experiment.'
   claim_ru: 'Задачи фаз #4-#8 открыты со сроками на Q2-Q3 2026, план предполагает старт основного эксперимента
@@ -3644,6 +3648,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-protocol-v83-text-missing
+  tier: core
+  basis: study-text
   claim_en: Protocol v8.3 is called complete, but its text is not in the repository (only the exp29 protocol
     is), so the goal ranges and the 15,600-seed design cannot be traced to it.
   claim_ru: Протокол v8.3 назван завершённым, но его текста нет в репозитории (есть только протокол exp29),
@@ -3880,6 +3886,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-crystal-arm-unspecified
+  tier: core
+  basis: study-text
   claim_en: The crystal arm (G7) does not say which crystal is used, nor whether it is the DAAT crystal
     of the sibling study.
   claim_ru: Для кристальной ветви (G7) не указано, какой кристалл используется и является ли он DAAT-кристаллом
@@ -4421,6 +4429,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound
+  tier: core
+  basis: study-text
   claim_en: The study reports that in the 2026-06-04 control frame (id 21) the microgreen tray shows heavy
     white mould and calls it an uncontrolled confound, not a treatment effect.
   claim_ru: По данным исследования, в контрольном кадре 2026-06-04 (id 21) на лотке микрозелени видна
@@ -4927,6 +4937,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-ecosystem-open-photos-percipient-incoming-micro-no-reliable-eye-difference
+  tier: core
+  basis: own-data
   claim_en: In the extra microscopy frames no reliable eye difference separates treated, channel 17 and
     control; the only varying trait, central yellow-green pigmentation, does not track the labels.
   claim_ru: На дополнительных микрокадрах никакое надёжное глазом различие не разделяет обработку, канал
@@ -5999,6 +6011,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0106
 - id: f-microscopy-exp29-treated-greener
+  tier: core
+  basis: own-data
   claim_en: The report states that in the 8-frame pilot the treated frames look greener than the control
     frames (warmer yellow-green tone versus blue-white).
   claim_ru: Отчёт сообщает, что в пилоте на 8 кадрах обработанные кадры выглядят зеленее контрольных (более
@@ -6759,6 +6773,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-microscopy-prelim-status
+  tier: core
+  basis: source-text
   claim_en: 'The 07-02 microscopy report classes its analysis as preliminary: its status line says greenness
     is confirmed in direction by colour metrics and blind models and that a standardised capture is needed
     to confirm it as an effect; its body says cell shape does not differ and cell size could not be measured.'
@@ -6772,7 +6788,7 @@ findings:
     (control 3, treated 5); one report, one scorer family
   scope_ru: 8 уникальных некалиброванных кадров листового эпидермиса микрозелени брокколи, снятых телефоном
     через окуляр (контроль 3, обработка 5); один отчёт, одно семейство оценщика
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -7144,6 +7160,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-exp29-setup-no-effect
+  tier: core
+  basis: own-data
   claim_en: The exp29 set-up report states that at set-up (12 h soak) no visible effect of seed or water
     irradiation is present or can be expected; its three vision-LLM observers each saw no objective advantage
     of the 'irradiated' groups, and it calls the small differences in rootlet count between trays natural
@@ -7543,6 +7561,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-data-layout-13-bins
+  tier: core
+  basis: study-text
   claim_en: 'The data directory has 13 RCT-protocol-v8.3 bins (1 control + 4 modes x 3 channels: ch17,
     ch19, ch21 each with direct, water, crystal, combined); they are empty placeholders until the research
     lead attributes photos.'
@@ -8026,6 +8046,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-frame-level-leakage-inflates-92pct
+  tier: core
+  basis: source-text
   claim_en: The study states that validation is at frame level with no leaf labels, so frames of the same
     sample can fall into both train and test of a fold, and both the 92% accuracy and the p-value are
     inflated by sample-level leakage.
@@ -8038,7 +8060,7 @@ findings:
     18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -8133,6 +8155,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-nuclear-area-fraction-higher-treated
+  tier: core
+  basis: own-data
   claim_en: The 07-03 report gives a higher frame-level nuclear area fraction for treated than control
     frames (median 0.146 vs 0.094, +55%; Mann-Whitney p=0.028; Cliff's delta +0.38), uncorrected; under
     Bonferroni (x3) the report itself calls this result marginal.
@@ -8260,6 +8284,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-nuclei-density-higher-treated
+  tier: core
+  basis: own-data
   claim_en: Treated frames show higher nuclei density than control (median 11.4 vs 7.5, +51%; Mann-Whitney
     p=0.002; Cliff's delta +0.54, large), but the metric is zoom-dependent and so weaker as evidence.
   claim_ru: У обработанных кадров плотность ядер выше, чем у контроля (медиана 11,4 против 7,5, +51 %;
@@ -8318,6 +8344,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-coherence-higher-treated
+  tier: core
+  basis: own-data
   claim_en: Treated frames show higher structure-tensor coherence than control (median 0.606 vs 0.569,
     +6.4%; Mann-Whitney p=0.003; Cliff's delta +0.52, large).
   claim_ru: У обработанных кадров структурная когерентность (structure tensor) выше, чем у контроля (медиана
@@ -8375,6 +8403,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-coherence-density-survive-bonferroni
+  tier: core
+  basis: own-data
   claim_en: In the 07-03 report, frame-level structure-tensor coherence (p=0.003) and nuclei density (p=0.002)
     stay below 0.05 after Bonferroni correction (x3); the tests treat frames as independent.
   claim_ru: В отчёте 07-03 когерентность структурного тензора (p=0,003) и плотность ядер (p=0,002) на
@@ -8766,6 +8796,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-greener-lean-small-set-not-replicated
+  tier: core
+  basis: own-data
   claim_en: The 07-03 report states that the greener lean seen on the earlier 8-frame microscopy set does
     not replicate on the 52-frame set (g_chroma 0.514 vs 0.517).
   claim_ru: Отчёт 07-03 сообщает, что склонность к «более зелёному» на раннем наборе из 8 кадров не воспроизводится
@@ -8925,6 +8957,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-conclusion-distinguishable-not-causal
+  tier: core
+  basis: source-text
   claim_en: The study concludes that control and treated sets are reliably distinguishable at the frame
     level across several pixel-derived channels, but the result is preliminary and non-confirmatory and
     does not isolate treatment biology from sample or session differences; it is not proof of a treatment
@@ -8938,7 +8972,7 @@ findings:
     18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -8979,6 +9013,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-no-causal-claim-no-randomization
+  tier: core
+  basis: source-text
   claim_en: The study makes no causal claim because there was no randomization or standardized capture.
   claim_ru: Исследование не делает причинного вывода, так как не было рандомизации и стандартизованной
     съёмки.
@@ -8988,7 +9024,7 @@ findings:
     18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -9028,6 +9064,8 @@ findings:
   assumptions_ru:
   - Автор отчёта знает, как были сняты и распределены 52 кадра.
 - id: f-pattern-embedding-pseudoreplication-first-order-limit
+  tier: core
+  basis: source-text
   claim_en: 'The 07-03 report names pseudoreplication as its first-order limitation: the replication unit
     should be the leaf or plant, not the frame, and without leaf labels power is overstated and the class
     may partly encode specific samples.'
@@ -9040,7 +9078,7 @@ findings:
     18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -9346,6 +9384,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-radish-blind-llm-ten-of-ten
+  tier: core
+  basis: own-data
   claim_en: In the radish blind panel, 10 runs of one vision model (Claude Opus 4.8) on one frame all
     placed the more vigorous growth on the side the researcher labelled treated (5 of 5 in each orientation,
     confidence 60-70).
@@ -9445,6 +9485,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-flip-verdict-mirrors
+  tier: core
+  basis: own-data
   claim_en: 'When the frame was mirrored horizontally, the model''s verdict mirrored with it: RIGHT in
     orientation A, LEFT in orientation B.'
   claim_ru: 'При зеркальном отражении кадра вердикт модели отразился вместе с ним: СПРАВА в ориентации
@@ -9642,6 +9684,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-pixel-metrics-disagree
+  tier: core
+  basis: own-data
   claim_en: 'The radish report states that preliminary pixel metrics (green-canopy cover and a leaf-morphology
     metric) did not reproduce the model''s stated canopy and leaf-size advantage: the canopy-cover check
     found no difference between the two sides and the leaf-morphology metric did not favour the treated
@@ -9856,6 +9900,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-single-frame-no-replication
+  tier: core
+  basis: source-text
   claim_en: The result rests on one photographic frame (n = 1) with no biological replication; one photograph
     cannot establish a treatment effect, and treating the runs as samples is pseudoreplication.
   claim_ru: Результат опирается на один фотокадр (n = 1) без биологической репликации; одна фотография
@@ -9866,7 +9912,7 @@ findings:
     control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль
     рядом, 10 слепых прогонов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -9922,6 +9968,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-descriptive-binomial-p
+  tier: core
+  basis: own-data
   claim_en: Treating the 10 runs as independent gives a nominal one-sided binomial p of about 0.001 (0.00098
     against chance 0.5); the study states the runs are not independent, so the value is descriptive only
     and not a formal test.
@@ -9992,6 +10040,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-mean-confidence-67
+  tier: core
+  basis: own-data
   claim_en: The mean self-reported confidence of the 10 runs was 67 out of 100.
   claim_ru: Средняя заявленная уверенность 10 прогонов составила 67 из 100.
   type: observation
@@ -10285,6 +10335,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-verdict-preliminary-not-effect
+  tier: core
+  basis: source-text
   claim_en: 'The study''s own verdict: the result is a preliminary, LLM-only, single-model perceptual
     preference for the treated trays; it does not on its own demonstrate a growth effect, and causality
     is not established.'
@@ -10296,7 +10348,7 @@ findings:
     control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль
     рядом, 10 слепых прогонов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -10348,6 +10400,8 @@ findings:
   assumptions_ru:
   - Авторы отчёта честно описывают уровень собственных доказательств.
 - id: f-readme-plan-evidence-groups-13
+  tier: core
+  basis: study-text
   claim_en: 'The planned trial has 13 groups: 1 control and 12 treatment groups (channels 17, 19 and 21,
     each in four modes: direct exposure, water, crystal, combined).'
   claim_ru: 'Планируемое испытание включает 13 групп: 1 контрольную и 12 групп воздействия (каналы 17,
@@ -10684,6 +10738,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-no-rct-results
+  tier: core
+  basis: study-text
   claim_en: 'The repository holds no quantitative RCT results: all 13 group bins in data/ are empty placeholders
     (13 of 13), no photo is attributed to a treatment-mode bin, and CH19 and CH21 have no photographs.'
   claim_ru: 'В репозитории нет количественных результатов РКИ: все 13 групповых папок в data/ - пустые
@@ -10773,6 +10829,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-no-confirmatory-claim
+  tier: core
+  basis: study-text
   claim_en: The study states that no claim anywhere in the repository is confirmatory, statistically significant,
     dose-response, or based on completed trials.
   claim_ru: Исследование заявляет, что ни одно утверждение в репозитории не является подтверждающим, статистически
@@ -11263,6 +11321,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-measures-primary
+  tier: core
+  basis: study-text
   claim_en: The plan names germination time (T50), germination percentage and germination uniformity as
     primary measurements.
   claim_ru: План называет первичными измерениями время прорастания (T50), процент прорастания и однородность
@@ -11362,6 +11422,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-measures-none-done
+  tier: core
+  basis: study-text
   claim_en: The study states that none of the planned primary and secondary measurements has been taken
     in the repository and that the pilot reports use image-derived proxies (green fraction, nuclei area,
     embeddings) instead.
@@ -11654,6 +11716,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-pilot-no-rct-data-six-parts
+  tier: core
+  basis: study-text
   claim_en: The study guide states that the pilot layer, collected between 2026-05-02 and 2026-07-08,
     has six parts (23 tray photographs, exp29, a blind-model comparison on one radish frame, two microscopy
     analyses, a percipient layer, an incoming batch), that the reports call every part preliminary, and
@@ -11815,6 +11879,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-pilot-data-no-effect-support
+  tier: core
+  basis: study-text
   claim_en: The study states that nothing in the current photo data supports any effect-size, germination-percentage,
     dose-response or channel-specific claim.
   claim_ru: Исследование указывает, что ничто в текущих фотоданных не подтверждает утверждений о величине
@@ -11915,6 +11981,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-frames-separable-not-effect
+  tier: core
+  basis: study-text
   claim_en: 'The study guide holds that a separable set of frames is not an effect: the 52-frame classifier
     was validated at frame level, where frames of one sample can fall into both train and test folds,
     which the report calls pseudoreplication.'
@@ -12077,6 +12145,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-plan-schedule-open-issues
+  tier: core
+  basis: study-text
   claim_en: 'The study states that the planned schedule of about 7 months in 7 phases (protocol March
     2026 to publication February-March 2027) is a plan, and that issues #4 to #8 for the phases are still
     open on the previous README''s list with due dates in Q2-Q3 2026.'

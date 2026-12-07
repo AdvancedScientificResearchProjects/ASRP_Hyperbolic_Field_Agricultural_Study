@@ -9,6 +9,100 @@ thesis:
     влияния гиперболического поля на прорастание семян, рост растений и урожай (13 групп) с небольшим
     пилотным слоем, сигналы которого предварительны и не устанавливают эффект.
   source_locator: guide/STUDY.md:13
+  context:
+    for:
+    - title: Pseudoreplication and the Design of Ecological Field Experiments (Hurlbert)
+      doi: 10.2307/1942661
+      year: 1984
+      relation: supports
+      note_en: Defines pseudoreplication (non-independent replicates tested as independent) and found it
+        in 27% of 176 studies; the study applies exactly this limit to its frame-level tests. Abstract read.
+      note_ru: Определяет псевдорепликацию (зависимые повторности проверяются как независимые) и находит
+        её в 27% из 176 работ; исследование применяет именно это ограничение к своим тестам на уровне кадров.
+        Прочитан реферат.
+    - title: Leakage and the reproducibility crisis in machine-learning-based science
+      doi: 10.1016/j.patter.2023.100804
+      year: 2023
+      relation: supports
+      note_en: Survey of 17 fields where data leakage inflated reported ML performance; supports the study
+        reading that a 92% frame-level classifier with same-sample frames in train and test is inflated.
+        Abstract read.
+      note_ru: Обзор 17 областей, где утечка данных завышала заявленное качество ML; поддерживает вывод
+        исследования, что классификатор на 92% с кадрами одного образца в обучении и тесте завышен. Прочитан
+        реферат.
+    - title: 'REFORMS: Consensus-based Recommendations for Machine-learning-based Science'
+      doi: 10.1126/sciadv.adk3452
+      year: 2024
+      relation: supports
+      note_en: Reporting checklist against invalid ML-based science claims; it targets validity and
+        reproducibility failures of the kind the study lists for its own embedding result. Abstract read.
+      note_ru: Чек-лист отчётности против невалидных выводов ML-науки; нацелен на сбои валидности и воспроизводимости
+        того рода, что исследование называет для своего результата по эмбеддингам. Прочитан реферат.
+    - title: Overview of leakage scenarios in supervised machine learning
+      doi: 10.1186/s40537-025-01193-8
+      year: 2025
+      relation: supports
+      note_en: Describes how leakage gives over-optimistic performance and poor generalisation; same mechanism
+        as the study frame-to-leaf leakage. Abstract read.
+      note_ru: Описывает, как утечка даёт завышенную оценку качества и плохое обобщение; тот же механизм,
+        что утечка кадр-лист в исследовании. Прочитан реферат.
+    - title: What evidence exists of crop plants response to exposure to static magnetic and electromagnetic
+        fields? A systematic map protocol
+      doi: 10.1186/s13750-022-00292-w
+      year: 2022
+      relation: supports
+      note_en: Notes that reports on field exposure of seeds and plants are inconsistent in protocols and
+        contradictory in outcomes, so the effect is not settled even for better-characterised magnetic fields.
+        Abstract read; it concerns static and non-ionizing EMF, not a hyperbolic field.
+      note_ru: Отмечает, что работы по воздействию полей на семена и растения непоследовательны по протоколам
+        и противоречивы по итогам, то есть эффект не установлен даже для лучше изученных магнитных полей.
+        Прочитан реферат; речь о статических и неионизирующих ЭМП, а не о гиперболическом поле.
+    against:
+    - title: 'Logic of experiments in ecology: is pseudoreplication a pseudoissue?'
+      doi: 10.1034/j.1600-0706.2001.11311.x
+      year: 2001
+      relation: critiques
+      note_en: Disputes how strictly Hurlbert pseudoreplication rule should be applied; it argues the objection
+        is sometimes overstated. Abstract read; it does not defend frame-level tests on uncontrolled samples.
+      note_ru: Оспаривает строгость применения правила Хёрлберта о псевдорепликации, считая возражение иногда
+        преувеличенным. Прочитан реферат; он не защищает тесты на уровне кадров на неконтролируемых образцах.
+    - title: Pseudoreplication is a pseudoproblem
+      doi: 10.1037/a0013579
+      year: 2009
+      relation: critiques
+      note_en: Argues the pseudoreplication doctrine is not a unified criterion for judging experiments.
+        Abstract read; the thesis does not depend on the doctrine alone.
+      note_ru: Утверждает, что доктрина псевдорепликации - не единый критерий оценки экспериментов. Прочитан
+        реферат; тезис не держится на одной этой доктрине.
+    - title: Don't let spurious accusations of pseudoreplication limit our ability to learn from natural
+        experiments (and other messy kinds of ecological monitoring)
+      doi: 10.1002/ece3.1782
+      year: 2015
+      relation: critiques
+      note_en: Says pseudoreplication charges can be spurious for messy, small-sample data that still carry
+        information. Abstract read; it concerns monitoring and natural experiments, not treated-versus-control
+        claims.
+      note_ru: Говорит, что обвинения в псевдорепликации могут быть напрасными для неаккуратных малых выборок,
+        которые всё же несут информацию. Прочитан реферат; речь о мониторинге и природных экспериментах,
+        а не об обработка-контроль.
+    summary_en: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none
+      was found, so the thesis (a planned, unexecuted trial plus preliminary pilot signals) rests on general
+      methodology works. Works on pseudoreplication and on data leakage in machine-learning studies support
+      the reading that frame-level pilot results cannot establish an effect; the works against only soften
+      how strictly pseudoreplication is judged, and none of them tests the ASRP emitter or defends the pilot
+      results. Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check,
+      because they do not argue against the thesis. The against list is thin and not exhaustive. All items
+      were judged from titles and abstracts only.
+    summary_ru: Независимая литература о «гиперболическом поле» и растениях искалась в OpenAlex и не найдена,
+      поэтому тезис (запланированное невыполненное испытание и предварительные пилотные сигналы) опирается
+      на общие методологические работы. Работы о псевдорепликации и об утечке данных в ML-исследованиях
+      поддерживают вывод, что результаты пилотов на уровне кадров не устанавливают эффект; работы «против»
+      лишь смягчают строгость оценки псевдорепликации, и ни одна не проверяет излучатель ASRP и не защищает
+      результаты пилотов. Два обзора о магнитных полях (2014, 2020) удалены при смысловой проверке, так как
+      не опровергают тезис. Список «против» скуден и не исчерпывающ. Все пункты оценены только по заголовкам
+      и рефератам.
+    checked_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    checked_at: '2026-12-07'
 premises:
 - id: p-design
   claim_en: 'The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in

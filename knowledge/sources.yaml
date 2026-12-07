@@ -515,6 +515,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the full page. It describes the study as a designed, still unexecuted 13-group RCT plus
+      a small pilot layer, states that no quantitative RCT result exists and that no claim in the repository
+      is confirmatory; the goal ranges are labelled as targets. Its protocol v8.3 is vouched for by the
+      earlier README only, and its numbers are generated at build time.
+    notes_ru: Прочитана вся страница. Описывает исследование как спроектированное, ещё не выполненное РКИ
+      на 13 групп плюс небольшой пилотный слой, заявляет, что количественных результатов РКИ нет и ни одно
+      утверждение в репозитории не подтверждающее; диапазоны целей названы целевыми значениями. Протокол
+      v8.3 подтверждает только прежний README, числа генерируются при сборке.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-design
   kind: own-publication
   title: 'Guide: The plan (13 groups, substrates, water protocol, schedule)'
@@ -539,6 +559,25 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: theoretical
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the page. It sets out the planned trial (13 groups, 6 crops, 8 substrates, water protocol,
+      7-month schedule) and states that the protocol v8.3 text is not in the repository and the emitter
+      hardware is not described. As a source of design claims it is a plan and shows no data; its own gaps
+      are stated honestly.
+    notes_ru: Прочитана страница. Излагает план испытания (13 групп, 6 культур, 8 субстратов, водный протокол,
+      график на 7 месяцев) и заявляет, что текста протокола v8.3 в репозитории нет, а излучатель не описан.
+      Как источник утверждений о дизайне это план без данных; собственные пробелы названы честно.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-pilot
   kind: own-publication
   title: 'Guide: Pilot data (23 photos, exp29, radish panel, microscopy, percipient layer)'
@@ -563,6 +602,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the page. It summarises the six parts of the pilot layer (23 photos, exp29, radish panel,
+      two microscopy analyses, percipient layer, incoming batch), says the repository holds no RCT data
+      and that every pilot is preliminary; its numbers agree with the underlying reports I read. It is a
+      secondary summary and adds no data.
+    notes_ru: Прочитана страница. Сводит шесть частей пилотного слоя (23 фото, exp29, панель по редису,
+      два анализа микроскопии, перципиентный слой, входящая партия), говорит, что данных РКИ в репозитории
+      нет и все пилоты предварительные; её числа согласуются с отчётами, которые я прочитал. Это вторичная
+      сводка без новых данных.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-evidence
   kind: own-publication
   title: 'Guide: Evidence, claimed versus shown (each row with source file)'
@@ -587,6 +646,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the page. A claimed-versus-shown table of 30 rows, each with a file and line; the rows
+      for the pilots match the reports (radish 10/10, microscopy ExG, 52-frame classifier) and keep their
+      stated limits. A few figures were recomputed by the showcase from the committed per_frame_metrics.json.
+      It is a secondary summary by the same team, so it adds no data beyond the files it points to.
+    notes_ru: Прочитана страница. Таблица заявлено/показано из 30 строк, у каждой файл и строка; строки
+      о пилотах совпадают с отчётами (радис 10/10, микроскопия ExG, классификатор на 52 кадрах) и сохраняют
+      названные ограничения. Часть чисел пересчитана витриной из закоммиченного per_frame_metrics.json.
+      Это вторичная сводка той же команды, она не добавляет данных сверх файлов, на которые ссылается.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-ecosystem
   kind: own-publication
   title: 'Guide: IP, team and ecosystem'
@@ -611,6 +690,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read the page. It covers the patent link (application KZ 2025/1095.1, not a granted patent,
+      applicants not named), team, space-agriculture context, sibling studies and open issues #4 to #8 with
+      Q2-Q3 2026 due dates. The issue table was copied from the earlier README and was not re-read from
+      GitHub, which the page says.'
+    notes_ru: 'Прочитана страница. Охватывает патентную связь (заявка KZ 2025/1095.1, не выданный патент,
+      заявители не названы), команду, контекст космического земледелия, смежные исследования и открытые
+      задачи #4-#8 со сроками Q2-Q3 2026. Таблица задач скопирована из прежнего README и не перечитана на
+      GitHub, о чём страница сама говорит.'
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-open
   kind: own-publication
   title: 'Guide: Open questions (13 gaps and inconsistencies)'
@@ -635,6 +734,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the full page. A list of 13 gaps found while restructuring the repository (missing protocol
+      v8.3 text, undescribed emitter, unnamed crystal, no main experiment recorded, 8 vs 9 microscopy frames
+      and others); it also says what was not verified. It is the study's own admission, written by the same
+      team, and the statements match the files it cites.
+    notes_ru: Прочитана вся страница. Список из 13 пробелов, найденных при реструктуризации репозитория
+      (нет текста протокола v8.3, излучатель не описан, кристалл не назван, основной опыт не записан, 8
+      против 9 микрокадров и др.); также сказано, что не проверялось. Это собственное признание исследования,
+      написанное той же командой; утверждения совпадают с файлами, на которые она ссылается.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-guide-ethics
   kind: own-publication
   title: 'Guide: Ethics, IP and security'
@@ -682,6 +801,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 23
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read the page. It documents the data layout: 23 photos with a manifest and 13 empty RCT bins
+      (control plus channels 17, 19, 21 in four modes), and lists what the hub does not claim (no effect
+      statistics, no attribution of photos to bins, no calibrated assay, mould confound in the 2026-06-04
+      control frame). Bilingual; it describes files and holds no results.'
+    notes_ru: 'Прочитана страница. Описывает структуру данных: 23 фото с манифестом и 13 пустых корзин РКИ
+      (контроль и каналы 17, 19, 21 в четырёх режимах), перечисляет, чего хаб не утверждает (нет статистики
+      эффекта, нет привязки фото к корзинам, не калиброванный метод, плесень в контрольном кадре 04.06).
+      Двуязычная; описывает файлы и результатов не содержит.'
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-photos-readme
   kind: own-publication
   title: Pilot photo set README (23 photos, manifest)
@@ -706,6 +845,26 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Study document; statements are the study's own account of its files, not new data.
   notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 23
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the page. A per-image inventory of 23 tray photos (2026-05-02 to 2026-06-10) with only
+      one in-frame labelled pair (irradiated vs control pea, 2026-06-04) and two CH17 tags in free text;
+      it states that the control microgreen tray carries heavy white mould, an uncontrolled confound, and
+      that CH19 and CH21 have no photos. It is an inventory, not a measurement.
+    notes_ru: Прочитана страница. Поэлементный перечень 23 фото лотков (2026-05-02 - 2026-06-10) с единственной
+      размеченной в кадре парой (облучённые против контроля, горох, 04.06) и двумя метками CH17 в свободном
+      тексте; указано, что на контрольном лотке микрозелени обильная белая плесень (неконтролируемый конфаундер),
+      а для CH19 и CH21 фото нет. Это перечень, а не измерение.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-protocol-exp29
   kind: own-publication
   title: 'Protocol: Experiment 29, irradiated seed and water germination, 2x2 design (2026-06-29)'
@@ -754,6 +913,33 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: 'Pilot: one model family, one frame, ten runs; the report calls it a preliminary perceptual signal, not confirmatory. Raw runs: results/llm_blind/runs.json.'
   notes_ru: 'Пилот: одно семейство моделей, один кадр, десять прогонов; отчёт называет это предварительным перцептивным сигналом, не подтверждающим. Сырые прогоны: results/llm_blind/runs.json.'
+  appraisal:
+    basis: full-text
+    design: case
+    n: 1
+    control: 'yes'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: 10/10 runs picked the treated side (mean confidence 67); nominal one-sided binomial p about 0.001,
+        which the report says is not a formal test because the runs are not independent
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read the full report and the runs.json summary fields. One top-down frame of radish microgreens
+      (treated and control side by side), ten blind runs of one vision model (5 original, 5 mirrored): 10
+      of 10 picked the treated side; the verdict mirrored with the image. The unit is one photograph, so
+      the runs are repeated looks, not replicates; the report itself says pixel metrics did not confirm
+      the model''s reasons and that sowing density or a lighting gradient is not excluded. Level lowered from E2 to E1 in the semantic check: one frame, one model, dependent runs, pixel metrics did not confirm.'
+    notes_ru: 'Прочитан полный отчёт и сводные поля runs.json. Уровень снижен до E1 при смысловой проверке: один кадр, одна модель, прогоны зависимы, пиксельные метрики не подтвердили. Один кадр микрозелени редиса сверху (обработка
+      и контроль рядом), десять слепых прогонов одной модели (5 исходных, 5 зеркальных): 10 из 10 выбрали
+      обработанную сторону, вердикт зеркалился вместе с кадром. Единица анализа - одна фотография, поэтому
+      прогоны - повторные просмотры, а не повторности; отчёт сам указывает, что пиксельные метрики не подтвердили
+      доводы модели и что плотность посева или градиент света не исключены.'
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-exp29-setup-observation-2026-06-29
   kind: internal-experiment
   title: 'Exp29 set-up observation report: blind model observers at the 12 h soak (2026-06-29)'
@@ -778,6 +964,30 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Observation at set-up; confirms the set-up only, not an effect.
   notes_ru: Наблюдение при закладке; подтверждает только закладку, не эффект.
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 16
+    control: 'yes'
+    blinding: single
+    preregistered: unknown
+    coi: 'yes'
+    effect:
+      size: no visible irradiation effect at 12 h soak
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the full report (Russian). Three model observers, blind to which group should win, looked
+      at 16 set-up photos at the 12 h soak and saw no irradiation effect; the report says none could appear
+      at that stage. It confirms the set-up only; it also flags that the photo set mixes exp29 with other
+      sowings and that two labelling schemes do not map onto each other.
+    notes_ru: Прочитан полный отчёт (на русском). Три модели-наблюдателя, не знавшие, какая группа должна
+      победить, осмотрели 16 фото закладки на стадии замачивания 12 ч и не увидели эффекта облучения; отчёт
+      говорит, что на этой стадии его и не может быть. Он подтверждает только закладку; также отмечено,
+      что набор фото смешан с другими посевами, а две схемы подписей не сопоставляются.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-microscopy-cell-structure-2026-07-02
   kind: internal-experiment
   title: 'Microscopy pilot: cell structure and colour, 8 uncalibrated eyepiece frames (2026-07-02)'
@@ -802,6 +1012,32 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Pilot on uncalibrated phone-eyepiece frames; preliminary and partly white-balance dependent. Blind key blind_key.tsv has 9 rows versus 8 frames in the report (open question 4).
   notes_ru: Пилот на некалиброванных кадрах окуляра; предварительный, частично зависит от баланса белого. В blind_key.tsv 9 строк против 8 кадров в отчёте (открытый вопрос 4).
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 8
+    control: 'yes'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: ExG 16.6 vs 12.2; green fraction 0.20 vs 0.12
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read the full report. Eight uncalibrated phone-eyepiece frames (3 control, 5 treated, two
+      treated regimes pooled): treated frames score greener (ExG 16.6 vs 12.2; green fraction 0.20 vs 0.12);
+      no shape difference, cell size not measurable. The report states that greenness partly depends on
+      white balance and exposure (the greenest frame is a control) and that it is not a final measurement;
+      only group-level numbers are given.'
+    notes_ru: 'Прочитан полный отчёт. Восемь некалиброванных кадров с окуляра телефона (3 контроль, 5 обработка,
+      два режима обработки объединены): обработанные кадры зеленее (ExG 16,6 против 12,2; доля зелёных пикселей
+      0,20 против 0,12); различий формы нет, размер клеток не измерим. Отчёт сам говорит, что зелёность
+      частично зависит от баланса белого и экспозиции (самый зелёный кадр - контрольный) и что это не окончательное
+      измерение; даны только групповые числа.'
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-pattern-embedding-2026-07-03
   kind: internal-experiment
   title: 'Control vs treated broccoli microgreen epidermis, 52 frames: embedding, nuclei and texture analysis (2026-07-03)'
@@ -826,6 +1062,32 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: 'Pilot: 34 control and 18 treated frames, no frame-to-leaf metadata; the report states pseudoreplication and calls the signal preliminary and non-confirmatory. This is the plant analysis that the ASRP article reports.'
   notes_ru: 'Пилот: 34 контрольных и 18 обработанных кадров, без привязки кадр-лист; отчёт указывает псевдорепликацию и называет сигнал предварительным и неподтверждающим. Это растительный анализ, о котором сообщает статья ASRP.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 52
+    control: 'yes'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: balanced accuracy 0.921; nuclear area fraction +55%; coherence +6.4% (Cliff delta +0.52)
+      ci: null
+      p: 0.001
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Read the full report; per-frame metrics are committed and were recomputed (medians) by the
+      showcase. 52 eyepiece frames (34 control, 18 treated): DINOv2 frame-level classifier balanced accuracy
+      0.921 (permutation p=0.001), nuclear area fraction +55%, coherence +6.4%. Blinding holds only for
+      the LLM panel (51%, chance); there are no leaf or plant labels, so frames are pseudoreplicated, cross-validation
+      leaks, capture was not standardised, and the report itself calls the result preliminary and non-causal.'
+    notes_ru: 'Прочитан полный отчёт; покадровые метрики закоммичены, медианы пересчитаны витриной. 52 кадра
+      с окуляра (34 контроль, 18 обработка): классификатор DINOv2 на уровне кадров, balanced accuracy 0,921
+      (перестановочный p=0,001), доля площади ядер +55%, когерентность +6,4%. Слепота есть только у LLM-панели
+      (51%, случайный уровень); меток лист/растение нет, поэтому кадры псевдореплицированы, кросс-валидация
+      протекает, съёмка не стандартизирована, а отчёт сам называет результат предварительным и не причинным.'
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-percipient-plant-censor-2026-07-07
   kind: internal-experiment
   title: 'Percipient layer: what the censors reported on plants as of 2026-07-07 (working summary)'
@@ -850,6 +1112,28 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: Subjective impressions of named percipients; the summary itself rates it hypothesis-generating, not evidence. Participant consent is not recorded (open question 12). Names of private people are not copied into this record.
   notes_ru: Субъективные впечатления перципиентов; сама сводка оценивает их как генерацию гипотез, не доказательство. Согласие участников не записано (открытый вопрос 12). Имена частных лиц сюда не копируются.
+  appraisal:
+    basis: full-text
+    design: case
+    n: 3
+    control: 'no'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the full working summary. The only plant data are verbal impressions of one percipient
+      on three trays in one blind session (n=3); codes were attached afterwards by the researcher, with
+      no scales or forced choice. The summary itself rates it hypothesis-generating, not evidence, and rates
+      the fractal censor sessions as suggestion with no evidential value. Its line on the radish panel (10/10
+      with flip control) looks like a pointer to a radish side-by-side frame (dated 11.05 there, so it may not be the 2026-06-16 report); it is not new data.
+    notes_ru: Прочитана вся рабочая сводка. Единственные данные по растениям - словесные впечатления одного
+      перципиента о трёх лотках в одном слепом сеансе (n=3); коды навешены исследователем постфактум, без
+      шкал и форсированного выбора. Сама сводка оценивает это как генерацию гипотез, а не доказательство,
+      а сессии по фракталу - как внушение без доказательной ценности. Строка про радис (10/10 с флип-контролем)
+      - похоже на отсылку к кадру по радису (там дата 11.05, возможно, не отчёт от 16.06), а не новые данные.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-pilot-photos-2026-05-to-06
   kind: internal-experiment
   title: 'Pilot photo set: 23 tray photographs with manifest, 2026-05-02 to 2026-06-10'
@@ -898,6 +1182,31 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: 'Batch under review: descriptions and manifest only; group coding systems not reconciled.'
   notes_ru: 'Партия на разборе: только описания и манифест; системы кодирования групп не согласованы.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 24
+    control: unknown
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: no eye-visible group difference
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the manifest and the descriptions file in full. Two vision agents described 16 macro
+      photos and 8 extra microscopy items without causal claims; they found no eye-visible group differences
+      and noted that group labels come in three incompatible coding systems and that the colour that varies
+      in the microscopy frames does not track the labels. It is a staged batch under review, not an analysis
+      with a result.
+    notes_ru: Полностью прочитаны манифест и файл описаний. Два vision-агента описали 16 макрофото и 8 дополнительных
+      микрокадров без причинных утверждений; видимых глазом различий между группами они не нашли и отметили,
+      что метки групп даны в трёх несовместимых системах, а меняющийся цвет на микрокадрах не следует меткам.
+      Это партия на разборе, а не анализ с результатом.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: exp-channel17-seedlings-2026-11-28
   kind: internal-experiment
   title: 'Seedlings, CH17, crystals and coils: new series, 1 video, 2 photos, 27 frames (2026-11-28)'
@@ -946,6 +1255,28 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
   notes_en: The study's reading of the ASRP article; a review of published text, not an independent check of primary experiments.
   notes_ru: Прочтение статьи ASRP исследованием; разбор опубликованного текста, не независимая проверка первичных экспериментов.
+  appraisal:
+    basis: full-text
+    design: literature-review
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: Read the full review (Russian). It is the study's own reading of an 11-page ASRP article (PDF
+      read on 2026-11-28), with the article's checksum in evidence/article-source.json; the article itself
+      is not stored in this corner, so the quoted figures (kale about +34%, radish about -21%, n=3 each)
+      could not be compared with the article here. The review is sceptical of the article and keeps the
+      numbers as self-reported.
+    notes_ru: Прочитан полный разбор (на русском). Это собственное прочтение исследованием 11-страничной
+      статьи ASRP (PDF прочитан 2026-11-28), контрольная сумма статьи лежит в evidence/article-source.json;
+      самой статьи в этом уголке нет, поэтому приведённые числа (кейл около +34%, редис около -21%, по 3
+      повторности) здесь не сверены со статьёй. Разбор относится к статье скептически и оставляет числа
+      самоотчётными.
+    appraised_by: agent:sonnet:run-hyperbolic-agricultural-0801
+    appraised_at: '2026-12-07'
 - id: study-channel17-agents-and-tools
   kind: own-publication
   title: 'Agents and tools for the 2026-11-28 series: what actually ran and gaps'
