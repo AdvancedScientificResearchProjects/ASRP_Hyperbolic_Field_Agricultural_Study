@@ -1,0 +1,37 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0106
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: guide/ECOSYSTEM.md
+  sha256: 2f8d652d0eee139fe1086388beb58038683d8d15d4323c0657139a0425321e0c
+- path: guide/OPEN.md
+  sha256: 5c5d67eb3e24807b06f192cc4f7418e6ff6c64557da29d59314976f58d4da5eb
+- path: guide/ETHICS.md
+  sha256: b835dc4fd3a5084408fde146a860bf4508d0d77aa3b0e7303656646492910514
+- path: data/photos/README.md
+  sha256: 619a0f5fade373b386c49ae7de53845b556879fc2df5ce8d0b382205f70210dd
+- path: data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md
+  sha256: 9a473d38710d366781d9abab552e9530b15590484622b89d61c1f5373c5717df
+- path: data/incoming/2026-07-08_earlier-samples/MANIFEST.md
+  sha256: 1acc9380f3a825eebeba0a677a266be328c4cde0d5313d8d561652922ef6300d
+- path: reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  sha256: 8c8cad16e2d8d63ed04964d3262c5f6641b72d698050826728919de1952d2fb8
+- path: reports/percipient_reports/BLIND_KEY_plant_round1.tsv
+  sha256: 7a71f98fc122e91dc6e11044b96248e8cbc974b6d6a5e00a3bb50c930050c040
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/_parts/ecosystem-open-photos-percipient.yaml
+  sha256: 79fd1b735b3c04895dd2542e2a3aba502732703d73368ab06fc94d3f027bc2db
+counts:
+  findings: 50
+  evidence_items: 88
+notes: Part ecosystem-open-photos-percipient. All quotes self-checked (normalised
+  quote within line-1..line+3, starts on locator line). No finding stored above stated/E1
+  (percipient impressions E0). No stored source text was available for these findings,
+  so no second source-text evidence item.

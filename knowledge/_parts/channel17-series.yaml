@@ -1,0 +1,2695 @@
+- id: f-channel17-series-label-s17-photo2
+  claim_en: The study reads a label ending "...S17" on the second photo (sample probably coded RPP006) and on the video at about 5.0 s; this is a manual reading of labels, not a morphology-based classification.
+  claim_ru: Исследование читает на втором фото и на видео около 5,0 с этикетку с окончанием «…S17» (образец, вероятно, с кодом RPP006); это ручное чтение меток, а не классификация по морфологии.
+  type: observation
+  polarity: positive
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:10
+    quote: '**Вероятный CH17 — образец второго фото `5213442487886753113.jpg`:**'
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:10
+    quote: Это ручное чтение меток, не классификация по морфологии.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A legible label on the same plant (higher resolution or another angle) that reads other than 17, or a tray map assigning that cell to a group without CH17.
+  falsifiable_by_ru: Читаемая этикетка на том же растении (выше разрешение или другой ракурс), дающая не 17, либо карта лотка, относящая эту ячейку к группе без CH17.
+  alternatives_en:
+  - The ending "S17" may be part of an unrelated code; the label is partly covered.
+  alternatives_ru:
+  - Окончание «S17» может быть частью постороннего кода; этикетка частично закрыта.
+  assumptions_en:
+  - The number 17 is read correctly (the study says confidence in 17 is higher than in the full code).
+  assumptions_ru:
+  - Число 17 прочитано верно (исследование само пишет, что уверенность в 17 выше, чем в полном коде).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-label-hfs17-rpp007
+  claim_en: At about 12.5 s the video shows a label read approximately as "HFS17 / RPP007"; it lies between cells, so its cell must be checked against the tray map.
+  claim_ru: На видео около 12,5 с читается этикетка приблизительно «HFS17 / RPP007»; она лежит между ячейками, поэтому её принадлежность ячейке нужно сверить с картой лотка.
+  type: observation
+  polarity: positive
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:39
+    quote: На 12,5 с читается приблизительно **`HFS17 / RPP007`**.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:39
+    quote: Этикетка находится между ячейками;
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The tray map or a continuous camera pass showing the label belongs to a cell with another code or to no cell.
+  falsifiable_by_ru: Карта лотка или непрерывный проход камеры, показывающие, что этикетка относится к ячейке с другим кодом или ни к какой.
+  alternatives_en:
+  - The label may mark a neighbouring cell, so the plants on screen at that moment may be of another group.
+  alternatives_ru:
+  - Этикетка может относиться к соседней ячейке, и растения на экране в этот момент могут быть из другой группы.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-first-photo-not-control
+  claim_en: 'The study does not declare the first photo a control: the absence of a visible "17" does not prove the absence of treatment, because part of the label is covered, and it is unknown whether the different codes mean control, crystal, coil or replicate.'
+  claim_ru: 'Исследование не объявляет первое фото контролем: отсутствие видимого «17» не доказывает отсутствие обработки, так как часть этикетки закрыта, и неизвестно, что означают разные коды: контроль, кристалл, катушку или повторность.'
+  type: review-statement
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:11
+    quote: '**Первое фото не объявляем контролем.**'
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:11
+    quote: Отсутствие видимой надписи `17` не доказывает отсутствие обработки;
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A group log showing the first-photo plant carried the same code family as the second-photo plant, or an explicit control label.
+  falsifiable_by_ru: Журнал групп, где растение первого фото имеет то же семейство кода, что и растение второго фото, либо явная метка контроля.
+  alternatives_en:
+  - The first photo may show a control plant; the label hides this either way.
+  alternatives_ru:
+  - Первое фото может показывать контрольное растение; этикетка в любом случае это скрывает.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-no-effect-establishable
+  claim_en: The study states that growth acceleration, biomass gain, cellular rearrangement or a CH17 effect cannot be established from this short video; the video shows changes of view and manual handling of plants, not a growth time series.
+  claim_ru: Исследование заявляет, что ускорение роста, прирост биомассы, клеточную перестройку или эффект CH17 нельзя установить по этому короткому видео; видео показывает смену ракурсов и ручное перемещение растений, а не временной ряд роста.
+  type: null-result
+  polarity: 'null'
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:13
+    quote: '**Нельзя установить ускорение роста, прирост биомассы, клеточную перестройку или эффект CH17** по этому короткому показу.'
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:13
+    quote: Видео — смена ракурсов и ручное перемещение растений, не временной ряд роста.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A repeat series with a paired age-matched control, calibrated scale and daily imaging of the same plant IDs that shows a measurable difference, would show the limit is a limit of this material and not of the treatment.
+  falsifiable_by_ru: Повторная серия с парным контролем того же возраста, калиброванным масштабом и ежедневной съёмкой тех же ID растений, показавшая измеримую разницу, покажет, что предел относится к этому материалу, а не к обработке.
+  alternatives_en:
+  - No effect is established because the material cannot show it, not because there is none.
+  alternatives_ru:
+  - Эффект не установлен, потому что материал его показать не может, а не потому что его нет.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-conclusion-attribution-only
+  claim_en: The study concludes that the material gives checkable labels of the 17th channel and a documentable look of young seedlings, enough for preliminary attribution and planning the next experiment but not for establishing an effect of CH17, crystals or coils.
+  claim_ru: Исследование заключает, что материал даёт проверяемые метки 17-го канала и документируемый вид молодых сеянцев; этого достаточно для предварительной атрибуции и планирования следующего опыта, но недостаточно для установления эффекта CH17, кристаллов или катушек.
+  type: review-statement
+  polarity: 'null'
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:123
+    quote: Этого достаточно для предварительной атрибуции и планирования следующего опыта, но недостаточно для установления эффекта CH17, кристаллов или катушек.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-status-no-group-log
+  claim_en: The study states that group assignment and exposure mode of the 2026-11-28 series are not confirmed by a log and that the material was supplied by the user as a new experiment with crystals of the 17th channel and coils.
+  claim_ru: Исследование заявляет, что назначение групп и режим экспозиции серии 2026-11-28 не подтверждены журналом, а материал предоставлен пользователем как новый опыт с кристаллами 17-го канала и катушками.
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:5
+    quote: Назначение групп и режим экспозиции не подтверждены журналом.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-no-dates-no-species
+  claim_en: The study records that sowing, emergence and treatment dates are absent, and that species, age and BBCH stage of the seedlings are not established.
+  claim_ru: Исследование фиксирует, что даты посева, появления всходов и обработки отсутствуют, а вид, возраст и стадия BBCH сеянцев не установлены.
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:29
+    quote: Даты посева, появления всходов и обработки отсутствуют.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:12
+    quote: точный вид, возраст и стадия BBCH не установлены.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-mp4-timestamp-weak
+  claim_en: The MP4 metadata carry creation_time=2026-11-28T20:53:44Z; the study treats this as a technical tag, not independent evidence of when the experiment was done.
+  claim_ru: Метаданные MP4 содержат creation_time=2026-11-28T20:53:44Z; исследование считает это техническим тегом, а не независимым доказательством времени опыта.
+  type: observation
+  polarity: positive
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:29
+    quote: это технический тег, не независимое доказательство времени опыта.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-photos-screen-captures
+  claim_en: The two JPEG photos contain black bars and an on-screen indicator and look like screenshots close to the video at about 8 s and 5 s; their exact origin is not confirmed, so they cannot be counted as independent biological replicates.
+  claim_ru: Два JPEG содержат чёрные полосы и экранный индикатор, похожи на снимки экрана и близки видео около 8 и 5 с; их точное происхождение не подтверждено, поэтому считать их независимыми биологическими повторами нельзя.
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:27
+    quote: визуально близки видео около 8 и 5 с соответственно
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:27
+    quote: считать их независимыми биологическими повторами нельзя.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Camera metadata or the researcher confirming the photos were taken separately from different plants.
+  falsifiable_by_ru: Метаданные камеры или подтверждение исследователя, что фото сняты отдельно с разных растений.
+  alternatives_en:
+  - The photos may be genuine separate shots of different plants whose framing only resembles video frames.
+  alternatives_ru:
+  - Фото могут быть настоящими отдельными снимками разных растений, а сходство с кадрами видео лишь по ракурсу.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-frames-not-independent
+  claim_en: The study states that 27 frames of one short video do not give n=27 and are views of one short showing, not 27 independent observations; photos resembling stills add no independent replicates.
+  claim_ru: Исследование заявляет, что 27 кадров одного короткого видео не дают n=27 и являются ракурсами одного короткого показа, а не 27 независимыми наблюдениями; фото, похожие на стоп-кадры, не добавляют независимых повторов.
+  type: review-statement
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:96
+    quote: 27 кадров одного короткого видео не дают n=27.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/GALLERY.md:5
+    quote: Это ракурсы одного короткого показа, не 27 независимых наблюдений.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Evidence that the frames show distinct, independently treated plants with known IDs.
+  falsifiable_by_ru: Свидетельство, что кадры показывают разные, независимо обработанные растения с известными ID.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en:
+  - 'Pseudoreplication applies: frames of one plant are correlated.'
+  assumptions_ru:
+  - 'Действует псевдорепликация: кадры одного растения коррелированы.'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-frame-extraction-method
+  claim_en: The series was processed by taking every 15th frame (indices 0 to 390) of the 405-frame 30 fps video, giving 27 frames at 0.5 s steps from 0.0 to 13.0 s with no cropping.
+  claim_ru: 'Серию обработали выбором каждого 15-го кадра (индексы 0-390) из 405-кадрового видео 30 fps: 27 кадров с шагом 0,5 с от 0,0 до 13,0 с без обрезания.'
+  type: method
+  polarity: positive
+  scope_en: Video 704x1280, H.264, 30 fps, 13.5 s
+  scope_ru: Видео 704x1280, H.264, 30 fps, 13,5 с
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:84
+    quote: '`ffmpeg select=not(mod(n,15))` выбрал индексы 0,15,…,390.'
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/GALLERY.md:5
+    quote: Выбран каждый 15-й исходный кадр, от 0 до 390, при 30 fps.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-not-blind-no-accuracy
+  claim_en: The study states the review was not a blind test (the assistant knew the hypothesis and saw the labels), so no guessing accuracy or probability of effect is computed.
+  claim_ru: Исследование заявляет, что просмотр не был слепым тестом (ассистент знал гипотезу и видел этикетки), поэтому «точность угадывания» и вероятность эффекта не вычисляются.
+  type: method
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:41
+    quote: '**Не является слепым тестом:** ассистент знает гипотезу и видит этикетки.'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-crystal-coil-not-visible
+  claim_en: The study states that crystals and coils are not visible on the selected frames, so their groups cannot be separated; materials cannot separate crystal from coil contribution, actual physical exposure or mechanism.
+  claim_ru: Исследование заявляет, что кристаллы и катушки на выбранных кадрах не видны, поэтому их группы разделить нельзя; материалы не позволяют разделить вклад кристалла и катушки, фактическую физическую экспозицию и механизм.
+  type: null-result
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:41
+    quote: Кристаллы и катушки на выбранных кадрах не видны; разделить их группы нельзя.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:97
+    quote: Материалы недостаточны для различения вклада кристалла и катушки
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-no-extensive-necrosis
+  claim_en: On the shown parts of the seedlings the study sees no obvious extensive necrosis, and it states this is not a negative test for disease because roots, leaf turnover and part of the base are not shown.
+  claim_ru: На показанных участках сеянцев исследование не видит очевидного обширного некроза и оговаривает, что это не отрицательный тест на заболевание, так как корни, оборот листьев и часть основания не показаны.
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:73
+    quote: На показанных участках нет очевидного обширного некроза
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Close-up or whole-plant imaging with roots and base showing lesions or necrosis.
+  falsifiable_by_ru: Съёмка крупным планом или всего растения с корнями и основанием, показывающая поражения или некроз.
+  alternatives_en:
+  - Visual impression from hand-held frames; lesions may exist outside the view.
+  alternatives_ru:
+  - Визуальное впечатление по кадрам с руки; поражения могут быть вне кадра.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-seedling-visible-structures
+  claim_en: 'The study describes young plants with several visible leaf organs: paired broad lower organs consistent with cotyledons and small central structures as probable young growth; species, age and BBCH stage are not established.'
+  claim_ru: 'Исследование описывает молодые растения с несколькими видимыми листовыми органами: парные широкие нижние органы согласуются с семядолями, небольшие центральные структуры вероятно являются молодым приростом; вид, возраст и стадия BBCH не установлены.'
+  type: observation
+  polarity: positive
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:68
+    quote: Парные широкие нижние органы согласуются с семядолями; небольшие центральные структуры — вероятный молодой прирост
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:67
+    quote: Молодые растения с несколькими видимыми листовыми органами; ранний вегетативный этап вероятен
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Species identification with a key showing the organs are true leaves, or imaging at a later age.
+  falsifiable_by_ru: Определение вида по ключу, показывающее, что органы являются настоящими листьями, либо съёмка в более позднем возрасте.
+  alternatives_en:
+  - Paired organs may be true leaves of an older plant, not cotyledons.
+  alternatives_ru:
+  - Парные органы могут быть настоящими листьями более старого растения, а не семядолями.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-structure-not-change
+  claim_en: 'The study states that visible structure is not structural change: without a "before" record, an age-matched control and confirmed identity, additional nodes, larger leaf area or accelerated development cannot be claimed.'
+  claim_ru: 'Исследование заявляет, что видимая структура не равна структурному изменению: без записи «до», возрастного контроля и подтверждения идентичности нельзя утверждать появление дополнительных узлов, увеличение листовой площади или ускорение развития.'
+  type: review-statement
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:78
+    quote: '**Структура ≠ структурное изменение.**'
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:78
+    quote: Без «до», возрастного контроля и подтверждения идентичности нельзя утверждать
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-macro-no-cells
+  claim_en: The study states that macro photography of the new series does not resolve cells and nuclei, so the microscopy metrics of the article are not applicable to it.
+  claim_ru: Исследование заявляет, что макросъёмка новой серии не разрешает клетки и ядра, поэтому метрики микроскопии из статьи к ней неприменимы.
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:76
+    quote: Макросъёмка не разрешает клетки и ядра
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:31
+    quote: На нынешних крупных планах нельзя оценить ядра, клеточную мозаику или её фрактальную размерность.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-image-metrics-technical
+  claim_en: The study computed whole-frame mean brightness, grey-level standard deviation and discrete-Laplacian variance, and states these are technical image metrics, not biological measures and not comparable sharpness scores; they were not used to pick CH17.
+  claim_ru: Исследование рассчитало среднюю яркость, стандартное отклонение серого и дисперсию дискретного лапласиана на целом кадре и заявляет, что это технические показатели изображения, а не биологические и не сопоставимые оценки резкости; они не использовались для выбора CH17.
+  type: method
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:87
+    quote: Это **технические показатели изображения**, зависящие от кожи, грунта и движения; не биологические показатели
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-analyses-not-performed
+  claim_en: The study states it did not perform mm morphometry, leaf area, biomass, statistical tests or a neural-network classifier on the new series, because the necessary starting conditions are missing.
+  claim_ru: Исследование заявляет, что на новой серии не выполнялись морфометрия в мм, площадь листьев, биомасса, статистические тесты и нейросетевой классификатор, так как нет необходимых исходных условий.
+  type: method
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:88
+    quote: Морфометрия в мм, площадь листьев, биомасса, статистические тесты и нейросетевой классификатор **не выполнялись**
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-gaps-no-control-no-scale
+  claim_en: 'The study lists blocking gaps: no group map, full protocol, species, age, exposure time or dose; no confirmed age-matched paired control; no ruler in the plant plane; hands cover nodes and change leaf tilt.'
+  claim_ru: 'Исследование перечисляет мешающие пробелы: нет карты групп, полного протокола, вида, возраста, времени и дозы экспозиции; нет подтверждённого парного контроля того же возраста; нет линейки в плоскости растения; ладони закрывают узлы и меняют наклон листьев.'
+  type: observation
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:92
+    quote: Нет карты групп, полного протокола, вида/сорта, возраста, времени и дозы экспозиции.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:95
+    quote: Нет подтверждённого парного контроля того же возраста.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:94
+    quote: Нет линейки в плоскости растения
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-independent-unit-tray
+  claim_en: The study recommends that, when the whole tray is exposed, the independent unit is the tray or exposure set-up, not each frame or each leaf.
+  claim_ru: Исследование рекомендует, что при воздействии на лоток целиком независимой единицей является лоток или экспозиционная установка, а не каждый кадр или каждый лист.
+  type: method
+  polarity: positive
+  scope_en: Design recommendation for the next experiment
+  scope_ru: Рекомендация по дизайну следующего опыта
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:108
+    quote: Если воздействуют на лоток целиком, независимая единица — лоток/экспозиционная установка, а не каждый кадр или каждый лист.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-design-2x2-sham
+  claim_en: The study recommends a 2x2 factorial design (no crystal/no active coil; crystal alone; active coil alone; both) with sham coil and sham crystal to separate the claimed action from heating, shading and physical presence.
+  claim_ru: Исследование рекомендует факторную схему 2x2 (без кристалла и без активной катушки; кристалл отдельно; катушка отдельно; сочетание) с sham-катушкой и sham-кристаллом, чтобы отделить заявленное воздействие от нагрева, затенения и физического присутствия.
+  type: method
+  polarity: positive
+  scope_en: Design recommendation for the next experiment
+  scope_ru: Рекомендация по дизайну следующего опыта
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:106
+    quote: факторная схема 2×2
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:106
+    quote: Предусмотреть sham-катушку и sham-кристалл
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-endpoints-prespecified
+  claim_en: 'The study recommends choosing the primary endpoint and date before viewing results, with endpoints: emergence share, days to a defined true leaf, number of true leaves, calibrated area or height, fresh and dry mass.'
+  claim_ru: 'Исследование рекомендует выбрать первичную точку и дату до просмотра результатов; конечные точки: процент всходов, дни до раскрытия заранее определённого настоящего листа, число настоящих листьев, калиброванная площадь или высота, свежая и сухая масса.'
+  type: method
+  polarity: positive
+  scope_en: Design recommendation for the next experiment
+  scope_ru: Рекомендация по дизайну следующего опыта
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:108
+    quote: Выбрать первичную точку и дату до просмотра результатов.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-model-check-split-by-plant
+  claim_en: The study recommends that model checks split train and test by plant and imaging session, not by frame, and states that agreement of several models does not replace biological replication.
+  claim_ru: Исследование рекомендует при проверке моделями разбивать train/test по растению и съёмочной сессии, а не по кадру, и заявляет, что совпадение нескольких моделей не заменяет биологическую репликацию.
+  type: method
+  polarity: positive
+  scope_en: Design recommendation for the next experiment
+  scope_ru: Рекомендация по дизайну следующего опыта
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:110
+    quote: разбивать train/test по растению и съёмочной сессии, не по кадру.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:110
+    quote: Совпадение нескольких моделей не заменяет биологическую репликацию.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-ch17-software-id
+  claim_en: The ASRP article (10.66082/asrp-2026-003) reports that CH17 is a programme identifier of a mode, that growth enhancement was noticed post hoc on yeast, and that the physical parameters of the mode are closed; so CH17 does not mean 17 Hz and has no established visual signature on a plant.
+  claim_ru: Статья ASRP (10.66082/asrp-2026-003) сообщает, что CH17 - программный идентификатор режима, усиление роста замечено апостериорно на дрожжах, а физические параметры режима закрыты; поэтому CH17 не означает 17 Гц и не имеет установленного визуального «отпечатка» на растении.
+  type: review-statement
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:17
+    quote: CH17 — программный идентификатор режима; усиление роста замечено апостериорно на дрожжах. Физические параметры режима закрыты
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A publication of the physical parameters of CH17 or a pre-registered test showing a reproducible plant phenotype tied to it.
+  falsifiable_by_ru: Публикация физических параметров CH17 либо предрегистрированный тест, показывающий воспроизводимый фенотип растения, связанный с ним.
+  alternatives_en:
+  - The post-hoc origin of the signal means the yeast result is hypothesis-generating only.
+  alternatives_ru:
+  - Апостериорное происхождение сигнала означает, что результат на дрожжах только порождает гипотезу.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-yeast-cycles
+  claim_en: The ASRP article reports that in yeast cycles 2-3 the mean count for CH17 was 205 against 112 for control (+83%), while in cycle 1 the direction was contradictory.
+  claim_ru: Статья ASRP сообщает, что в циклах дрожжей 2-3 средний счёт CH17 составил 205 против 112 у контроля (+83%), а в цикле 1 общая направленность противоречива.
+  type: observation
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:18
+    quote: В циклах дрожжей 2–3 средний счёт CH17 205 против 112 у контроля (+83%); в цикле 1 общая направленность противоречива
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +83%
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Re-analysis of the yeast counts with cycle 1 included in a pooled model that shows no CH17 effect, or a replication with no difference.
+  falsifiable_by_ru: Пересчёт счётов дрожжей в объединённой модели с циклом 1, не показывающий эффекта CH17, либо повтор без разницы.
+  alternatives_en:
+  - Selecting cycles 2-3 after seeing cycle 1 may inflate the effect.
+  - Batch or day differences between cycles.
+  alternatives_ru:
+  - Отбор циклов 2-3 после просмотра цикла 1 мог завысить эффект.
+  - Различия партий или дней между циклами.
+  assumptions_en:
+  - Counts are comparable between groups and cycles.
+  assumptions_ru:
+  - Счёты сопоставимы между группами и циклами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-biomass-kale-radish
+  claim_en: The ASRP article reports self-reported biomass of about +34% for kale and about -21% for radish, three replicates each; the study states the sign depends on the data and a negative result cannot be renamed positive.
+  claim_ru: 'Статья ASRP сообщает самоотчётную биомассу: около +34% у кейла и около -21% у редиса, по три повторности; исследование заявляет, что знак зависит от данных и отрицательный результат нельзя переименовать в положительный.'
+  type: observation
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:19
+    quote: 'Самоотчётная биомасса: кейл около +34%, редис около −21%, по три повторности'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:19
+    quote: отрицательный результат нельзя переименовать в положительный
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 3
+    p: null
+  falsifiable_by_en: Raw per-replicate biomass tables that give different group means, or a larger replicate set that reverses either sign.
+  falsifiable_by_ru: Первичные таблицы биомассы по повторностям с другими средними групп либо больший набор повторностей, меняющий любой знак.
+  alternatives_en:
+  - With n=3 per crop the +34% and -21% can both be sampling noise.
+  - Group labels may be swapped (see the radish +28% note).
+  alternatives_ru:
+  - При n=3 на культуру и +34%, и -21% могут быть выборочным шумом.
+  - Метки групп могли быть перепутаны (см. замечание о +28% у редиса).
+  assumptions_en:
+  - Biomass was measured by one protocol across groups.
+  assumptions_ru:
+  - Биомасса измерялась по единому протоколу во всех группах.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-radish-swapped-hypothesis
+  claim_en: The ASRP article reports that +28% for radish arises only under the assumption of swapped groups; the study states this is an unproven hypothesis, not a corrected result.
+  claim_ru: Статья ASRP сообщает, что +28% у редиса появляется только при предположении о перепутанных группах; исследование заявляет, что это недоказанная гипотеза, а не исправленный результат.
+  type: observation
+  polarity: 'null'
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:20
+    quote: +28% у редиса появляется только при предположении перепутанных групп
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:20
+    quote: Это недоказанная гипотеза, а не исправленный результат
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A group log or sample-allocation record confirming or ruling out the swap.
+  falsifiable_by_ru: Журнал групп или запись распределения образцов, подтверждающие или исключающие перепутывание.
+  alternatives_en:
+  - The radish result is simply negative and the swap idea is post-hoc rescue.
+  alternatives_ru:
+  - Результат по редису просто отрицательный, а идея перепутывания - апостериорное спасение.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-microscopy-52-frames
+  claim_en: The ASRP article reports 52 micrographs of broccoli epidermis, 34 control and 18 treated, with CH17+CH19 treatment and a transferred fractal; the study states this is not isolated CH17, not evidence for the crystal apart from the coil, and not macro photography of the new seedlings.
+  claim_ru: Статья ASRP сообщает о 52 микрофото эпидермиса брокколи, 34 контрольных и 18 обработанных, обработка CH17+CH19 с перенесённым фракталом; исследование заявляет, что это не изолированный CH17, не доказательство действия кристалла отдельно от катушки и не макросъёмка новых сеянцев.
+  type: observation
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:21
+    quote: '52 микрофото эпидермиса брокколи: 34 контрольных и 18 обработанных; обработка CH17+CH19 с перенесённым фракталом'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 52
+    p: null
+  falsifiable_by_en: Per-plant records showing the 52 frames came from enough independent plants for each arm, or a treatment log listing CH17 alone.
+  falsifiable_by_ru: Записи по растениям, показывающие, что 52 кадра получены с достаточного числа независимых растений в каждой группе, либо журнал обработки только с CH17.
+  alternatives_en:
+  - The combined CH17+CH19 treatment may drive any difference.
+  alternatives_ru:
+  - Любую разницу может давать комбинированная обработка CH17+CH19.
+  assumptions_en:
+  - Frames count here as the unit of analysis in the article (n=52).
+  assumptions_ru:
+  - Единица анализа в статье - кадр (n=52).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-dinov2-metrics
+  claim_en: The ASRP article reports for the 52 micrographs a DINOv2 balanced accuracy of 92%, permutation p=0.001, nuclei area share +55% and coherence +6.4%; the study states the classifier separated earlier frame sets, not the channel on unknown plants.
+  claim_ru: Статья ASRP сообщает для 52 микрофото balanced accuracy DINOv2 92%, permutation p=0,001, долю площади ядер +55% и когерентность +6,4%; исследование заявляет, что классификатор различал прежние наборы кадров, а не определял канал на неизвестных растениях.
+  type: observation
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: simulation
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:22
+    quote: 'DINOv2: balanced accuracy 92%, permutation p=0,001; доля площади ядер +55%; когерентность +6,4%'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:22
+    quote: Классификатор различал прежние наборы кадров, а не определял канал на неизвестных растениях
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: balanced accuracy 0.92
+    ci: null
+    n: 52
+    p: 0.001
+  falsifiable_by_en: A leave-one-plant-out or leave-one-leaf-out DINOv2 run on the same 52 frames with balanced accuracy near chance, or on frames from a new session.
+  falsifiable_by_ru: Прогон DINOv2 по принципу leave-one-plant/leaf-out на тех же 52 кадрах с balanced accuracy около случайного уровня либо на кадрах новой сессии.
+  alternatives_en:
+  - Frames of one leaf or plant fall in both train and test, so the model may recognise leaf or session, not treatment.
+  - Unstandardised imaging conditions.
+  alternatives_ru:
+  - Кадры одного листа или растения попадают и в обучение, и в тест, и модель может узнавать лист или сессию, а не обработку.
+  - Нестандартизированные условия съёмки.
+  assumptions_en:
+  - Control and treated frames differ only by treatment.
+  assumptions_ru:
+  - Контрольные и обработанные кадры различаются только обработкой.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-own-limitations
+  claim_en: 'The ASRP article reports its own limitations: no split by leaf or plant, possible train-test leakage, unstandardised imaging, and a blind LLM panel at about 51%; the study concludes 92% accuracy cannot be promised for new photos and many frames of one plant are not many independent replicates.'
+  claim_ru: 'Статья ASRP сообщает собственные ограничения: нет разбиения по листу или растению, возможна утечка между обучением и тестом, условия съёмки не стандартизированы, слепая LLM-панель дала около 51%; исследование заключает, что нельзя обещать 92% точности на новых фото, а много кадров одного растения не дают много независимых повторов.'
+  type: null-result
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:23
+    quote: Нет разбиения по листу/растению, возможна утечка между обучением и тестом; условия съёмки не стандартизированы; слепая LLM-панель около 51%
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A blind LLM panel on new standardised frames with accuracy clearly above chance and a plant-level split.
+  falsifiable_by_ru: Слепая LLM-панель на новых стандартизированных кадрах с точностью заметно выше случайной и разбиением по растениям.
+  alternatives_en:
+  - A blind LLM panel at about 51% is near chance and does not support a visible CH17 signature.
+  alternatives_ru:
+  - Слепая LLM-панель около 51% близка к случайности и не поддерживает видимый признак CH17.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-plant-conclusions-preliminary
+  claim_en: The ASRP article reports that plant conclusions are preliminary and require an RCT, identical conditions, explicit labels and quantitative endpoints; the study concludes the new series is a documented observation, not confirmation of a mechanism.
+  claim_ru: Статья ASRP сообщает, что растительные выводы предварительны и требуют РКИ, одинаковых условий, явных меток и количественных точек; исследование заключает, что новая серия - документированное наблюдение, а не подтверждение механизма.
+  type: review-statement
+  polarity: 'null'
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:24
+    quote: Растительные выводы предварительны; требуется РКИ, одинаковые условия, явные метки, количественные точки
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-methods-agree-not-replication
+  claim_en: The study states that agreement of several methods on the same pixels is not independent biological replication, and that the article itself acknowledges this.
+  claim_ru: Исследование заявляет, что согласие нескольких методов на одних пикселях не равно независимой биологической репликации, и что сама статья это признаёт.
+  type: review-statement
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:37
+    quote: Согласие нескольких методов на одних пикселях не равно независимой биологической репликации; сама статья это признаёт.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-review-not-independent
+  claim_en: The study states that its article review is a reading of the published text, not an independent check of the primary experiments, and that the bibliography was not checked against every external publication.
+  claim_ru: Исследование заявляет, что его разбор статьи - прочтение опубликованного текста, а не независимая проверка первичных экспериментов, и что библиография не проверялась по каждой внешней публикации.
+  type: method
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:5
+    quote: Это разбор опубликованного текста, не независимая проверка первичных экспериментов
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:9
+    quote: Библиография не проверялась по каждой внешней публикации.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-article-open-access-pdf
+  claim_en: The study reports that the public API of asrp.science returned access.mode=open with a link to the Russian PDF, which was downloaded without authorisation and read in full by pdftotext; the PDF states issue No. 3, June 2026, DOI 10.66082/asrp-2026-003.
+  claim_ru: Исследование сообщает, что публичный API asrp.science вернул access.mode=open со ссылкой на русский PDF, который скачан без авторизации и прочитан целиком через pdftotext; в PDF указан выпуск №3, июнь 2026, DOI 10.66082/asrp-2026-003.
+  type: observation
+  polarity: positive
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:9
+    quote: сообщил `access.mode=open` и ссылку на
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:11
+    quote: В PDF указан выпуск №3, июнь 2026
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-random-level-claim
+  claim_en: 'The study criticises the article phrase that without an effect the models would give a random level as too strong: models can separate imaging sessions, background, labelling and batches without any causal treatment effect.'
+  claim_ru: 'Исследование критикует формулировку статьи «при отсутствии эффекта модели давали бы случайный уровень» как слишком сильную: модели могут различать съёмочные сессии, фон, маркировку и партии без причинного эффекта воздействия.'
+  type: review-statement
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:36
+    quote: модели могут различать съёмочные сессии, фон, маркировку и партии без причинного эффекта воздействия.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A classifier trained with session, background and batch balanced across arms that still separates control from treated well above chance.
+  falsifiable_by_ru: Классификатор, обученный при сбалансированных по группам сессии, фоне и партии и всё же различающий контроль и обработку заметно выше случайного уровня.
+  alternatives_en:
+  - Session, background, labelling or batch confounds explain the separation.
+  alternatives_ru:
+  - Разделение объясняют сессия, фон, маркировка или партия.
+  assumptions_en:
+  - Imaging conditions were not standardised (as the article admits).
+  assumptions_ru:
+  - Условия съёмки не стандартизированы (как признаёт статья).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-plasma-p-multiple
+  claim_en: The study states that for plasma p=0.027 does not keep significance after the multiple-comparison correction specified by the authors (article p. 3), so it cannot be carried into a claim of a confirmed mechanism.
+  claim_ru: Исследование заявляет, что для плазмы p=0,027 не сохраняет значимость после указанной авторами поправки на множественные сравнения (с. 3 статьи), поэтому его нельзя переносить в утверждение о подтверждённом механизме.
+  type: null-result
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:38
+    quote: Для плазмы p=0,027 не сохраняет значимость после указанной авторами поправки на множественные сравнения (с. 3)
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: 0.027
+  falsifiable_by_en: A recomputation with the authors correction that leaves the plasma result significant, or an independent plasma replication.
+  falsifiable_by_ru: Пересчёт по поправке авторов, при котором результат по плазме остаётся значимым, либо независимая репликация на плазме.
+  alternatives_en:
+  - The plasma effect may be noise under multiple testing.
+  alternatives_ru:
+  - Эффект на плазме может быть шумом при множественных сравнениях.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-patent-wording
+  claim_en: The study states that the article phrase "protected by a patent" (p. 2 and reference [3]) contradicts p. 10, which states a patent application under examination and no granted patent; the correct wording is "patent application".
+  claim_ru: Исследование заявляет, что фраза статьи «защищена патентом» (с. 2 и ссылка [3]) расходится с с. 10, где указана заявка на экспертизе и отсутствие выданного патента; корректно писать «патентная заявка».
+  type: review-statement
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:39
+    quote: 'расходится с с. 10: там прямо указана заявка на экспертизе и отсутствие выданного патента.'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A granted patent number for the technology.
+  falsifiable_by_ru: Номер выданного патента на технологию.
+  alternatives_en:
+  - The phrase may refer to a different, granted patent not cited on p. 10.
+  alternatives_ru:
+  - Фраза может относиться к другому, выданному патенту, не названному на с. 10.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-preregistration
+  claim_en: 'The study states that the article preregistration statement must be read with notes [1-2]: a framework registration is not a pre-fixed analysis of CH17, and the second record is described as non-public.'
+  claim_ru: 'Исследование заявляет, что заявление статьи о предрегистрации надо читать вместе с примечаниями [1-2]: рамочная регистрация не является заранее зафиксированным анализом CH17, а вторая запись описана как непубличная.'
+  type: review-statement
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:40
+    quote: рамочная регистрация не является заранее зафиксированным анализом CH17; вторая запись описана как непубличная.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A time-stamped public registration that names CH17 and the analysis plan before the data.
+  falsifiable_by_ru: Публичная регистрация с отметкой времени, называющая CH17 и план анализа до получения данных.
+  alternatives_en:
+  - Without a CH17-specific registration the work is exploratory, not pre-registered (E3 not met).
+  alternatives_ru:
+  - Без регистрации именно по CH17 работа исследовательская, а не предрегистрированная (E3 не выполнен).
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-repo-phrase-outdated
+  claim_en: The study states that the earlier repository phrase "no result entered a publication" is outdated relative to the found article, while the existence of a publication does not turn preliminary results into confirmatory ones.
+  claim_ru: Исследование заявляет, что прежняя фраза репозитория «нет результата, вошедшего в публикацию» устарела относительно найденной статьи, но наличие публикации не превращает предварительные результаты в подтверждающие.
+  type: review-statement
+  polarity: 'null'
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:41
+    quote: Ранее существовавшая фраза репозитория «нет результата, вошедшего в публикацию» устарела относительно найденной статьи.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-bigger-equals-ch17-unreliable
+  claim_en: The study states that the article gives a direction of hypothesis but no rule for recognising the channel from a photograph, and that the radish data show why the rule "bigger = CH17" is unreliable.
+  claim_ru: Исследование заявляет, что статья даёт направление гипотезы, но не правило распознавания канала по фотографии, а данные по редису показывают, почему правило «крупнее = CH17» ненадёжно.
+  type: review-statement
+  polarity: negative
+  scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
+  scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая проверка первичных экспериментов
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:45
+    quote: '**Статья даёт направление гипотезы, но не правило распознавания канала по фотографии.**'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:45
+    quote: данные по редису показывают, почему правило «крупнее = CH17» ненадёжно.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A validated, pre-specified size or morphology rule that identifies CH17 plants above chance on held-out plants.
+  falsifiable_by_ru: Валидированное заранее заданное правило по размеру или морфологии, определяющее растения CH17 выше случайного на отложенных растениях.
+  alternatives_en:
+  - Kale +34% and radish -21% point in opposite directions, so size alone cannot mark the treatment.
+  alternatives_ru:
+  - Кейл +34% и редис -21% идут в противоположные стороны, поэтому размер сам по себе не маркирует обработку.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-label-confirms-labelling-only
+  claim_en: The study states that even a legible label confirms only the labelling of a sample, and the actual exposure mode is confirmed only by the experiment log.
+  claim_ru: Исследование заявляет, что даже читаемая метка подтверждает лишь маркировку образца, а фактический режим экспозиции подтверждается журналом опыта.
+  type: review-statement
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:45
+    quote: Даже читаемая метка подтверждает лишь маркировку образца; фактический режим экспозиции подтверждается журналом опыта.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-critique-combined-group-inseparable
+  claim_en: The study states that from a combined group the contributions of the two factors (crystal and coil) cannot be separated.
+  claim_ru: Исследование заявляет, что из комбинированной группы невозможно разделить вклады двух факторов (кристалла и катушки).
+  type: review-statement
+  polarity: negative
+  scope_en: Single 13.5 s video and 2 photos of seedlings received from the researcher, 2026-11-28; group assignment and exposure not confirmed by a log
+  scope_ru: Одно видео 13,5 с и 2 фото сеянцев, полученные от исследователя 2026-11-28; назначение групп и экспозиция не подтверждены журналом
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:32
+    quote: Из комбинированной группы невозможно разделить вклады двух факторов.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-physiologist-http-401
+  claim_en: The attempt to invoke the agent PLANT_PHYSIOLOGIST failed with FAILED_PROVIDER / FAIL_AUTH, HTTP 401 (provider Anthropic, model claude-haiku-4-5-20251001), and returned no answer; the study states the agent panel was not completed and its part remains partly blocked.
+  claim_ru: Попытка вызвать агента PLANT_PHYSIOLOGIST завершилась FAILED_PROVIDER / FAIL_AUTH, HTTP 401 (провайдер Anthropic, модель claude-haiku-4-5-20251001) без ответа; исследование заявляет, что агентная панель не завершена, а агентная часть частично заблокирована.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:15
+    quote: FAILED_PROVIDER / FAIL_AUTH, HTTP 401
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:5
+    quote: провайдер вернул HTTP 401
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:22
+    quote: Агентная часть исходного задания остаётся частично заблокированной, а не «успешной».
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The receipt evidence/physiologist-launch.json showing a status other than HTTP 401, or a successful re-invocation with an authorised provider.
+  falsifiable_by_ru: Квитанция evidence/physiologist-launch.json со статусом, отличным от HTTP 401, либо успешный повторный вызов с авторизованным провайдером.
+  alternatives_en:
+  - The failure is an authorisation or configuration problem, not a property of the agent.
+  alternatives_ru:
+  - Сбой - проблема авторизации или конфигурации, а не свойство агента.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-request-text-only
+  claim_en: The request to the physiologist agent was a text methodological one without attachments and forbade the agent to claim it saw images, so even a successful call would not be an independent visual expertise.
+  claim_ru: Запрос физиологу был текстовым методическим, без вложений, и запрещал агенту утверждать, что он видел изображения; даже успешный вызов не был бы независимой визуальной экспертизой.
+  type: method
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:18
+    quote: Запрос физиологу был **текстовым методическим**, без вложений
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-plan-wrong-routing
+  claim_en: The command asrp-act --plan selected EEG_SPECIALIST for a request about plants (a routing error), and the plan was not executed.
+  claim_ru: Команда asrp-act --plan выбрала EEG_SPECIALIST по запросу о растениях (ошибка маршрутизации); план не исполнен.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:11
+    quote: Ошибочный выбор EEG_SPECIALIST по запросу о растениях; план **не исполнен**
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The saved evidence/hierarchy-plan.json showing a plant-appropriate agent.
+  falsifiable_by_ru: Сохранённый evidence/hierarchy-plan.json с подходящим для растений агентом.
+  alternatives_en:
+  - The mis-routing may come from the wording of the request, not from the router alone.
+  alternatives_ru:
+  - Ошибка маршрутизации может быть вызвана формулировкой запроса, а не только маршрутизатором.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-orchestrate-discover-not-analysis
+  claim_en: The orchestrate and discover commands saved a distribution plan and a gap search, which are not image-analysis results; the automatic recommendations need checking for botanical fit.
+  claim_ru: Команды orchestrate и discover сохранили план распределения и поиск пробелов, которые не являются результатом анализа изображений; автоматические рекомендации требуют проверки на соответствие ботанике.
+  type: observation
+  polarity: 'null'
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:13
+    quote: Сохранён план распределения; не результат анализа изображений
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:14
+    quote: автоматические рекомендации требуют проверки на соответствие ботанике
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-factory-proposal-cold
+  claim_en: The command factory-propose for PLANT_VISUAL_PHENOTYPING_SPECIALIST produced a COLD proposal with score 0 and DO_NOT_INSTANTIATE, with tools not filled in the auto-created candidate.
+  claim_ru: Команда factory-propose для PLANT_VISUAL_PHENOTYPING_SPECIALIST создала предложение COLD с оценкой 0 и DO_NOT_INSTANTIATE; инструменты в автоматически созданном кандидате не заполнены.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:16
+    quote: Создано предложение COLD; оценка 0, DO_NOT_INSTANTIATE; инструменты в автоматически созданном кандидате не заполнены
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The saved evidence/factory-proposal.json showing a different score or state.
+  falsifiable_by_ru: Сохранённый evidence/factory-proposal.json с иным баллом или состоянием.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-specialist-proposed-not-active
+  claim_en: The specialist PLANT_VISUAL_PHENOTYPING_SPECIALIST is proposed but not activated in the central hierarchy; it is a specification, not a working autonomous agent.
+  claim_ru: Специалист PLANT_VISUAL_PHENOTYPING_SPECIALIST предложен, но не активирован в центральной иерархии; это спецификация, а не работающий автономный агент.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:27
+    quote: '**Статус:** предложен, не активирован в центральной иерархии.'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:27
+    quote: Это спецификация, не работающий автономный агент.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-validate-incomplete
+  claim_en: The validation script scripts/validate.py of the central hierarchy was started but did not finish within 90 seconds, so the partial log is not a PASS, while four local media and link tests passed and do not validate botanical conclusions.
+  claim_ru: Проверка scripts/validate.py центральной иерархии была запущена, но не завершилась в пределах 90 секунд, поэтому частичный журнал не является PASS; четыре локальных теста медиа и ссылок прошли и не валидируют ботанические выводы.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:20
+    quote: не завершилась в пределах 90 секунд
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:20
+    quote: Локальные [четыре теста медиа и ссылок](evidence/tests.log) прошли
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A completed validate.py log with PASS, or a longer-timeout run.
+  falsifiable_by_ru: Завершённый журнал validate.py с PASS либо запуск с большим таймаутом.
+  alternatives_en:
+  - The 90 s limit may be too short for the full validation, so the result says little about the hierarchy.
+  alternatives_ru:
+  - Лимит 90 с мог быть слишком коротким для полной проверки, и результат мало говорит об иерархии.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-not-done
+  claim_en: 'The study lists what was not done: an independent botanist and a sceptic were not run, phenological stages were not checked by an external model, and the new agent was not fully registered or activated.'
+  claim_ru: 'Исследование перечисляет, что не сделано: независимый ботаник и скептик не запускались, фенологические стадии не проверены внешней моделью, новый агент не зарегистрирован и не активирован полностью.'
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:22
+    quote: '**Не сделано:** запуск независимого ботаника и скептика'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-assistant-vision-not-independent
+  claim_en: The built-in vision of the current assistant was used for a preliminary description of photos and contact sheets and is not an independent agent; remote vision models through Model Vault gave no working run.
+  claim_ru: Встроенное зрение текущего ассистента использовалось для предварительного описания фото и контактных листов и не является независимым агентом; удалённые vision-модели через Model Vault не дали рабочего запуска.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:44
+    quote: Использовано, не независимый агент
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:51
+    quote: Не получен рабочий запуск
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-tools-executed-locally
+  claim_en: The study records that FFmpeg/ffprobe, Pillow/NumPy, SHA-256/Python stdlib and pdftotext with the public site API were actually executed locally for stream parsing, frame extraction, contact sheets, crops, technical metrics, integrity manifest and reading the article.
+  claim_ru: 'Исследование фиксирует, что FFmpeg/ffprobe, Pillow/NumPy, SHA-256/Python stdlib и pdftotext с публичным API сайта были реально выполнены локально: разбор потоков, извлечение кадров, контактные листы, кропы, технические метрики, манифест целостности и чтение статьи.'
+  type: method
+  polarity: positive
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:41
+    quote: '| FFmpeg / ffprobe | Выполнено локально |'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:42
+    quote: '| Pillow / NumPy | Выполнено локально |'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:45
+    quote: '| pdftotext / публичный API сайта | Выполнено |'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-tools-opencv-import-failed
+  claim_en: The study records that importing OpenCV (cv2) failed in the system Python, and states this does not mean it is missing in all environments.
+  claim_ru: Исследование фиксирует, что импорт OpenCV (cv2) в системном Python не удался, и оговаривает, что это не означает отсутствия во всех окружениях.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:46
+    quote: Системный import cv2 неуспешен
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:98
+    quote: OpenCV не импортируется в системном Python; это не означает отсутствия во всех окружениях.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-tools-proposed-not-run
+  claim_en: The study records that PlantCV, Fiji/ImageJ, SAM 2 and DINOv2 were only proposed for the new series and were not run (SAM 2 weights were not downloaded); no large models were downloaded and no paid calls beyond the failed attempt were made.
+  claim_ru: Исследование фиксирует, что PlantCV, Fiji/ImageJ, SAM 2 и DINOv2 для новой серии были только предложены и не запускались (веса SAM 2 не загружались); большие модели не скачивались, платные вызовы сверх неудачной попытки не запускались.
+  type: observation
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:47
+    quote: Предложено; не запускалось | Маски растений, морфометрия при валидации |
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:48
+    quote: Предложено; не запускалось | Ручная разметка и масштаб |
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:49
+    quote: Предложено; веса не загружались
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:50
+    quote: Предложено; не запускалось | Исследовательские эмбеддинги при независимых выборках |
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:98
+    quote: Большие модели не скачивались, платные вызовы сверх неудачной попытки не запускались.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-tools-more-tools-not-more-evidence
+  claim_en: The study states that connecting all tools without selection does not raise the strength of evidence, and that no model can restore a missing control or exposure log.
+  claim_ru: Исследование заявляет, что подключение всех инструментов без разбора не повышает доказательность, а никакая модель не восстановит отсутствующий контроль или журнал экспозиции.
+  type: review-statement
+  polarity: negative
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:54
+    quote: никакая модель не восстановит отсутствующий контроль или журнал экспозиции.
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
+- id: f-channel17-series-agent-activation-conditions
+  claim_en: 'The study sets conditions before the new agent may be activated: review the factory proposal, wrap the local pipeline as an adapter (the current script is not presented as one), add fixtures and manual masks, check train/test plant separation, configure an authorised vision provider with real receipts, and pass an independent review.'
+  claim_ru: 'Исследование задаёт условия активации нового агента: принять factory-предложение, обернуть локальный pipeline адаптером (текущий скрипт за адаптер не выдаётся), добавить фикстуры и ручные маски, проверить разделение растений между train и test, настроить авторизованный vision-провайдер с реальными receipts и пройти независимый review.'
+  type: method
+  polarity: positive
+  scope_en: Agent attempt and tool status for the 2026-11-28 series; process record
+  scope_ru: Агентная попытка и состояние инструментов по серии 2026-11-28; запись процесса
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:59
+    quote: текущий script **не выдаётся за такой адаптер**.
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:61
+    quote: Проверить, что одинаковые растения не попадают в train/test
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
