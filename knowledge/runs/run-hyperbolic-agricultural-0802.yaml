@@ -6,6 +6,13 @@ step: semantic
 models:
   main: claude-opus-5-5
 prompt_version: knowledge-semantic-appraisal-check/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+- path: knowledge/findings.yaml
+  sha256: a5a6aa8ac1c0f59758acb9e2dc9cda4939d45595b18db1a2be01670778c57a1d
+- path: knowledge/argument.yaml
+  sha256: 3a0ec99e9931106527d52d29045d1adea816bef646f6bb79bfd54bcf9df7137e
 outputs:
 - path: knowledge/sources.yaml
   sha256: 1d9f201a36f85e28f453315426acfbf2a3cd89e80da379525619f6a57f347e53
