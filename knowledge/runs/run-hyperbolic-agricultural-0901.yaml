@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-agricultural-0901
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict-priority/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: e7aff99019e16ecf57d51aa32271498aad0094fe1b8c238411935aeee09fb525
+- path: knowledge/argument.yaml
+  sha256: b7fc275f1009a2a55662c348618dfa68387d7f1de215786e8e7c267b13805145
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 138f6940170203361c9649fc2ca22275cf372b1c22cdb4dc7c83089363a0b4a1
+counts:
+  checked: 53
+  passed: 51
+  failed: 2
+failed:
+- id: f-channel17-series-article-own-limitations
+  reason: 'Type null-result does not fit: the claim lists limitations of the article (no leaf split, possible leakage,
+    unstandardised imaging); only the 51% LLM panel is a null result. Set to open, E1, external no.'
+- id: f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn
+  reason: 'Scope overreach: the README forbids comparison only for the mouldy control frame (data/photos/README.md:80);
+    the other three quotes are non-claims about measurements, RCT bins and assay validation, not a ban on
+    control-versus-treated comparison of the whole set. Set to open, E1, external no.'
+notes: 'Default-reject check of 53 priority findings (not core, not verified in runs 0601/0802, under a premise or a
+  hub claim), each quote read in context in the study files. record_status left unchanged for passes: the quotes are
+  from study files that are not stored as source text in knowledge/files, so none is set to proven.'

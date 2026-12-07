@@ -51,7 +51,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -227,7 +227,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -277,7 +277,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -330,7 +330,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -382,7 +382,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -554,7 +554,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -666,7 +666,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1402,7 +1402,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1458,7 +1458,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1576,7 +1576,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1638,7 +1638,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1703,7 +1703,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1725,7 +1725,7 @@ findings:
     check of the primary experiments
   scope_ru: Прочтение исследованием одной статьи ASRP (PDF, 11 страниц, выпуск 3, июнь 2026); не независимая
     проверка первичных экспериментов
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: case
   evidence:
@@ -1763,8 +1763,8 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1819,7 +1819,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1867,7 +1867,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2039,7 +2039,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2093,7 +2093,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2145,7 +2145,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2199,7 +2199,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2806,7 +2806,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2858,7 +2858,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3240,7 +3240,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3297,7 +3297,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3351,7 +3351,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3405,7 +3405,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3479,7 +3479,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3530,7 +3530,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3582,7 +3582,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4204,7 +4204,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4301,7 +4301,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4418,7 +4418,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4530,7 +4530,7 @@ findings:
   polarity: 'null'
   scope_en: Pilot photo set, 23 frames
   scope_ru: Пилотный набор фото, 23 кадра
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -4579,8 +4579,8 @@ findings:
   - Набор предварительный и описательный.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4744,7 +4744,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4825,7 +4825,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4879,7 +4879,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5316,7 +5316,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6335,7 +6335,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6451,7 +6451,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6702,7 +6702,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6946,7 +6946,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7379,7 +7379,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7447,7 +7447,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7511,7 +7511,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7670,7 +7670,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9237,7 +9237,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9675,7 +9675,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9889,7 +9889,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10942,7 +10942,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11580,7 +11580,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11870,7 +11870,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11972,7 +11972,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12091,7 +12091,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12136,7 +12136,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
