@@ -108,7 +108,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1520,7 +1520,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1918,7 +1918,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3635,7 +3635,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3700,7 +3700,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3927,7 +3927,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4498,7 +4498,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4975,7 +4975,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5512,7 +5512,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5990,7 +5990,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6074,7 +6074,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6251,7 +6251,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6535,7 +6535,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6818,7 +6818,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7212,7 +7212,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7593,7 +7593,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7721,7 +7721,7 @@ findings:
     18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34
     контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -7792,8 +7792,8 @@ findings:
   - В пермутационном тесте кадры считаются независимыми, что отчёт называет псевдорепликацией.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8017,7 +8017,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8071,7 +8071,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8197,7 +8197,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8309,7 +8309,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8366,7 +8366,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8411,7 +8411,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8571,7 +8571,7 @@ findings:
   scope_en: 16 frames (8/8), 6 passes of one vision-model family, neutral names, labels mapped after scoring
   scope_ru: 16 кадров (8/8), 6 проходов одного семейства vision-моделей, нейтральные имена, соответствие
     меток применено после оценки
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -8622,8 +8622,8 @@ findings:
   - Метки были скрыты от панели до фиксации оценок (указано в заметке о происхождении).
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8807,7 +8807,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8970,7 +8970,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9005,7 +9005,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9058,7 +9058,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9432,7 +9432,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9499,7 +9499,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9716,7 +9716,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9913,7 +9913,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9983,7 +9983,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10030,15 +10030,19 @@ findings:
     n: 10
     p: null
   alternatives_en:
-  - Model self-reported confidence is not a calibrated probability and carries no evidential weight on
-    its own.
+  - Model self-reported confidence is not a calibrated probability; a mean of 67 on one frame says nothing
+    about how often the model is right.
+  - The ten values cluster at 60, 65 and 70 only, so the mean may reflect a rounding habit of the model
+    rather than graded certainty.
   alternatives_ru:
-  - Заявленная моделью уверенность не является калиброванной вероятностью и сама по себе не имеет доказательного
-    веса.
+  - Заявленная моделью уверенность не является калиброванной вероятностью; среднее 67 на одном кадре ничего
+    не говорит о том, как часто модель права.
+  - Десять значений лежат только в точках 60, 65 и 70, поэтому среднее может отражать привычку модели
+    к округлению, а не градуированную уверенность.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0202
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10046,6 +10050,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
+  falsifiable_by_en: Averaging the ten confidence values in results/llm_blind/runs.json (65,65,65,65,60,70,70,70,70,70)
+    and getting a value other than 67.0 would refute the record.
+  falsifiable_by_ru: Усреднение десяти значений уверенности в results/llm_blind/runs.json (65,65,65,65,60,70,70,70,70,70)
+    с результатом, отличным от 67.0, опровергло бы запись.
+  assumptions_en:
+  - The confidence numbers in runs.json are the values the model returned, not edited afterwards.
+  - All ten runs used the same 0-100 scale.
+  assumptions_ru:
+  - Числа уверенности в runs.json - значения, которые вернула модель, без последующей правки.
+  - Все десять прогонов использовали одну шкалу 0-100.
 - id: f-radish-blind-llm-same-frame-shared-camera
   claim_en: Treated and control trays sit in one photograph, so they share the same camera, exposure and
     white balance; the study says this removes the main cross-photo confounds.
@@ -10320,7 +10334,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10385,7 +10399,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10748,7 +10762,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10809,7 +10823,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11029,7 +11043,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11292,7 +11306,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11391,7 +11405,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11583,7 +11597,7 @@ findings:
   polarity: negative
   scope_en: Repository state
   scope_ru: Состояние репозитория
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -11607,20 +11621,29 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A document in the repository that describes the emitter hardware.
-  falsifiable_by_ru: Документ в репозитории с описанием аппаратуры излучателя.
+  falsifiable_by_en: A committed document that describes the emitter hardware (model, power, geometry,
+    drive electronics) would refute the statement; a search of guide/ and protocols/ that finds only the
+    exposure table (10 cm, 60 min) confirms the narrower claim that the guide says so.
+  falsifiable_by_ru: Закреплённый в репозитории документ с описанием аппаратуры излучателя (модель, мощность,
+    геометрия, электроника) опроверг бы утверждение; поиск по guide/ и protocols/, находящий лишь таблицу
+    экспозиции (10 см, 60 мин), подтверждает более узкое утверждение о том, что так пишет руководство.
   alternatives_en:
-  - The emitter may be described in the patent application or sibling repositories, outside this repository.
+  - The emitter may be described in the patent application or a sibling repository outside this one, so
+    the line says only that this repository lacks it.
+  - The guide sentence is the study authors own statement; no independent search was run here.
   alternatives_ru:
-  - Излучатель может быть описан в патентной заявке или в смежных репозиториях вне этого репозитория.
+  - Излучатель может быть описан в патентной заявке или смежном репозитории вне этого, поэтому строка
+    говорит лишь, что в этом репозитории описания нет.
+  - Предложение руководства - собственное утверждение авторов исследования; независимого поиска здесь
+    не выполнялось.
   assumptions_en:
-  - The search covered all files of the repository, including the guide and protocols.
+  - guide/DESIGN.md:57 is read as covering the whole repository, as the sentence says.
   assumptions_ru:
-  - Поиск охватывал все файлы репозитория, включая руководство и протоколы.
+  - guide/DESIGN.md:57 читается как относящееся ко всему репозиторию, как сказано в предложении.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11682,7 +11705,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11837,7 +11860,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11944,7 +11967,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12104,7 +12127,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-hyperbolic-agricultural-0004
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
