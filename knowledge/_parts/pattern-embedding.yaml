@@ -1,0 +1,1306 @@
+- id: f-pattern-embedding-dinov2-classifier-balanced-accuracy
+  claim_en: A logistic-regression classifier on frozen DINOv2 ViT-S/14 embeddings separates control from treated frames with balanced accuracy 0.921 (permutation p=0.001, 1000 label permutations, 5-fold stratified CV).
+  claim_ru: Логистическая регрессия на замороженных эмбеддингах DINOv2 ViT-S/14 различает контрольные и обработанные кадры со сбалансированной точностью 0,921 (permutation p=0,001; 1000 перестановок меток; 5-fold стратифицированная валидация).
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
+    quote: '| Embeddings → class (LogReg) | **0.921** | **0.001** |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:47
+    quote: The classes are **distinguishable** in DINOv2 feature space (92%, p=0.001).
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_ru.md:42
+    quote: Эмбеддинги → класс (LogReg) | **0.921** | **0.001**
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.921
+    ci: null
+    n: 52
+    p: 0.001
+  falsifiable_by_en: A leave-one-leaf-out or leaf-level permutation test on leaf-labelled frames giving accuracy near 0.5 would refute that the separation reflects class rather than sample identity. Re-running with an independent capture session of both groups with no separation would also refute it.
+  falsifiable_by_ru: Leave-one-leaf-out или permutation-тест на уровне листа на размеченных по листьям кадрах с точностью около 0,5 опроверг бы утверждение, что разделение отражает класс, а не идентичность образца. Отсутствие разделения при независимой повторной съёмке обеих групп тоже опровергло бы его.
+  alternatives_en:
+  - Frames of one sample fall into both train and test folds, so the model may learn sample appearance; the study itself says the 92% and p are inflated by this leakage.
+  - Control and treated are different physical samples or sessions, so the classifier detects batch (focus, section thickness, vignette, device, session) rather than treatment.
+  alternatives_ru:
+  - Кадры одного образца попадают и в обучающую, и в тестовую часть фолда, поэтому модель может учить «вид образца»; исследование само указывает, что 92 % и p завышены из-за такой утечки.
+  - Контроль и обработка - разные физические образцы или сессии, и классификатор ловит партию (фокус, толщина среза, виньетирование, устройство, сессия), а не эффект обработки.
+  assumptions_en:
+  - Frozen DINOv2 embeddings of eyepiece photos carry class information relevant to the question asked.
+  - Frame-level cross-validation is an acceptable first screen, though not valid inference.
+  assumptions_ru:
+  - Замороженные эмбеддинги DINOv2 для окулярных снимков несут информацию о классе, относящуюся к вопросу.
+  - Валидация по кадрам допустима как первичный скрининг, но не как строгий вывод.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-dinov2-knn-balanced-accuracy
+  claim_en: A kNN (k=5) classifier on the same DINOv2 embeddings reaches balanced accuracy 0.767 with permutation p=0.001.
+  claim_ru: Классификатор kNN (k=5) на тех же эмбеддингах DINOv2 достигает сбалансированной точности 0,767 при permutation p=0,001.
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
+    quote: '| Embeddings → class (kNN, k=5) | 0.767 | 0.001 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.767
+    ci: null
+    n: 52
+    p: 0.001
+  falsifiable_by_en: Leaf-level validation that brings kNN accuracy to chance.
+  falsifiable_by_ru: Валидация на уровне листа, снижающая точность kNN до случайной.
+  alternatives_en:
+  - Same sample-leakage and batch explanations as for the logistic-regression result.
+  alternatives_ru:
+  - Те же объяснения (утечка образцов, партия), что и для логистической регрессии.
+  assumptions_en:
+  - Frames are independent observations (not true; no leaf labels).
+  assumptions_ru:
+  - 'Кадры независимы как наблюдения (неверно: разметки по листьям нет).'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-negctrl-brightness-zoom-color-null
+  claim_en: 'Brightness, zoom and color alone do not separate control from treated frames: a logistic-regression classifier on these three proxies gives balanced accuracy 0.418 (p=0.79).'
+  claim_ru: 'Яркость, зум и цвет сами по себе не разделяют контрольные и обработанные кадры: логистическая регрессия на этих трёх проксях даёт сбалансированную точность 0,418 (p=0,79).'
+  type: null-result
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:44
+    quote: '| *Neg-control:* brightness+zoom+color → class (LogReg) | 0.418 | 0.79 (no) |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:47
+    quote: 'Negative control: brightness/zoom/color alone do **not** separate the classes (p=0.79)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.418
+    ci: null
+    n: 52
+    p: 0.79
+  falsifiable_by_en: A classifier on the same three proxies with leaf-level validation that exceeds chance would refute it; a better proxy set (e.g. focus, vignette) separating the classes would show capture drift.
+  falsifiable_by_ru: Классификатор на тех же трёх проксях с валидацией по листьям, превышающий случай, опроверг бы это; более полный набор проксей (фокус, виньетирование), разделяющий классы, показал бы дрейф условий съёмки.
+  alternatives_en:
+  - Three scalar proxies are too few to represent capture differences, so a null here does not exclude other batch effects.
+  alternatives_ru:
+  - Трёх скалярных проксей слишком мало, чтобы описать различия съёмки, поэтому ноль не исключает других эффектов партии.
+  assumptions_en:
+  - The three measured proxies are valid summaries of brightness, zoom and colour of each frame.
+  assumptions_ru:
+  - Три измеренные прокси корректно описывают яркость, зум и цвет кадра.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-embedding-signal-survives-regression
+  claim_en: After linearly regressing brightness, zoom and color out of the DINOv2 embeddings, the classifier still separates the classes with balanced accuracy 0.902 (p=0.001).
+  claim_ru: После линейного удаления яркости, зума и цвета из эмбеддингов DINOv2 классификатор по-прежнему разделяет классы со сбалансированной точностью 0,902 (p=0,001).
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:45
+    quote: '| *Neg-control:* signal after regressing out brightness/zoom/color | **0.902** | **0.001** |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:47
+    quote: the signal **survives** linearly regressing those three proxies out of the embeddings (90%, p=0.001)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.902
+    ci: null
+    n: 52
+    p: 0.001
+  falsifiable_by_en: Regressing out a richer set of capture covariates (focus, vignette, session, device) and finding accuracy falls to chance would refute that the signal is non-capture; a leaf-level test would refute the class-level reading.
+  falsifiable_by_ru: Удаление более полного набора ковариат съёмки (фокус, виньетирование, сессия, устройство) со снижением точности до случайной опровергло бы вывод о неприродности артефакта; тест на уровне листа опроверг бы классовое прочтение.
+  alternatives_en:
+  - Residual capture confounds not measured (focus, section thickness, eyepiece vignette, device/session batch) still drive the signal.
+  - Linear regression of three scalars removes at most a three-dimensional subspace; non-linear dependence on brightness/zoom/colour remains.
+  alternatives_ru:
+  - Неизмеренные остаточные конфаунды съёмки (фокус, толщина среза, виньетирование окуляра, устройство/сессия) всё ещё формируют сигнал.
+  - Линейная регрессия по трём скалярам убирает не более трёхмерного подпространства; нелинейная зависимость от яркости/зума/цвета остаётся.
+  assumptions_en:
+  - Linear residualisation is an adequate way to remove the three proxies' influence.
+  assumptions_ru:
+  - Линейная остаточная регрессия достаточно убирает влияние трёх проксей.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-permutation-null-near-chance
+  claim_en: The study argues the DINOv2 result is not overfitting because the label-permutation null distribution is centred near 0.50 balanced accuracy.
+  claim_ru: Исследование считает результат DINOv2 не переобучением, так как нулевое распределение при перестановке меток лежит около 0,50 сбалансированной точности.
+  type: method
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:79
+    quote: not overfitting (null ≈ 0.50)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - 'A permutation null cannot detect structure shared between train and test folds: with same-sample frame leakage the permuted null stays at 0.5 while true-label accuracy is inflated by sample identity.'
+  alternatives_ru:
+  - 'Permutation-null не ловит структуру, общую для обучающих и тестовых фолдов: при утечке кадров одного образца нуль остаётся 0,5, а точность с истинными метками завышена идентичностью образца.'
+  assumptions_en:
+  - Frames are exchangeable under the null (not true when frames cluster within leaves).
+  assumptions_ru:
+  - Кадры взаимозаменяемы при нулевой гипотезе (неверно, когда кадры кластеризованы по листьям).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-frame-level-leakage-inflates-92pct
+  claim_en: The study states that validation is at frame level with no leaf labels, so frames of the same sample can fall into both train and test of a fold, and both the 92% accuracy and the p-value are inflated by sample-level leakage.
+  claim_ru: Исследование заявляет, что валидация идёт на уровне кадров без разметки по листьям, кадры одного образца могут попасть и в обучение, и в тест фолда, поэтому и 92 %, и p завышены из-за утечки на уровне образца.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
+    quote: '**both the 92% and the p are inflated by sample-level leakage** (the model may learn "sample appearance" rather than biology)'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:85
+    quote: '**Pseudoreplication (main):** no frame→leaf/plant metadata; permutation and MWU are at the frame level.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Leaf labels with a leave-one-leaf-out test would measure the size of the inflation.
+  falsifiable_by_ru: Разметка по листьям и тест leave-one-leaf-out измерили бы величину завышения.
+  alternatives_en:
+  - Inflation may be small if frames of one leaf are diverse; the study gives no estimate.
+  alternatives_ru:
+  - Завышение может быть малым, если кадры одного листа разнообразны; оценки в исследовании нет.
+  assumptions_en:
+  - The same sample contributed several frames (the study says there is no frame-to-leaf metadata, so this is assumed).
+  assumptions_ru:
+  - Один образец дал несколько кадров (метаданных кадр-лист нет, поэтому это предположение).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-only-three-proxies-removed
+  claim_en: Only three measured capture proxies (brightness, zoom, color) were removed, so the correct reading is that the signal is not reducible to these three proxies, not that it is not reducible to capture conditions at all.
+  claim_ru: Удалены только три измеренные прокси съёмки (яркость, зум, цвет), поэтому корректный вывод - сигнал не сводится к этим трём проксям, а не что он не сводится к условиям съёмки вообще.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
+    quote: Only **3 measured proxies** were removed — other capture confounds (focus, section thickness, eyepiece vignette, device/session batch) were **not** controlled
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:86
+    quote: '**Residual batch confound:** only 3 scalar proxies (brightness/zoom/color) were removed — a ≤3-dim subspace'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measuring and removing focus, vignette, thickness and session labels, then retesting.
+  falsifiable_by_ru: Измерение и удаление фокуса, виньетирования, толщины и метки сессии с повторным тестом.
+  alternatives_en:
+  - Unmeasured capture differences between control and treated sets explain the whole signal.
+  alternatives_ru:
+  - Неизмеренные различия съёмки между контролем и обработкой объясняют весь сигнал.
+  assumptions_en:
+  - 'The control and treated sets were captured under non-standardised conditions (stated: varying zoom, focus, exposure).'
+  assumptions_ru:
+  - 'Контроль и обработка снимались в нестандартизованных условиях (указано: меняются зум, фокус, экспозиция).'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-nuclear-area-fraction-higher-treated
+  claim_en: Treated frames show a higher nuclear area fraction than control (median 0.146 vs 0.094, +55%; Mann-Whitney p=0.028; Cliff's delta +0.38, medium).
+  claim_ru: У обработанных кадров доля площади ядер выше, чем у контроля (медиана 0,146 против 0,094, +55 %; Mann-Whitney p=0,028; Cliff's delta +0,38, средний эффект).
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:55
+    quote: '| **Nuclear area fraction** (dimensionless) | 0.094 | 0.146 | **+55%** | 0.028 | **+0.38** (medium) |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:211
+    quote: '"nuclear_area_frac": 0.1508,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.38
+    ci: null
+    n: 52
+    p: 0.028
+  falsifiable_by_en: A leaf-level analysis in which the difference vanishes, or a replication with standardised capture showing no difference.
+  falsifiable_by_ru: Анализ на уровне листа, в котором различие исчезает, или повтор со стандартизованной съёмкой без различия.
+  alternatives_en:
+  - Sample/session differences; blob-LoG responds to focus and exposure, which differ between sets.
+  - Pseudoreplication inflates the apparent significance.
+  alternatives_ru:
+  - Различия образцов/сессий; blob-LoG зависит от фокуса и экспозиции, которые различаются между наборами.
+  - Псевдорепликация завышает кажущуюся значимость.
+  assumptions_en:
+  - Blob-LoG on dark bodies finds nuclei and not other dark structures.
+  - Frames are independent observations.
+  assumptions_ru:
+  - Blob-LoG по тёмным телам находит ядра, а не другие тёмные структуры.
+  - Кадры независимы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-nuclear-area-fraction-fails-bonferroni
+  claim_en: No multiple-comparison correction was applied; under Bonferroni (divide by 3) the nuclear area fraction (p=0.028) becomes marginal, the least robust of the quantitative arguments.
+  claim_ru: Поправка на множественные сравнения не применялась; при Bonferroni (÷3) доля площади ядер (p=0,028) становится маргинальной - наименее устойчивый из количественных доводов.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
+    quote: Under Bonferroni (÷3) the nuclear area fraction (p=0.028) becomes **marginal** (0.028×3 > 0.05)
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:87
+    quote: '**No multiple-comparison correction:** nuclear area fraction (p=0.028) fails Bonferroni (marginal); coherence/density survive.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - The 0.028 result is a chance finding among several tested metrics.
+  alternatives_ru:
+  - Результат p=0,028 - случайная находка среди нескольких проверенных метрик.
+  assumptions_en:
+  - Three p-values are the right family size for the correction; the study also computed fractal and lacunarity without tests.
+  assumptions_ru:
+  - Три p-значения - правильный размер семейства для поправки; фрактал и лакунарность считались без тестов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-nuclei-density-higher-treated
+  claim_en: Treated frames show higher nuclei density than control (median 11.4 vs 7.5, +51%; Mann-Whitney p=0.002; Cliff's delta +0.54, large), but the metric is zoom-dependent and so weaker as evidence.
+  claim_ru: У обработанных кадров плотность ядер выше, чем у контроля (медиана 11,4 против 7,5, +51 %; Mann-Whitney p=0,002; Cliff's delta +0,54, большой эффект), но метрика зависит от зума и потому слабее как доказательство.
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:56
+    quote: '| Nuclei density (zoom-dependent) | 7.5 | 11.4 | +51% | 0.002 | +0.54 (large)¹ |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:61
+    quote: ¹ Nuclei density is zoom-dependent, so weaker as evidence than the dimensionless area fraction; shown for completeness.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.54
+    ci: null
+    n: 52
+    p: 0.002
+  falsifiable_by_en: Calibrated (um/pixel) or fixed-zoom capture of both groups showing equal density would refute it.
+  falsifiable_by_ru: Калиброванная (µм/пиксель) или съёмка с фиксированным зумом обеих групп с равной плотностью опровергла бы это.
+  alternatives_en:
+  - Different zoom between sets changes apparent density without any biological change.
+  alternatives_ru:
+  - Разный зум между наборами меняет кажущуюся плотность без биологических изменений.
+  assumptions_en:
+  - 'Zoom was not equalised across frames (stated: varying zoom).'
+  assumptions_ru:
+  - 'Зум не выравнивался по кадрам (указано: зум меняется).'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-coherence-higher-treated
+  claim_en: Treated frames show higher structure-tensor coherence than control (median 0.606 vs 0.569, +6.4%; Mann-Whitney p=0.003; Cliff's delta +0.52, large).
+  claim_ru: У обработанных кадров структурная когерентность (structure tensor) выше, чем у контроля (медиана 0,606 против 0,569, +6,4 %; Mann-Whitney p=0,003; Cliff's delta +0,52, большой эффект).
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:57
+    quote: '| **Structure-tensor coherence** (scale-robust) | 0.569 | 0.606 | +6.4% | 0.003 | **+0.52** (large) |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:7
+    quote: '"coherence": 0.5492,'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.52
+    ci: null
+    n: 52
+    p: 0.003
+  falsifiable_by_en: A leaf-level or standardised-capture replication showing no coherence difference.
+  falsifiable_by_ru: Повтор на уровне листа или со стандартизованной съёмкой без различия когерентности.
+  alternatives_en:
+  - Sample/session differences in focus or sharpness change gradient orientation statistics.
+  - Frame-level pseudoreplication.
+  alternatives_ru:
+  - Различия образцов/сессий по фокусу и резкости меняют статистику ориентации градиентов.
+  - Псевдорепликация на уровне кадров.
+  assumptions_en:
+  - Structure-tensor coherence measures tissue orderedness and is scale-robust (stated).
+  assumptions_ru:
+  - Когерентность структурного тензора отражает упорядоченность ткани и устойчива к масштабу (заявлено).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-coherence-density-survive-bonferroni
+  claim_en: Structure-tensor coherence (p=0.003) and nuclei density (p=0.002) survive Bonferroni correction (divide by 3).
+  claim_ru: Когерентность структурного тензора (p=0,003) и плотность ядер (p=0,002) проходят поправку Bonferroni (÷3).
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
+    quote: coherence (0.003) and nuclei density (0.002) survive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  assumptions_en:
+  - Frame-level p-values are valid inputs for the correction (not true under pseudoreplication).
+  assumptions_ru:
+  - Кадровые p-значения пригодны для поправки (неверно при псевдорепликации).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-fractal-dimension-higher-treated
+  claim_en: Treated frames show higher box-counting fractal dimension of the cell-wall network than control (median 1.388 vs 1.234, +12.6%), with direction only and no significance test.
+  claim_ru: У обработанных кадров фрактальная размерность сети клеточных стенок (box-counting) выше, чем у контроля (медиана 1,388 против 1,234, +12,6 %); указано только направление, теста значимости нет.
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:58
+    quote: '| Fractal dimension | 1.234 | 1.388 | +12.6% | — | directional |'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
+    quote: Fractal/lacunarity have no significance test (direction only).
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A formal test on leaf-level data showing no difference, or a fractal-dimension difference reproduced in control-vs-control frames from different sessions.
+  falsifiable_by_ru: Формальный тест на данных уровня листа без различия, либо такое же различие фрактальной размерности между контрольными кадрами разных сессий.
+  alternatives_en:
+  - Box-counting dimension depends on binarisation, focus and sharpness, which varied between sets.
+  alternatives_ru:
+  - Размерность box-counting зависит от бинаризации, фокуса и резкости, которые различались между наборами.
+  assumptions_en:
+  - The box-counting estimate on cell-wall networks from uncalibrated frames is meaningful.
+  assumptions_ru:
+  - Оценка box-counting на сети клеточных стенок на некалиброванных кадрах осмысленна.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-lacunarity-lower-treated
+  claim_en: Treated frames show lower lacunarity than control (median 4.27 vs 5.82, -26.6%), with direction only and no significance test.
+  claim_ru: У обработанных кадров лакунарность ниже, чем у контроля (медиана 4,27 против 5,82, -26,6 %); указано только направление, теста значимости нет.
+  type: observation
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:59
+    quote: '| Lacunarity | 5.82 | 4.27 | −26.6% | — | directional |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A formal leaf-level test showing no lacunarity difference.
+  falsifiable_by_ru: Формальный тест на уровне листа без различия лакунарности.
+  alternatives_en:
+  - Lacunarity responds to illumination heterogeneity and vignette, which differed between sessions.
+  alternatives_ru:
+  - Лакунарность зависит от неоднородности освещения и виньетирования, различавшихся по сессиям.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-per-frame-metrics-file-contents
+  claim_en: The per-frame metrics file lists nuclear area fraction, nuclei density, coherence and blob count for each of 34 control and 18 treated frames, at frame level and uncalibrated.
+  claim_ru: Файл покадровых метрик содержит долю площади ядер, плотность ядер, когерентность и число блобов для каждого из 34 контрольных и 18 обработанных кадров; уровень кадров, без калибровки.
+  type: method
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json:2
+    quote: Per-frame nuclei+texture metrics, broccoli microgreen epidermis, control(Нулевой)/treated(Фрактал=CH17+19+fractal). FOV-cropped, uncalibrated. Frame-level (see report §6 pseudoreplication).
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-llm-panel-chance-classification
+  claim_en: In a blind panel of 6 LLM passes over 16 balanced frames (8 control, 8 treated), forced classification into treated or control was at chance (51%).
+  claim_ru: В слепой панели из 6 проходов LLM по 16 сбалансированным кадрам (8 контроль, 8 обработка) форсированная классификация была на уровне случая (51 %).
+  type: null-result
+  polarity: 'null'
+  scope_en: 16 frames (8/8), 6 passes of one vision-model family, neutral names, labels mapped after scoring
+  scope_ru: 16 кадров (8/8), 6 проходов одного семейства vision-моделей, нейтральные имена, соответствие меток применено после оценки
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+    quote: 'Forced classification — **51%** (chance): from appearance alone the models cannot reliably tell treated from control.'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:89
+    quote: '**Low power:** n=18 in the smaller class; the LLM channel is at chance (51%).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.51
+    ci: null
+    n: 16
+    p: null
+  falsifiable_by_en: A larger panel or different vision models classifying reliably above chance would refute it.
+  falsifiable_by_ru: Большая панель или другие vision-модели, классифицирующие надёжно выше случая, опровергли бы это.
+  alternatives_en:
+  - Panel passes on the same 16 frames are not independent, and a single model family may be blind to features the embedding picks up.
+  alternatives_ru:
+  - Проходы панели по одним и тем же 16 кадрам не независимы, а одно семейство моделей может не видеть признаки, которые улавливает эмбеддинг.
+  assumptions_en:
+  - Labels were hidden from the panel until scores were fixed (stated in provenance note).
+  assumptions_ru:
+  - Метки были скрыты от панели до фиксации оценок (указано в заметке о происхождении).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-llm-panel-score-lean
+  claim_en: 'In the same blind LLM panel the per-image scores lean in the treated direction: pattern complexity +4.8 and nuclei prominence +9.8 on a 0-100 scale, with no difference in color or greenness.'
+  claim_ru: 'В той же слепой панели LLM поимённые оценки смещены в сторону обработки: сложность узора +4,8 и выраженность ядер +9,8 по шкале 0-100; различий по цвету и зелёности нет.'
+  type: observation
+  polarity: positive
+  scope_en: 16 frames (8/8), 6 passes, no significance test reported
+  scope_ru: 16 кадров (8/8), 6 проходов, теста значимости нет
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+    quote: 'But per-image scores lean the **same direction**: pattern complexity +4.8, nuclei prominence +9.8 (0–100).'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:74
+    quote: The LLM channel is at **chance** (51%), only a weak lean, so it counts as confirmation only weakly.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Repeating the panel with other models and a larger frame set giving zero lean.
+  falsifiable_by_ru: Повтор панели с другими моделями и большим числом кадров без смещения.
+  alternatives_en:
+  - 'The lean is noise: classification is at chance and no test is given.'
+  alternatives_ru:
+  - 'Смещение - шум: классификация на уровне случая, теста нет.'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-llm-most-nucleated-frames-treated
+  claim_en: The two most-nucleated frames that the LLM panel confidently called altered were both treated frames.
+  claim_ru: Два кадра с наиболее выраженными ядрами, которые панель LLM уверенно назвала изменёнными, оба оказались обработанными.
+  type: observation
+  polarity: positive
+  scope_en: Two frames, anecdotal
+  scope_ru: Два кадра, анекдотично
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+    quote: The two most-nucleated frames the models confidently called altered — both were treated.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - With n=2 the match can occur by chance (about 1 in 4 under random labelling).
+  alternatives_ru:
+  - При n=2 совпадение может быть случайным (около 1 из 4 при случайной разметке).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-color-no-difference-greenness
+  claim_en: 'On the 52-frame set greenness shows no difference: the brightness-invariant metric g_chroma is equal (0.514 control vs 0.517 treated).'
+  claim_ru: 'На наборе из 52 кадров зелёность различий не показывает: яркостно-инвариантная метрика g_chroma равна (0,514 у контроля против 0,517 у обработки).'
+  type: null-result
+  polarity: 'null'
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
+    quote: the brightness-invariant metric g_chroma is equal (0.514 vs 0.517)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 52
+    p: null
+  falsifiable_by_en: A significant g_chroma difference on a standardised-capture replication.
+  falsifiable_by_ru: Значимое различие g_chroma при повторе со стандартизованной съёмкой.
+  alternatives_en:
+  - Uncontrolled white balance across phone captures could mask or create colour differences.
+  alternatives_ru:
+  - Неконтролируемый баланс белого при съёмке на телефон мог скрыть или создать различия цвета.
+  assumptions_en:
+  - g_chroma is adequately invariant to brightness.
+  assumptions_ru:
+  - g_chroma достаточно инвариантна к яркости.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-greener-lean-small-set-not-replicated
+  claim_en: The greener lean seen on the earlier 8-frame microscopy set does not replicate on the 52-frame set.
+  claim_ru: Склонность к «более зелёному» на раннем наборе из 8 кадров не воспроизводится на наборе из 52 кадров.
+  type: null-result
+  polarity: negative
+  scope_en: 8-frame pilot vs 52-frame set, both uncalibrated
+  scope_ru: пилот из 8 кадров и набор из 52 кадров, оба некалиброванные
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
+    quote: The "greener" lean seen on the small set does not replicate.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - The earlier lean was a white-balance or session artefact.
+  alternatives_ru:
+  - Раннее смещение было артефактом баланса белого или сессии.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-cell-size-no-difference
+  claim_en: An earlier 8-frame report found no difference in color or cell size between control and treated sets, and the 52-frame report states cell size and color show no difference.
+  claim_ru: Ранний отчёт на 8 кадрах не нашёл различий по цвету и размеру клеток между контролем и обработкой, а отчёт на 52 кадрах заявляет, что размер клеток и цвет различий не дают.
+  type: null-result
+  polarity: 'null'
+  scope_en: 8-frame pilot; uncalibrated frames, so absolute cell size is not measurable
+  scope_ru: пилот на 8 кадрах; кадры некалиброваны, абсолютный размер клеток не измерим
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:19
+    quote: An earlier report (`2026-07-02_microscopy-cell-structure`, 8 eyepiece frames) found no difference in color or cell size.
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:74
+    quote: Cell size and color show no difference.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - Without µm/pixel calibration and with varying zoom, a cell-size difference could be hidden.
+  alternatives_ru:
+  - Без калибровки µм/пиксель и при разном зуме различие размера клеток может быть скрыто.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-convergence-excludes-single-method-only
+  claim_en: Agreement of several readings of the same pixels (DINOv2, nuclei, coherence, fractal, lacunarity) excludes a single-method artifact but not a sample or capture confound, because under a batch difference all pixel-derived metrics shift together.
+  claim_ru: Согласие нескольких считываний одних и тех же пикселей (DINOv2, ядра, когерентность, фрактал, лакунарность) исключает артефакт одного метода, но не конфаунд образца или съёмки, поскольку при различии партий все пиксельные метрики сдвигаются вместе.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:74
+    quote: 'This excludes a **single-method** artifact, but **not** a sample/capture confound: under a batch difference all pixel-derived metrics shift together.'
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:88
+    quote: '**Correlated channels:** all are computed from the same pixels, so "convergence" does not protect against a shared sample confound.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Demonstrating that the metrics stay different in a capture-matched, leaf-labelled design.
+  falsifiable_by_ru: Показ, что метрики остаются различными в дизайне с выровненной съёмкой и разметкой по листьям.
+  alternatives_en:
+  - A real treatment effect would also shift all metrics together.
+  alternatives_ru:
+  - Реальный эффект обработки тоже сдвигал бы все метрики вместе.
+  assumptions_en:
+  - All channels share the same input frames.
+  assumptions_ru:
+  - Все каналы используют одни и те же кадры.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-conclusion-distinguishable-not-causal
+  claim_en: The study concludes that control and treated sets are reliably distinguishable at the frame level across several pixel-derived channels, but the result is preliminary and non-confirmatory and does not isolate treatment biology from sample or session differences; it is not proof of a treatment effect.
+  claim_ru: Исследование заключает, что контрольный и обработанный наборы надёжно различимы на уровне кадров по нескольким пиксельным каналам, но результат предварительный и не подтверждающий и не отделяет биологию обработки от различий образцов или сессий; это не доказательство эффекта обработки.
+  type: review-statement
+  polarity: 'null'
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:91
+    quote: It is a reproducible pattern signal, but **not proof of a treatment effect**.
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:106
+    quote: 'The result is **preliminary, non-confirmatory**: due to pseudoreplication'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Leaf-labelled, capture-standardised replication with a result of no difference would refute the preliminary signal; a pre-registered replication with a difference would strengthen it.
+  falsifiable_by_ru: Повтор с разметкой по листьям и стандартизованной съёмкой без различия опроверг бы предварительный сигнал; предрегистрированный повтор с различием усилил бы его.
+  alternatives_en:
+  - Sample or session batch differences explain the whole signal.
+  alternatives_ru:
+  - Различия образцов или сессий объясняют весь сигнал.
+  assumptions_en:
+  - Control and treated sets came from different physical samples or sessions (not established).
+  assumptions_ru:
+  - Контроль и обработка получены из разных физических образцов или сессий (не установлено).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: caveat
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-no-causal-claim-no-randomization
+  claim_en: The study makes no causal claim because there was no randomization or standardized capture.
+  claim_ru: Исследование не делает причинного вывода, так как не было рандомизации и стандартизованной съёмки.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:98
+    quote: '**No causal claim** — no randomization or standardized capture.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-pseudoreplication-first-order-limit
+  claim_en: The replication unit should be the leaf or plant, not the frame; without leaf labels power is overstated and the class may partly encode specific samples (a first-order limitation).
+  claim_ru: Единицей репликации должен быть лист или растение, а не кадр; без разметки по листьям мощность завышена, а «класс» может частично кодировать конкретные образцы (ограничение первого порядка).
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:94
+    quote: the replication unit should be leaf/plant, not frame; without these labels power is overstated and "class" may partly encode specific samples. First-order limitation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-uncalibrated-no-um-per-pixel
+  claim_en: The frames have no scale calibration (no um/pixel) and varying zoom, focus and exposure, so absolute sizes and densities are not comparable and the analysis relies on dimensionless and scale-robust metrics.
+  claim_ru: У кадров нет калибровки масштаба (нет µм/пиксель), зум, фокус и экспозиция меняются, поэтому абсолютные размеры и плотности несопоставимы, и анализ опирается на безразмерные и масштабно-устойчивые метрики.
+  type: method
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:95
+    quote: '**No scale calibration** (µm/pixel) — absolute sizes/densities incomparable; reliance on dimensionless and scale-robust metrics.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-small-sample-power
+  claim_en: The sample is small (34 control vs 18 treated frames), the LLM channel uses a single vision-model family, and power is low.
+  claim_ru: Выборка мала (34 контрольных против 18 обработанных кадров), канал LLM использует одно семейство vision-моделей, мощность низкая.
+  type: review-statement
+  polarity: negative
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:97
+    quote: '**Small sample** (34 vs 18), single vision-model family for the LLM channel.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-plausibility-irradiation-stress-marker
+  claim_en: The study argues that irradiation changing nuclear or tissue structure is a known class of stress markers, so the direction of the observed difference is biologically plausible; it calls this a weak plausibility argument, not proof.
+  claim_ru: Исследование доводит, что изменение структуры ядер или тканей при облучении - известный класс стресс-маркеров, поэтому направление наблюдаемого различия биологически правдоподобно; это названо слабым доводом правдоподобия, а не доказательством.
+  type: mechanism
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:82
+    quote: The direction is biologically plausible (irradiation → nuclear/tissue-structure change is a known class of stress markers) — a weak plausibility argument, not proof.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A literature search showing no documented nuclear/tissue structural response to the applied (fractal, channel 17+19) exposure.
+  falsifiable_by_ru: Поиск литературы, показывающий отсутствие документированного ядерного/тканевого ответа на применённое (фрактальное, канал 17+19) воздействие.
+  alternatives_en:
+  - The applied exposure is not ionising irradiation; the cited class of stress markers may not apply.
+  alternatives_ru:
+  - Применённое воздействие не является ионизирующим облучением; указанный класс стресс-маркеров может не подходить.
+  assumptions_en:
+  - The treatment acts as a stress or irradiation-like exposure (not shown; no source cited).
+  assumptions_ru:
+  - Обработка действует как стресс или облучение (не показано; источник не указан).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-dinov2-frozen-features-method
+  claim_en: The study uses DINOv2 ViT-S/14 as a frozen feature extractor (384-dim embeddings per frame), an approach DINOv2 authors describe as using pretrained features without fine-tuning.
+  claim_ru: Исследование использует DINOv2 ViT-S/14 как замороженный экстрактор признаков (384-мерные эмбеддинги на кадр); авторы DINOv2 описывают такой подход как использование предобученных признаков без дообучения.
+  type: method
+  polarity: positive
+  scope_en: Method description; DINOv2 was trained on natural images, not microscopy
+  scope_ru: Описание метода; DINOv2 обучен на естественных изображениях, не на микроскопии
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:27
+    quote: 1. **DINOv2 ViT-S/14 (frozen) embeddings** (384-dim) per frame → control/treated classifier (logistic regression and kNN)
+    relation: supports
+  - source: oquab-2024-dinov2
+    locator: knowledge/files/oquab-2024-dinov2/paper.txt:31
+    quote: One can use these features “as they are”, i.e., without fine-tuning, and achieve performances
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - Features learned on natural images may encode illumination or sharpness over cellular structure in eyepiece microscopy.
+  alternatives_ru:
+  - Признаки, обученные на естественных изображениях, могут кодировать освещение или резкость, а не клеточную структуру, на окулярной микроскопии.
+  assumptions_en:
+  - DINOv2 embeddings transfer to phone-through-eyepiece microscopy frames.
+  assumptions_ru:
+  - Эмбеддинги DINOv2 переносятся на кадры микроскопии, снятые телефоном через окуляр.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-skimage-nuclei-texture-methods
+  claim_en: Nuclei were detected with blob-LoG (skimage.blob_log) on dark bodies to give a nuclear area fraction and nuclei density, and pattern was measured by structure-tensor coherence, box-counting fractal dimension and lacunarity.
+  claim_ru: Ядра выявлялись методом blob-LoG (skimage.blob_log) по тёмным телам для расчёта доли площади и плотности ядер, а узор измерялся когерентностью структурного тензора, фрактальной размерностью box-counting и лакунарностью.
+  type: method
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:28
+    quote: '2. **Nuclei detection**: blob-LoG (`skimage.blob_log`) on dark bodies → **nuclear area fraction**'
+    relation: supports
+  - source: van-der-walt-2014-scikit-image
+    locator: knowledge/files/van-der-walt-2014-scikit-image/paper.txt:185
+    quote: '∙ feature: Feature detection and extraction, e.g., texture analysis, corners, etc.'
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  alternatives_en:
+  - Blob-LoG counts dark non-nuclear bodies (debris, stomata edges, cell-wall junctions) as nuclei; no manual validation is stated.
+  alternatives_ru:
+  - Blob-LoG считает тёмные неядерные тела (мусор, края устьиц, стыки клеточных стенок) ядрами; ручной проверки не указано.
+  assumptions_en:
+  - Dark blobs in bright-field eyepiece frames are nuclei.
+  assumptions_ru:
+  - Тёмные блобы на светлопольных кадрах окуляра - это ядра.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
+- id: f-pattern-embedding-statistics-design-permutation-mwu
+  claim_en: The whole-class difference is tested by a classifier permutation test (1000 label permutations, 5-fold stratified CV, balanced accuracy because of the 34/18 imbalance) and individual metrics by Mann-Whitney U with Cliff's delta effect size.
+  claim_ru: Различие классов целиком проверяется permutation-тестом классификатора (1000 перестановок меток, 5-fold стратифицированная валидация, сбалансированная точность из-за дисбаланса 34/18), отдельные метрики - тестом Mann-Whitney U с размером эффекта Cliff's delta.
+  type: method
+  polarity: positive
+  scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
+  scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:27
+    quote: (`sklearn.permutation_test_score`, 1000 label permutations, 5-fold stratified, balanced accuracy)
+    relation: supports
+  - source: exp-pattern-embedding-2026-07-03
+    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:34
+    quote: Whole-class difference — classifier permutation test. Individual metrics — Mann–Whitney U + **Cliff's delta** effect size
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
