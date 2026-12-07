@@ -1,0 +1,971 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-agricultural
+sources:
+- id: oquab-2024-dinov2
+  kind: article
+  title: 'DINOv2: Learning Robust Visual Features without Supervision'
+  authors:
+  - Maxime Oquab
+  - Timothée Darcet
+  - Théo Moutakanni
+  - Huy V. Vo
+  - Marc Szafraniec
+  - Vasil Khalidov
+  - Pierre Fernandez
+  - Daniel Haziza
+  - Francisco Massa
+  - Alaaeldin El-Nouby
+  - Mahmoud Assran
+  - Nicolas Ballas
+  - Wojciech Galuba
+  - Russell Howes
+  - Po-Yao Huang
+  - Shang-Wen Daniel Li
+  - Ishan Misra
+  - Michael Rabbat
+  - Vasu Sharma
+  - Gabriel Synnaeve
+  - Hu Xu
+  - Hervé Jeǵou
+  - Julien Mairal
+  - Patrick Labatut
+  - Armand Joulin
+  - Piotr Bojanowski
+  year: 2024
+  venue: Transactions on Machine Learning Research
+  ids:
+    doi: 10.48550/arxiv.2304.07193
+    arxiv: '2304.07193'
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/oquab-2024-dinov2/paper.txt
+  sha256: 1bdecc1d3e771de9621c018bb0e792c265bcdc4617082ee43f1c72b9b75df8af
+  cited_in:
+  - reports/2026-07-03_pattern-embedding-analysis/report_en.md:10
+  - studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:50
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: DINOv2 embeddings are the instrument of the 52-frame control-versus-treated classifier (balanced accuracy 0.921). The study names the tool but gives no reference; this is the standard citation. Full text stored as paper.txt (text only; PDF not stored because it carries author e-mail addresses, which the corner may not hold; e-mail addresses removed from the text).
+  notes_ru: Эмбеддинги DINOv2 - инструмент классификатора на 52 кадрах (balanced accuracy 0.921). Исследование называет инструмент без ссылки; это стандартная цитата. Полный текст хранится как paper.txt (только текст; PDF не хранится, т.к. содержит e-mail авторов, а уголок не должен их хранить; адреса из текста удалены).
+- id: stringer-2025-cellpose3
+  kind: article
+  title: 'Cellpose3: one-click image restoration for improved cellular segmentation'
+  authors:
+  - Carsen Stringer
+  - Marius Pachitariu
+  year: 2025
+  venue: Nature Methods
+  ids:
+    doi: 10.1038/s41592-025-02595-5
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/stringer-2025-cellpose3/paper.txt
+  sha256: d5484baed0da9ede9fece9e908cd6a2bbd299ea5e275e07ea9cde7dea3fff48c
+  cited_in:
+  - reports/2026-07-02_microscopy-cell-structure/report_en.md:9
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Cellpose (model cyto3 is the Cellpose3 release) was used for cell segmentation in the microscopy pilot; the report says it under-segments these frames. Named without reference; standard citation recorded. Full text stored as paper.txt (text only; PDF not stored because it carries author e-mail addresses, which the corner may not hold; e-mail addresses removed from the text).
+  notes_ru: Cellpose (модель cyto3 из релиза Cellpose3) применялся для сегментации клеток в микроскопическом пилоте; отчёт говорит о недосегментации. Называется без ссылки; записана стандартная цитата. Полный текст хранится как paper.txt (только текст; PDF не хранится, т.к. содержит e-mail авторов, а уголок не должен их хранить; адреса из текста удалены).
+- id: li-2022-leafnet
+  kind: article
+  title: 'LeafNet: a tool for segmenting and quantifying stomata and pavement cells'
+  authors:
+  - Shaopeng Li
+  - Linmao Li
+  - Weiliang Fan
+  - Suping Ma
+  - Cheng Zhang
+  - Jang Chol Kim
+  - Kun Wang
+  - Eugenia Russinova
+  - Yuxian Zhu
+  - Yu Zhou
+  year: 2022
+  venue: The Plant Cell
+  ids:
+    doi: 10.1093/plcell/koac021
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-07-02_microscopy-cell-structure/report_en.md:9
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: LeafNet (plant-specific epidermis model) was tried in the microscopy pilot; the report says it did not segment cells on these frames. Named without reference; standard citation recorded.
+  notes_ru: LeafNet (модель для эпидермиса растений) был опробован в микроскопическом пилоте; отчёт говорит, что клетки на этих кадрах не сегментируются. Называется без ссылки; записана стандартная цитата.
+- id: van-der-walt-2014-scikit-image
+  kind: article
+  title: 'scikit-image: image processing in Python'
+  authors:
+  - Stéfan van der Walt
+  - Johannes L. Schönberger
+  - Juan Nunez-Iglesias
+  - François Boulogne
+  - Joshua Warner
+  - Neil Yager
+  - Emmanuelle Gouillart
+  - Tony Yu
+  year: 2014
+  venue: PeerJ
+  ids:
+    doi: 10.7717/peerj.453
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/van-der-walt-2014-scikit-image/paper.txt
+  sha256: df9ce57f0b7c374c882cf1f507c54467d7bad61fcc7f3e8a77cf21ac1f6e0d44
+  cited_in:
+  - reports/2026-07-03_pattern-embedding-analysis/report_en.md:11
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: scikit-image supplied nuclei blob detection, structure tensor and texture features in the pattern analysis. Named without reference; standard citation recorded. Full text stored as paper.txt (text only; PDF not stored because it carries author e-mail addresses, which the corner may not hold; e-mail addresses removed from the text).
+  notes_ru: scikit-image дал детекцию ядер, структурный тензор и текстурные признаки в анализе узора. Называется без ссылки; записана стандартная цитата. Полный текст хранится как paper.txt (только текст; PDF не хранится, т.к. содержит e-mail авторов, а уголок не должен их хранить; адреса из текста удалены).
+- id: pedregosa-2011-scikit-learn
+  kind: preprint
+  title: 'Scikit-learn: Machine Learning in Python'
+  authors:
+  - Fabián Pedregosa
+  - Gael P. Varoquaux
+  - Alexandre Gramfort
+  - Michel, Vincent
+  - Bertrand Thirion
+  - Olivier Grisel
+  - Mathieu Blondel
+  - Müller, Andreas
+  - Nothman, Joel
+  - Gilles Louppe
+  - Peter Prettenhofer
+  - Ron J. Weiss
+  - Dubourg, Vincent
+  - Jake Vanderplas
+  - Alexandre Passos
+  - David Cournapeau
+  - Matthieu Brucher
+  - Matthieu Perrot
+  - Édouard Duchesnay
+  year: 2012
+  venue: arXiv (JMLR 12, 2011)
+  ids:
+    doi: 10.48550/arxiv.1201.0490
+    arxiv: '1201.0490'
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-07-03_pattern-embedding-analysis/report_en.md:11
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: scikit-learn supplied the classifier and the permutation test (permutation_test_score) in the pattern analysis. Named without reference; standard citation recorded (arXiv version of the JMLR paper).
+  notes_ru: scikit-learn дал классификатор и перестановочный тест (permutation_test_score) в анализе узора. Называется без ссылки; записана стандартная цитата (arXiv-версия статьи JMLR).
+- id: ravi-2025-sam2
+  kind: article
+  title: 'SAM 2: Segment Anything in Images and Videos'
+  authors:
+  - Nikhila Ravi
+  - Valentin Gabeur
+  - Yuan-Ting Hu
+  - Ronghang Hu
+  - Chaitanya K. Ryali
+  - Ma, Tengyu
+  - Haitham Khedr
+  - Roman Rädle
+  - Chloe Rolland
+  - Laura Gustafson
+  - Eric Mintun
+  - Junting Pan
+  - Kalyan Vasudev Alwala
+  - Nicolas Carion
+  - Chao-Yuan Wu
+  - Ross Girshick
+  - Piotr Dollár
+  - Christoph Feichtenhofer
+  year: 2025
+  venue: International Conference on Learning Representations
+  ids:
+    doi: 10.48550/arxiv.2408.00714
+    arxiv: '2408.00714'
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/ravi-2025-sam2/paper.txt
+  sha256: 2684666196f1826defdbb17f7a12937f91b2df27085609d8d3abb9bdeeaa89b2
+  cited_in:
+  - studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:49
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: SAM 2 is listed as a proposed tool for masks and tracking; the study says it was not run and weights were not downloaded. Cited as context only; no conclusion rests on it. Full text stored as paper.txt (text only; PDF not stored because it carries author e-mail addresses, which the corner may not hold; e-mail addresses removed from the text).
+  notes_ru: SAM 2 назван как предложенный инструмент для масок и трекинга; исследование пишет, что он не запускался и веса не скачивались. Контекст; ни один вывод на нём не стоит. Полный текст хранится как paper.txt (только текст; PDF не хранится, т.к. содержит e-mail авторов, а уголок не должен их хранить; адреса из текста удалены).
+- id: gehan-2017-plantcv
+  kind: article
+  title: 'PlantCV v2: Image analysis software for high-throughput plant phenotyping'
+  authors:
+  - Malia A. Gehan
+  - Noah Fahlgren
+  - Arash Abbasi
+  - Jeffrey C. Berry
+  - Steven T. Callen
+  - Leonardo Chavez
+  - Andrew N. Doust
+  - Max J. Feldman
+  - Kerrigan B. Gilbert
+  - John G. Hodge
+  - J. Steen Hoyer
+  - Andy Lin
+  - Suxing Liu
+  - César Lizárraga
+  - Argelia Lorence
+  - Michael D. Miller
+  - Eric Platon
+  - Monica Tessman
+  - Tony Sax
+  year: 2017
+  venue: PeerJ
+  ids:
+    doi: 10.7717/peerj.4088
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/gehan-2017-plantcv/paper.txt
+  sha256: 7a3723b7b28e44ce66ce8c1832f1ce676e6f5fdddbaa34a556d093555a1fff70
+  cited_in:
+  - studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:47
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: PlantCV is listed as a proposed tool for plant masks and morphometry; the study says it was not run. Cited as context only; no conclusion rests on it. Full text stored as paper.txt (text only; PDF not stored because it carries author e-mail addresses, which the corner may not hold; e-mail addresses removed from the text).
+  notes_ru: PlantCV назван как предложенный инструмент для масок и морфометрии растений; исследование пишет, что он не запускался. Контекст; ни один вывод на нём не стоит. Полный текст хранится как paper.txt (только текст; PDF не хранится, т.к. содержит e-mail авторов, а уголок не должен их хранить; адреса из текста удалены).
+- id: schindelin-2012-fiji
+  kind: article
+  title: 'Fiji: an open-source platform for biological-image analysis'
+  authors:
+  - Johannes Schindelin
+  - Ignacio Arganda‐Carreras
+  - Erwin Frise
+  - Verena Kaynig
+  - Mark Longair
+  - Tobias Pietzsch
+  - Stephan Preibisch
+  - Curtis Rueden
+  - Stephan Saalfeld
+  - Benjamin Schmid
+  - Jean-Yves Tinévez
+  - Daniel James White
+  - Volker Hartenstein
+  - Kevin W. Eliceiri
+  - Pavel Tomančák
+  - Albert Cardona
+  year: 2012
+  venue: Nature Methods
+  ids:
+    doi: 10.1038/nmeth.2019
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:48
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Fiji/ImageJ is listed as a proposed tool for manual marking and scale; the study says it was not run. Cited as context only; no conclusion rests on it.
+  notes_ru: Fiji/ImageJ назван как предложенный инструмент для ручной разметки и масштаба; исследование пишет, что он не запускался. Контекст; ни один вывод на нём не стоит.
+- id: asrp-2026-003-chrono-regulatory
+  kind: article
+  title: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)
+  authors:
+  - Denis Banchenko
+  - Valeria Ovseannicova
+  - Mykhailo Kapustin
+  - Kyryl Zmiienko
+  year: 2026
+  venue: ASRP Science, issue 3
+  ids:
+    doi: 10.66082/asrp-2026-003
+    url: https://asrp.science/en/articles/fc1c4fbd-045d-453b-8ed9-92f081d10884
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:5
+  - studies/2026-11-28-channel17/evidence/article-source.json:8
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Published ASRP article that reports the plant experiments of this study (broccoli epidermis, 52 frames; self-reported kale and radish biomass). Free to read on asrp.science; no licence statement found in the public API, so no full text is stored. The study reads it in studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md; findings from it quote that review ("ASRP article reports ..."). Peer review not documented.
+  notes_ru: Опубликованная статья ASRP, сообщающая о растительных экспериментах этого исследования (эпидермис брокколи, 52 кадра; самоотчётная биомасса кейла и редиса). Читается бесплатно на asrp.science; в публичном API лицензия не указана, поэтому полный текст не хранится. Исследование читает её в ARTICLE_REVIEW.ru.md; выводы из неё цитируют этот разбор («статья ASRP сообщает ...»). Рецензирование не задокументировано.
+- id: kz-2025-1095-1-fractal-biomedical-system
+  kind: patent-application
+  title: Fractal Biomedical System (FBHFS), patent application KZ 2025/1095.1
+  authors: []
+  year: 2025
+  venue: Kazpatent (Kazakhstan); filing repository by Denis Banchenko
+  ids:
+    application_number: KZ 2025/1095.1
+    url: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:41
+  - guide/ECOSYSTEM.md:14
+  - guide/STUDY.md:21
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Patent application named as the IP basis of the emitter and channel technology. The study states it is an application, not a granted patent, and that the repository holds no independent confirmation of its status or of the applicants. The study links the filing repository; its text was not read. Listed for the owner (patent item).
+  notes_ru: Патентная заявка, названная IP-основой технологии излучателя и каналов. Исследование пишет, что это заявка, а не выданный патент, и что независимого подтверждения статуса и заявителей в репозитории нет. Репозиторий заявки указан по ссылке; текст не читался. Пункт про патент - для владельца.
+- id: sibling-hyperbolic-blood-plasma-study
+  kind: own-publication
+  title: Hyperbolic Field Blood Plasma Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: GitHub AdvancedScientificResearchProjects
+  ids:
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:77
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Sibling study named as ecosystem context; this study has no data dependence on it. Not read in this run (it has its own knowledge corner).
+  notes_ru: Родственное исследование, названное как контекст экосистемы; данных от него это исследование не берёт. В этом прогоне не читалось (у него свой уголок знаний).
+- id: sibling-hyperbolic-daat-crystal-study
+  kind: own-publication
+  title: Hyperbolic Field DAAT Crystal Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: GitHub AdvancedScientificResearchProjects
+  ids:
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:78
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Sibling study named as ecosystem context; this study has no data dependence on it. Not read in this run (it has its own knowledge corner).
+  notes_ru: Родственное исследование, названное как контекст экосистемы; данных от него это исследование не берёт. В этом прогоне не читалось (у него свой уголок знаний).
+- id: sibling-hyperbolic-saccharomyces-study
+  kind: own-publication
+  title: Hyperbolic Field Saccharomyces Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: GitHub AdvancedScientificResearchProjects
+  ids:
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:79
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Sibling study named as ecosystem context; this study has no data dependence on it. Not read in this run (it has its own knowledge corner).
+  notes_ru: Родственное исследование, названное как контекст экосистемы; данных от него это исследование не берёт. В этом прогоне не читалось (у него свой уголок знаний).
+- id: asrp-agents-hierarchy
+  kind: own-publication
+  title: ASRP Agents Hierarchy (agent orchestration repository used for the 2026-11-28 expert review attempt)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: GitHub AdvancedScientificResearchProjects
+  ids:
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Agents_Hierarchy
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Tooling repository; the study reports that the agent call failed with HTTP 401 and no result was obtained. Cited as a process record only.
+  notes_ru: Репозиторий инструментов; исследование сообщает, что вызов агента закончился HTTP 401 и результата нет. Только запись процесса.
+- id: study-readme
+  kind: own-publication
+  title: 'README (EN): showcase of the study, status, claimed versus shown'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-readme-ru
+  kind: own-publication
+  title: 'README (RU): showcase of the study (Russian twin of README.md)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: README.ru.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:1
+  - guide/NAVIGATION.md:86
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-study
+  kind: own-publication
+  title: 'Guide: The study (what it is, goals, key metrics)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/STUDY.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:50
+  - guide/NAVIGATION.md:15
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-design
+  kind: own-publication
+  title: 'Guide: The plan (13 groups, substrates, water protocol, schedule)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/DESIGN.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:51
+  - guide/FIGURES.md:18
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-pilot
+  kind: own-publication
+  title: 'Guide: Pilot data (23 photos, exp29, radish panel, microscopy, percipient layer)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/PILOT.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:42
+  - guide/STUDY.md:17
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-evidence
+  kind: own-publication
+  title: 'Guide: Evidence, claimed versus shown (each row with source file)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/EVIDENCE.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:42
+  - guide/STUDY.md:17
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-ecosystem
+  kind: own-publication
+  title: 'Guide: IP, team and ecosystem'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/ECOSYSTEM.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:54
+  - guide/STUDY.md:21
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-open
+  kind: own-publication
+  title: 'Guide: Open questions (13 gaps and inconsistencies)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/OPEN.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:43
+  - guide/ETHICS.md:24
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-guide-ethics
+  kind: own-publication
+  title: 'Guide: Ethics, IP and security'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: guide/ETHICS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:58
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-data-readme
+  kind: own-publication
+  title: 'Data layout README: 13 RCT bins, exp29, incoming'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: data/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:3
+  - guide/STUDY.md:3
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-photos-readme
+  kind: own-publication
+  title: Pilot photo set README (23 photos, manifest)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: data/photos/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:3
+  - guide/STUDY.md:3
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Study document; statements are the study's own account of its files, not new data.
+  notes_ru: Документ исследования; утверждения - собственное описание исследованием своих файлов, не новые данные.
+- id: study-protocol-exp29
+  kind: own-publication
+  title: 'Protocol: Experiment 29, irradiated seed and water germination, 2x2 design (2026-06-29)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: protocols/2026-06-29_exp29-irradiated-germination.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:205
+  - guide/PILOT.md:33
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Handwritten protocol transcribed by the study; the experiment was laid down, result not present in the repository.
+  notes_ru: Рукописный протокол, переписанный исследованием; опыт заложен, результата в репозитории нет.
+- id: exp-radish-blind-llm-2026-06-16
+  kind: internal-experiment
+  title: Blind LLM photo analysis, radish microgreens, one frame, 10 runs (2026-06-16)
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: reports/2026-06-16_llm-blind-photo/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PILOT.md:37
+  - guide/EVIDENCE.md:29
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: 'Pilot: one model family, one frame, ten runs; the report calls it a preliminary perceptual signal, not confirmatory. Raw runs: results/llm_blind/runs.json.'
+  notes_ru: 'Пилот: одно семейство моделей, один кадр, десять прогонов; отчёт называет это предварительным перцептивным сигналом, не подтверждающим. Сырые прогоны: results/llm_blind/runs.json.'
+- id: exp-exp29-setup-observation-2026-06-29
+  kind: internal-experiment
+  title: 'Exp29 set-up observation report: blind model observers at the 12 h soak (2026-06-29)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: reports/2026-06-29_exp29-setup-observation/report_ru.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PILOT.md:33
+  - guide/EVIDENCE.md:32
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Observation at set-up; confirms the set-up only, not an effect.
+  notes_ru: Наблюдение при закладке; подтверждает только закладку, не эффект.
+- id: exp-microscopy-cell-structure-2026-07-02
+  kind: internal-experiment
+  title: 'Microscopy pilot: cell structure and colour, 8 uncalibrated eyepiece frames (2026-07-02)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: reports/2026-07-02_microscopy-cell-structure/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PILOT.md:37
+  - guide/EVIDENCE.md:29
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Pilot on uncalibrated phone-eyepiece frames; preliminary and partly white-balance dependent. Blind key blind_key.tsv has 9 rows versus 8 frames in the report (open question 4).
+  notes_ru: Пилот на некалиброванных кадрах окуляра; предварительный, частично зависит от баланса белого. В blind_key.tsv 9 строк против 8 кадров в отчёте (открытый вопрос 4).
+- id: exp-pattern-embedding-2026-07-03
+  kind: internal-experiment
+  title: 'Control vs treated broccoli microgreen epidermis, 52 frames: embedding, nuclei and texture analysis (2026-07-03)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PILOT.md:37
+  - guide/EVIDENCE.md:29
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: 'Pilot: 34 control and 18 treated frames, no frame-to-leaf metadata; the report states pseudoreplication and calls the signal preliminary and non-confirmatory. This is the plant analysis that the ASRP article reports.'
+  notes_ru: 'Пилот: 34 контрольных и 18 обработанных кадров, без привязки кадр-лист; отчёт указывает псевдорепликацию и называет сигнал предварительным и неподтверждающим. Это растительный анализ, о котором сообщает статья ASRP.'
+- id: exp-percipient-plant-censor-2026-07-07
+  kind: internal-experiment
+  title: 'Percipient layer: what the censors reported on plants as of 2026-07-07 (working summary)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:48
+  - guide/FIGURES.md:63
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Subjective impressions of named percipients; the summary itself rates it hypothesis-generating, not evidence. Participant consent is not recorded (open question 12). Names of private people are not copied into this record.
+  notes_ru: Субъективные впечатления перципиентов; сама сводка оценивает их как генерацию гипотез, не доказательство. Согласие участников не записано (открытый вопрос 12). Имена частных лиц сюда не копируются.
+- id: exp-pilot-photos-2026-05-to-06
+  kind: internal-experiment
+  title: 'Pilot photo set: 23 tray photographs with manifest, 2026-05-02 to 2026-06-10'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: data/photos/manifest.json
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:146
+  - guide/PILOT.md:23
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Photographs without quantitative measurements; one labelled irradiated-versus-control pair with a mould confound.
+  notes_ru: Фотографии без количественных измерений; одна размеченная пара облучённое-контроль с загрязнением плесенью.
+- id: exp-incoming-earlier-samples-2026-07-08
+  kind: internal-experiment
+  title: Incoming batch of earlier samples (exp29 growth photos, first-day video, extra microscopy), 2026-07-08
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: data/incoming/2026-07-08_earlier-samples/MANIFEST.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PILOT.md:54
+  - guide/EVIDENCE.md:53
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: 'Batch under review: descriptions and manifest only; group coding systems not reconciled.'
+  notes_ru: 'Партия на разборе: только описания и манифест; системы кодирования групп не согласованы.'
+- id: exp-channel17-seedlings-2026-11-28
+  kind: internal-experiment
+  title: 'Seedlings, CH17, crystals and coils: new series, 1 video, 2 photos, 27 frames (2026-11-28)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: studies/2026-11-28-channel17/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:3
+  - studies/README.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Preliminary visual observation; group assignment and exposure mode not confirmed by a log. Agent review blocked (HTTP 401).
+  notes_ru: Предварительное визуальное наблюдение; назначение групп и режим экспозиции не подтверждены журналом. Агентная экспертиза заблокирована (HTTP 401).
+- id: study-channel17-article-review
+  kind: own-publication
+  title: 'Article review (RU): what the ASRP article reports about CH17 (2026-11-28)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:3
+  - studies/README.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: The study's reading of the ASRP article; a review of published text, not an independent check of primary experiments.
+  notes_ru: Прочтение статьи ASRP исследованием; разбор опубликованного текста, не независимая проверка первичных экспериментов.
+- id: study-channel17-agents-and-tools
+  kind: own-publication
+  title: 'Agents and tools for the 2026-11-28 series: what actually ran and gaps'
+  authors:
+  - Advanced Scientific Research Projects (ASRP) team
+  year: 2026
+  venue: ASRP_Hyperbolic_Field_Agricultural_Study repository (public)
+  ids:
+    repo_path: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - studies/2026-11-28-channel17/README.md:3
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-agricultural-0001
+  notes_en: Process record of the agent attempt and tool status.
+  notes_ru: Запись процесса агентной попытки и состояния инструментов.
