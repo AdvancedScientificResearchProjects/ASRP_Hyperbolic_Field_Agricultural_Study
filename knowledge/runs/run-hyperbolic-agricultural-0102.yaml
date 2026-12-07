@@ -1,0 +1,25 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0102
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: reports/2026-06-16_llm-blind-photo/report_en.md
+  sha256: 64febdf65b26669b48ea832ba7b7777b1fab4ba01cbb7d37211ccb6055a42c27
+- path: reports/2026-06-16_llm-blind-photo/report_ru.md
+  sha256: 1f5bd91398e7897c308a56d91f4f00f8898d6dca4d9868906ef7a82e5d81ec13
+- path: results/llm_blind/runs.json
+  sha256: 2a3348948c61039de9ad1c1f2c7c9c51c31fdb1fba9c2f9ae9612b6b407a1b6a
+- path: results/llm_blind/KEY.json
+  sha256: 5cb2aa6f4a4df5d291621e176539ac1d9cd076f82d8018a15b79f4c878a794ce
+outputs:
+- path: knowledge/_parts/radish-blind-llm.yaml
+  sha256: ab20ac5207b4c033d6f03aaf1b9b4a8d4e87d704288a684a087f5e6ef21af57d
+counts:
+  sources: 0
+  findings: 15
+notes: 'Part radish-blind-llm: single-frame blind LLM panel. Findings recorded at
+  stated/E1; verification pending. Patent line in the report footer skipped.'

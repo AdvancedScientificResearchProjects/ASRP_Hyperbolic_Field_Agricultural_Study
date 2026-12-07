@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-agricultural-0802
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-semantic-appraisal-check/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+- path: knowledge/findings.yaml
+  sha256: a5a6aa8ac1c0f59758acb9e2dc9cda4939d45595b18db1a2be01670778c57a1d
+- path: knowledge/argument.yaml
+  sha256: 3a0ec99e9931106527d52d29045d1adea816bef646f6bb79bfd54bcf9df7137e
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 1d9f201a36f85e28f453315426acfbf2a3cd89e80da379525619f6a57f347e53
+- path: knowledge/findings.yaml
+  sha256: e7aff99019e16ecf57d51aa32271498aad0094fe1b8c238411935aeee09fb525
+- path: knowledge/argument.yaml
+  sha256: b7fc275f1009a2a55662c348618dfa68387d7f1de215786e8e7c267b13805145
+counts:
+  checked: 15
+  corrected: 3
+  findings_set_proven: 7
+notes: 'Default-reject check of the run 0801 appraisals against the repo files. Radish panel: level E2 lowered to E1
+  and the p value removed (report calls it a nominal, non-formal figure). Percipient summary: radish line note
+  softened (date differs). Thesis context: two magnetic-field reviews removed from against (not critiques of the
+  thesis). 7 source-text findings verified quote by quote against the primary reports (EN and RU) and set to proven.
+  All 10 DOIs checked in Crossref; abstracts checked in OpenAlex.'

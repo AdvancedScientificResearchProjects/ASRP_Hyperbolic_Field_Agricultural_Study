@@ -1,0 +1,25 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0101
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  sha256: 467f5ff3fe714c9a56f2500c5f764d865027f4ae23263b7d71e9b6b9305df59a
+- path: reports/2026-07-03_pattern-embedding-analysis/report_ru.md
+  sha256: 5b4a1b916ab9c5a90642f1fa621835644524c8960c8af911b68916643975d262
+- path: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json
+  sha256: 4953cb7b6fdbdac0c75057913e4740587d4d08019f0b28a7aa03af548da0fbad
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/_parts/pattern-embedding.yaml
+  sha256: 5724786ea242e4a24098453f3062190dd593466a216fea09a58297d66efc3c60
+counts:
+  findings: 31
+notes: 'Part pattern-embedding: 52-frame broccoli epidermis analysis. All records
+  stated/E1, verification pending. Quotes self-checked by script (0 failures). Dropped
+  nothing; no missing sources.'

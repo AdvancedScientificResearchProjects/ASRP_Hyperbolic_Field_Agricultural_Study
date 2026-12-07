@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0201
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  sha256: 467f5ff3fe714c9a56f2500c5f764d865027f4ae23263b7d71e9b6b9305df59a
+- path: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json
+  sha256: 4953cb7b6fdbdac0c75057913e4740587d4d08019f0b28a7aa03af548da0fbad
+outputs:
+- path: knowledge/_parts/pattern-embedding.yaml
+  sha256: 392a188827201c247b49407c609110e8946ebc02350daf12c955cef00299b21d

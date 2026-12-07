@@ -1,0 +1,21 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0005
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: spot-check
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-spot-check/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 67d203a9d2ac5b153f9a4be88472b8b56744d233b75ddf8900ecec1e54c0d23d
+- path: knowledge/argument.yaml
+  sha256: 3a0ec99e9931106527d52d29045d1adea816bef646f6bb79bfd54bcf9df7137e
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/spot-check.md
+  sha256: c6d37629a79dd734ceeada8ebae35608f703246c214ac16909cceef803397c06
+- path: knowledge/signoff-queue.md
+  sha256: 9d2bff700ed8de508a6b5e0699f4605e2195f30777166d3c7f4b5576baad6c3f
+notes: 'Checker run (0 errors, 0 warnings). Random 10 percent sample (21 findings, seed 20261207) written to spot-check.md; sign-off candidates written to signoff-queue.md. No agent signature set.'

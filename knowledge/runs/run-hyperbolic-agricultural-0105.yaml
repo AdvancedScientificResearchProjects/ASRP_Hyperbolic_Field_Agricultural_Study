@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0105
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: README.md
+  sha256: a03a22b679b7def8948f0a880439e8dd5c96f13ca71135de70376c517f31245c
+- path: guide/STUDY.md
+  sha256: 85b0b9b066b86b1fa8d89e58431fe645064b30d70a51eac44350b3a776e68911
+- path: guide/DESIGN.md
+  sha256: 5f4f14494eaead2942f88ab10eecf67ce04253f7f04c2fb56cc9a9264e5e84cc
+- path: guide/PILOT.md
+  sha256: 4ba158533453edc11e21312136c25d02239d27df06527496d0eea8c324d77443
+- path: guide/EVIDENCE.md
+  sha256: d2e30eb4a1348b70b49b5ba29023ab154ae90de173e17d2ca8238c37b20c8de0
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/_parts/readme-plan-evidence.yaml
+  sha256: 19345676a545f2a2a58ba1970ac944c817b69d707b870988cfda59434e7e8a6d
+counts:
+  sources: 0
+  findings: 51
+notes: 'Part readme-plan-evidence: design numbers, goals G1-G7 as targets, pilot summary, claimed-versus-shown rows. All findings
+  stated/E0-E1, verification pending. Quotes self-checked mechanically (whitespace-normalised, within line..line+3). Patent
+  status recorded as the study states it, for owner review. Contact block and patron text skipped. No stored source text backs
+  these findings (study docs have file: null).'
