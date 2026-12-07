@@ -1,0 +1,310 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-agricultural
+thesis:
+  id: t-main
+  claim_en: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field
+    exposure on seed germination, plant growth and yield, plus a small pilot layer whose signals are preliminary
+    and do not establish an effect.
+  claim_ru: Исследование — это проект запланированного, ещё не выполненного рандомизированного испытания
+    влияния гиперболического поля на прорастание семян, рост растений и урожай (13 групп) с небольшим
+    пилотным слоем, сигналы которого предварительны и не устанавливают эффект.
+  source_locator: guide/STUDY.md:13
+premises:
+- id: p-design
+  claim_en: 'The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in
+    four exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol
+    v8.3 text, the emitter description and the identity of the crystal are not in the repository.'
+  claim_ru: 'Испытание полностью описано на бумаге: 13 групп (контроль и каналы 17, 19, 21 в четырёх режимах
+    воздействия), 6 культур, 8 субстратов, названы первичные и вторичные показатели; но текста протокола
+    v8.3, описания излучателя и сведений о том, какой кристалл используется, в репозитории нет.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-readme-plan-evidence-groups-13
+    relation: supports
+  - finding: f-readme-plan-evidence-measures-primary
+    relation: supports
+  - finding: f-microscopy-exp29-data-layout-13-bins
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-protocol-v83-text-missing
+    relation: qualifies
+  - finding: f-ecosystem-open-photos-percipient-crystal-arm-unspecified
+    relation: qualifies
+  - finding: f-readme-plan-evidence-emitter-not-described
+    relation: qualifies
+  - finding: f-readme-plan-evidence-plan-schedule-open-issues
+    relation: qualifies
+  falsifiable_by_en: A complete protocol document in the repository that states a different number of
+    groups, crops or substrates than the README, or a data layout that does not have 13 bins, would refute
+    the description of the design as stated.
+  falsifiable_by_ru: Полный документ протокола в репозитории, где число групп, культур или субстратов
+    отличается от README, либо структура данных без 13 папок опровергли бы описание дизайна в таком виде.
+  assumptions_en:
+  - The README and guide pages describe the design as planned; the protocol v8.3 text that would confirm
+    the numbers is not available to the checker.
+  assumptions_ru:
+  - README и страницы руководства описывают дизайн как запланированный; текст протокола v8.3, который
+    подтвердил бы числа, проверяющему недоступен.
+- id: p-no-rct-data
+  claim_en: 'No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements
+    has been taken, and no claim in the repository is confirmatory. Exp29, the one laid-down germination
+    experiment, has no growth-stage result.'
+  claim_ru: 'Данных рандомизированного испытания нет: все 13 групповых папок пусты, ни один из запланированных
+    показателей не измерен, и ни одно утверждение в репозитории не является подтверждающим. У exp29, единственного
+    заложенного опыта по прорастанию, нет результата стадии роста.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-readme-plan-evidence-no-rct-results
+    relation: supports
+  - finding: f-readme-plan-evidence-measures-none-done
+    relation: supports
+  - finding: f-readme-plan-evidence-no-confirmatory-claim
+    relation: supports
+  - finding: f-microscopy-exp29-exp29-setup-no-effect
+    relation: supports
+  - finding: f-readme-plan-evidence-pilot-no-rct-data-six-parts
+    relation: supports
+  - finding: f-channel17-series-article-biomass-kale-radish
+    relation: qualifies
+  - finding: f-ecosystem-open-photos-percipient-no-main-experiment-recorded
+    relation: qualifies
+  falsifiable_by_en: Any file in data/ holding a measured germination count, T50, height or biomass for
+    a treatment bin, or an exp29 growth-stage record, would refute the claim that no trial data exist.
+  falsifiable_by_ru: Любой файл в data/ с измеренным числом проросших семян, T50, высотой или биомассой
+    для группы воздействия либо запись exp29 о стадии роста опровергли бы утверждение об отсутствии данных
+    испытания.
+  assumptions_en:
+  - The empty bins reflect the true state of the work, not data kept outside the repository.
+  - The self-reported biomass figures in the ASRP article come from a different, undocumented source and
+    are not RCT data.
+  assumptions_ru:
+  - Пустые папки отражают реальное состояние работы, а не данные, хранящиеся вне репозитория.
+  - Самоотчётные цифры биомассы в статье ASRP взяты из другого, недокументированного источника и не являются
+    данными РКИ.
+- id: p-pilot-preliminary
+  claim_en: 'The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability
+    of 52 micrographs and a 10 of 10 blind LLM preference on one radish frame; the study itself rejects
+    both as proof of a treatment effect, and its earlier greenness signal did not replicate.'
+  claim_ru: 'Пилотный слой даёт лишь предварительные неподтверждающие сигналы: различимость 52 микрофотографий
+    на уровне кадров и предпочтение 10 из 10 в слепом тесте ИИ на одном кадре редиса; само исследование
+    отвергает оба как доказательство эффекта воздействия, а ранний сигнал «зеленее» не воспроизвёлся.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-pattern-embedding-dinov2-classifier-balanced-accuracy
+    relation: supports
+  - finding: f-pattern-embedding-coherence-density-survive-bonferroni
+    relation: supports
+  - finding: f-radish-blind-llm-ten-of-ten
+    relation: supports
+  - finding: f-pattern-embedding-frame-level-leakage-inflates-92pct
+    relation: undermines
+  - finding: f-pattern-embedding-pseudoreplication-first-order-limit
+    relation: undermines
+  - finding: f-pattern-embedding-no-causal-claim-no-randomization
+    relation: undermines
+  - finding: f-pattern-embedding-llm-panel-chance-classification
+    relation: undermines
+  - finding: f-pattern-embedding-greener-lean-small-set-not-replicated
+    relation: undermines
+  - finding: f-radish-blind-llm-pixel-metrics-disagree
+    relation: undermines
+  - finding: f-radish-blind-llm-single-frame-no-replication
+    relation: undermines
+  - finding: f-radish-blind-llm-verdict-preliminary-not-effect
+    relation: undermines
+  - finding: f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound
+    relation: undermines
+  - finding: f-ecosystem-open-photos-percipient-incoming-micro-no-reliable-eye-difference
+    relation: undermines
+  - finding: f-pattern-embedding-conclusion-distinguishable-not-causal
+    relation: qualifies
+  - finding: f-readme-plan-evidence-frames-separable-not-effect
+    relation: qualifies
+  - finding: f-pattern-embedding-nuclear-area-fraction-higher-treated
+    relation: qualifies
+  - finding: f-microscopy-exp29-treated-greener
+    relation: qualifies
+  - finding: f-microscopy-exp29-microscopy-prelim-status
+    relation: qualifies
+  - finding: f-readme-plan-evidence-pilot-data-no-effect-support
+    relation: qualifies
+  falsifiable_by_en: A frame-independent analysis (split by leaf or plant, with a pre-set threshold) that
+    keeps the separability, or a replication on frames captured under standardised conditions with a randomised
+    assignment, would show the signals are more than preliminary; a failed split-by-plant check would
+    confirm they are artefacts.
+  falsifiable_by_ru: Анализ, не зависящий от кадров (разбиение по листу или растению с заранее заданным
+    порогом), который сохраняет различимость, либо повтор на кадрах, снятых в стандартных условиях при
+    рандомизации, показали бы, что сигналы больше чем предварительные; провал проверки с разбиением по
+    растению подтвердил бы, что это артефакты.
+  assumptions_en:
+  - The study own statements about its limits (frame-level validation, no randomisation, one frame, one
+    model family) are accurate.
+  - Sample or session differences, not treatment, could produce the separability.
+  assumptions_ru:
+  - Собственные заявления исследования о своих ограничениях (проверка на уровне кадров, нет рандомизации,
+    один кадр, одно семейство моделей) точны.
+  - Различия образцов или сессий, а не воздействие, могут давать наблюдаемую различимость.
+- id: p-exp29-setup
+  claim_en: Exp29 is a 2x2 germination experiment (seed x water, each irradiated or ordinary) laid down
+    on 2026-06-29; at the 12 h soak stage no effect is visible or expected, and the group coding of its
+    photos is inconsistent.
+  claim_ru: Exp29 — эксперимент по прорастанию 2x2 (семена x вода, каждый облучённый или обычный), заложенный
+    2026-06-29; на стадии 12-часового замачивания эффект не виден и не ожидается, а кодировка групп на
+    его фото непоследовательна.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-microscopy-exp29-exp29-design-2x2
+    relation: supports
+  - finding: f-microscopy-exp29-exp29-setup-no-effect
+    relation: supports
+  - finding: f-microscopy-exp29-exp29-result-premature
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-incoming-macro-three-coding-systems
+    relation: qualifies
+  - finding: f-microscopy-exp29-exp29-labelling-mismatch
+    relation: qualifies
+  - finding: f-microscopy-exp29-exp29-photo-set-mixed
+    relation: qualifies
+- id: p-photos
+  claim_en: 'The 23 pilot photographs are observational records only: few carry group labels, the CH17
+    attribution rests on manifest free text, CH19 and CH21 have no photographs, and no comparison between
+    control and treated may be drawn from them.'
+  claim_ru: ' 23 пилотные фотографии — только наблюдательные записи: немногие несут метки групп, привязка
+    к CH17 держится на свободном тексте манифеста, у CH19 и CH21 фотографий нет, и сравнивать по ним контроль
+    с воздействием нельзя.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-ecosystem-open-photos-percipient-photo-set-23-photos
+    relation: supports
+  - finding: f-microscopy-exp29-data-few-labelled-photos
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-photo-ch17-label-free-text-only
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn
+    relation: supports
+  - finding: f-readme-plan-evidence-photos-no-measurements
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-incoming-macro-no-eye-visible-differences
+    relation: supports
+- id: p-ch17-series
+  claim_en: 'The 2026-11-28 CH17 seedling series documents labels only: group assignment, dates, species
+    and exposure are not confirmed, and the study states that no growth, biomass or cellular effect can
+    be established from it.'
+  claim_ru: 'Серия проростков CH17 от 2026-11-28 документирует только метки: распределение по группам,
+    даты, вид и воздействие не подтверждены, и исследование заявляет, что по ней нельзя установить эффект
+    роста, биомассы или клеточной структуры.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-channel17-series-no-effect-establishable
+    relation: supports
+  - finding: f-channel17-series-status-no-group-log
+    relation: supports
+  - finding: f-channel17-series-no-dates-no-species
+    relation: supports
+  - finding: f-channel17-series-conclusion-attribution-only
+    relation: supports
+  - finding: f-channel17-series-label-s17-photo2
+    relation: supports
+- id: p-article
+  claim_en: The ASRP article 10.66082/asrp-2026-003 reports the same preliminary signals (52-frame DINOv2
+    accuracy 92 percent, p=0.001, plus self-reported plant biomass) and calls its own plant conclusions
+    preliminary; it is ASRP-affiliated and not an independent check.
+  claim_ru: Статья ASRP 10.66082/asrp-2026-003 сообщает те же предварительные сигналы (точность DINOv2
+    на 52 кадрах 92 процента, p=0.001, а также самоотчётная биомасса растений) и сама называет выводы
+    по растениям предварительными; она аффилирована с ASRP и не является независимой проверкой.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-channel17-series-article-dinov2-metrics
+    relation: supports
+  - finding: f-channel17-series-article-biomass-kale-radish
+    relation: supports
+  - finding: f-channel17-series-article-microscopy-52-frames
+    relation: supports
+  - finding: f-channel17-series-article-plant-conclusions-preliminary
+    relation: qualifies
+  - finding: f-channel17-series-article-own-limitations
+    relation: qualifies
+  - finding: f-channel17-series-article-review-not-independent
+    relation: qualifies
+  - finding: f-channel17-series-article-methods-agree-not-replication
+    relation: qualifies
+  - finding: f-channel17-series-critique-random-level-claim
+    relation: qualifies
+  - finding: f-channel17-series-article-radish-swapped-hypothesis
+    relation: undermines
+- id: p-percipient
+  claim_en: The percipient layer is subjective volunteer impressions, hypothesis-generating only (n=3,
+    codes assigned afterwards), and not a measurement of plant response.
+  claim_ru: Слой перципиентов — субъективные впечатления добровольцев, лишь порождающие гипотезы (n=3,
+    коды назначены постфактум), а не измерение ответа растений.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-readme-plan-evidence-percipient-layer-subjective
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-percipient-layer-is-subjective-volunteers
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-percipient-only-plant-data-one-session
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-percipient-fractal-sessions-led-not-blind
+    relation: qualifies
+- id: p-motivation
+  claim_en: The expected effects (T50 down 20-40 percent, germination up 10-20 percent, growth up 15-30
+    percent, regolith survival above 80 percent, yield up 10-25 percent) are protocol targets, not findings;
+    the only mechanistic idea offered, irradiation as a stress marker, is a plausibility argument that
+    the report rates as weak.
+  claim_ru: Ожидаемые эффекты (T50 ниже на 20-40 процентов, всхожесть выше на 10-20, рост выше на 15-30,
+    выживаемость в реголите выше 80, урожай выше на 10-25 процентов) — целевые показатели протокола, а
+    не результаты; единственная предложенная механистическая идея, облучение как маркер стресса, — довод
+    о правдоподобии, который отчёт оценивает как слабый.
+  role: motivation
+  critical: false
+  rests_on:
+  - finding: f-readme-plan-evidence-goals-are-targets
+    relation: supports
+  - finding: f-pattern-embedding-plausibility-irradiation-stress-marker
+    relation: hypothesis_source
+  - finding: f-readme-plan-evidence-micro-pattern-plausibility-weak
+    relation: qualifies
+  - finding: f-readme-plan-evidence-regolith-survival-target-no-data
+    relation: qualifies
+  - finding: f-readme-plan-evidence-channel14-no-data
+    relation: qualifies
+- id: p-ip-context
+  claim_en: The emitter technology rests on patent application KZ 2025/1095.1, which is an application
+    and not a granted patent; the study asserts no separate IP claim, and its listed patent-register items
+    have unverified statuses.
+  claim_ru: Технология излучателя опирается на патентную заявку KZ 2025/1095.1, которая является заявкой,
+    а не выданным патентом; исследование не заявляет собственных прав, а статусы перечисленных в нём патентных
+    позиций не проверены.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-ecosystem-open-photos-percipient-patent-application-not-granted
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-no-separate-ip-claim
+    relation: supports
+  - finding: f-ecosystem-open-photos-percipient-patent-status-unconfirmed
+    relation: qualifies
+  - finding: f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified
+    relation: qualifies
+  - finding: f-channel17-series-critique-patent-wording
+    relation: qualifies
+- id: p-literature
+  claim_en: The study cites almost no external literature on hyperbolic fields and plants; its sibling
+    studies share no data, and the space-agriculture programmes it lists are context only.
+  claim_ru: Исследование почти не цитирует внешнюю литературу о гиперболических полях и растениях; смежные
+    исследования не делят с ним данных, а перечисленные космические аграрные программы — лишь контекст.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-ecosystem-open-photos-percipient-sibling-studies-no-shared-data
+    relation: qualifies
+  - finding: f-ecosystem-open-photos-percipient-space-agri-context-only
+    relation: qualifies
