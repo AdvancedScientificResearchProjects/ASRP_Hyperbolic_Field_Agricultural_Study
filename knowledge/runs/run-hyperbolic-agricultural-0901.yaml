@@ -18,14 +18,6 @@ counts:
   checked: 53
   passed: 51
   failed: 2
-failed:
-- id: f-channel17-series-article-own-limitations
-  reason: 'Type null-result does not fit: the claim lists limitations of the article (no leaf split, possible leakage,
-    unstandardised imaging); only the 51% LLM panel is a null result. Set to open, E1, external no.'
-- id: f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn
-  reason: 'Scope overreach: the README forbids comparison only for the mouldy control frame (data/photos/README.md:80);
-    the other three quotes are non-claims about measurements, RCT bins and assay validation, not a ban on
-    control-versus-treated comparison of the whole set. Set to open, E1, external no.'
-notes: 'Default-reject check of 53 priority findings (not core, not verified in runs 0601/0802, under a premise or a
+notes: 'Failed (2): f-channel17-series-article-own-limitations (type null-result does not fit a limitations list); f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn (scope overreach, the README bans comparison only for the mouldy control frame). Both set to open, E1, external no. Default-reject check of 53 priority findings (not core, not verified in runs 0601/0802, under a premise or a
   hub claim), each quote read in context in the study files. record_status left unchanged for passes: the quotes are
   from study files that are not stored as source text in knowledge/files, so none is set to proven.'
