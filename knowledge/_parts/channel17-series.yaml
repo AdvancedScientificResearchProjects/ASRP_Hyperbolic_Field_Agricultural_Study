@@ -40,10 +40,10 @@
   assumptions_ru:
   - Число 17 прочитано верно (исследование само пишет, что уверенность в 17 выше, чем в полном коде).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -90,10 +90,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -140,10 +140,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -190,10 +190,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -233,10 +233,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -259,6 +259,11 @@
     quote: Назначение групп и режим экспозиции не подтверждены журналом.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:5
+    quote: Материалы предоставлены пользователем как новый опыт Валерии с кристаллами 17-го канала и катушками.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -276,10 +281,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -324,10 +329,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -350,6 +355,11 @@
     quote: это технический тег, не независимое доказательство времени опыта.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:29
+    quote: Метаданные MP4 содержат `creation_time=2026-11-28T20:53:44Z`
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -367,10 +377,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -398,6 +408,11 @@
     quote: считать их независимыми биологическими повторами нельзя.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:27
+    quote: JPEG содержат чёрные полосы и экранный индикатор, похожи на снимки экрана.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -417,10 +432,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -467,10 +482,10 @@
   assumptions_ru:
   - 'Действует псевдорепликация: кадры одного растения коррелированы.'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -498,6 +513,16 @@
     quote: Выбран каждый 15-й исходный кадр, от 0 до 390, при 30 fps.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:9
+    quote: извлечены **27 кадров через 0,5 с** без обрезания изображения
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:23
+    quote: Видео, H.264, 704×1280, 30 fps, 13,5 с, 405 кадров
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -515,10 +540,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -541,6 +566,11 @@
     quote: '**Не является слепым тестом:** ассистент знает гипотезу и видит этикетки.'
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:41
+    quote: Поэтому не вычисляются «точность угадывания» или вероятность эффекта.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -558,10 +588,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -586,7 +616,7 @@
     relation: supports
   - source: exp-channel17-seedlings-2026-11-28
     locator: studies/2026-11-28-channel17/README.md:97
-    quote: Материалы недостаточны для различения вклада кристалла и катушки
+    quote: Материалы недостаточны для различения вклада кристалла и катушки, фактической физической экспозиции и механизма воздействия.
     quote_lang: ru
     relation: supports
   independence:
@@ -606,10 +636,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -632,6 +662,11 @@
     quote: На показанных участках нет очевидного обширного некроза
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:73
+    quote: Это не отрицательный тест на заболевание; корни, оборот листьев и часть основания не показаны
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -651,10 +686,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -682,6 +717,11 @@
     quote: Молодые растения с несколькими видимыми листовыми органами; ранний вегетативный этап вероятен
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:67
+    quote: Вид и возраст неизвестны; BBCH-код не присваивается
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -701,10 +741,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -749,10 +789,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -780,6 +820,11 @@
     quote: На нынешних крупных планах нельзя оценить ядра, клеточную мозаику или её фрактальную размерность.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:76
+    quote: Метрики микроскопии из статьи здесь неприменимы
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -797,10 +842,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -823,6 +868,16 @@
     quote: Это **технические показатели изображения**, зависящие от кожи, грунта и движения; не биологические показатели
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:87
+    quote: NumPy/Pillow рассчитали среднюю яркость, стандартное отклонение серого и дисперсию дискретного лапласиана на целом кадре.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:87
+    quote: Не используются для выбора CH17.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -840,10 +895,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -866,6 +921,11 @@
     quote: Морфометрия в мм, площадь листьев, биомасса, статистические тесты и нейросетевой классификатор **не выполнялись**
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:88
+    quote: исходных условий для них нет.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -883,10 +943,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -919,6 +979,11 @@
     quote: Нет линейки в плоскости растения
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:93
+    quote: Ладони и пальцы закрывают узлы, фиксируют листовые пластинки и меняют естественный наклон.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -936,10 +1001,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -979,10 +1044,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1010,6 +1075,16 @@
     quote: Предусмотреть sham-катушку и sham-кристалл
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:106
+    quote: без кристалла/без активной катушки; кристалл отдельно; активная катушка отдельно; сочетание.
+    quote_lang: ru
+    relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:106
+    quote: если цель — отделить заявленное воздействие от нагрева, затенения и физического присутствия.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1027,10 +1102,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1053,6 +1128,11 @@
     quote: Выбрать первичную точку и дату до просмотра результатов.
     quote_lang: ru
     relation: supports
+  - source: exp-channel17-seedlings-2026-11-28
+    locator: studies/2026-11-28-channel17/README.md:108
+    quote: процент всходов из исходного числа семян; дни до раскрытия заранее определённого настоящего листа; число настоящих листьев; калиброванная площадь/высота; свежая и сухая масса по единому протоколу.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1070,10 +1150,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1118,10 +1198,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1129,8 +1209,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
 - id: f-channel17-series-article-ch17-software-id
-  claim_en: The ASRP article (10.66082/asrp-2026-003) reports that CH17 is a programme identifier of a mode, that growth enhancement was noticed post hoc on yeast, and that the physical parameters of the mode are closed; so CH17 does not mean 17 Hz and has no established visual signature on a plant.
-  claim_ru: Статья ASRP (10.66082/asrp-2026-003) сообщает, что CH17 - программный идентификатор режима, усиление роста замечено апостериорно на дрожжах, а физические параметры режима закрыты; поэтому CH17 не означает 17 Гц и не имеет установленного визуального «отпечатка» на растении.
+  claim_en: The study reads the ASRP article (10.66082/asrp-2026-003) as reporting that CH17 is a programme identifier of a mode, that growth enhancement was noticed post hoc on yeast, and that the physical parameters of the mode are closed; the study infers from this that CH17 does not mean 17 Hz and has no established visual signature on a plant.
+  claim_ru: 'Исследование читает статью ASRP (10.66082/asrp-2026-003) так: CH17 — программный идентификатор режима, усиление роста замечено апостериорно на дрожжах, физические параметры режима закрыты; из этого исследование заключает, что CH17 не означает 17 Гц и не имеет установленного визуального «отпечатка» на растении.'
   type: review-statement
   polarity: positive
   scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
@@ -1142,6 +1222,11 @@
   - source: study-channel17-article-review
     locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:17
     quote: CH17 — программный идентификатор режима; усиление роста замечено апостериорно на дрожжах. Физические параметры режима закрыты
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:17
+    quote: CH17 не означает 17 Гц и не имеет установленного визуального «отпечатка» на растении
     quote_lang: ru
     relation: supports
   independence:
@@ -1163,10 +1248,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1212,10 +1297,10 @@
   assumptions_ru:
   - Счёты сопоставимы между группами и циклами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1266,10 +1351,10 @@
   assumptions_ru:
   - Биомасса измерялась по единому протоколу во всех группах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1316,10 +1401,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1340,6 +1425,11 @@
   - source: study-channel17-article-review
     locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:21
     quote: '52 микрофото эпидермиса брокколи: 34 контрольных и 18 обработанных; обработка CH17+CH19 с перенесённым фракталом'
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:21
+    quote: Это не изолированный CH17, не доказательство действия кристалла отдельно от катушки и не макросъёмка новых сеянцев
     quote_lang: ru
     relation: supports
   independence:
@@ -1363,10 +1453,10 @@
   assumptions_ru:
   - Единица анализа в статье - кадр (n=52).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1374,8 +1464,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0104
 - id: f-channel17-series-article-dinov2-metrics
-  claim_en: The ASRP article reports for the 52 micrographs a DINOv2 balanced accuracy of 92%, permutation p=0.001, nuclei area share +55% and coherence +6.4%; the study states the classifier separated earlier frame sets, not the channel on unknown plants.
-  claim_ru: Статья ASRP сообщает для 52 микрофото balanced accuracy DINOv2 92%, permutation p=0,001, долю площади ядер +55% и когерентность +6,4%; исследование заявляет, что классификатор различал прежние наборы кадров, а не определял канал на неизвестных растениях.
+  claim_en: The ASRP article reports a DINOv2 balanced accuracy of 92%, permutation p=0.001, nuclei area share +55% and coherence +6.4%; the study states the classifier separated earlier frame sets, not the channel on unknown plants.
+  claim_ru: Статья ASRP сообщает balanced accuracy DINOv2 92%, permutation p=0,001, долю площади ядер +55% и когерентность +6,4%; исследование заявляет, что классификатор различал прежние наборы кадров, а не определял канал на неизвестных растениях.
   type: observation
   polarity: positive
   scope_en: Study reading of one ASRP article (PDF, 11 pages, issue 3, June 2026); not an independent check of the primary experiments
@@ -1417,10 +1507,10 @@
   assumptions_ru:
   - Контрольные и обработанные кадры различаются только обработкой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1443,6 +1533,11 @@
     quote: Нет разбиения по листу/растению, возможна утечка между обучением и тестом; условия съёмки не стандартизированы; слепая LLM-панель около 51%
     quote_lang: ru
     relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:23
+    quote: Нельзя обещать 92% точности определения CH17 на новых фото; множество кадров одного растения не даёт множество независимых повторов
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1462,10 +1557,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1488,6 +1583,11 @@
     quote: Растительные выводы предварительны; требуется РКИ, одинаковые условия, явные метки, количественные точки
     quote_lang: ru
     relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:24
+    quote: Новую серию следует использовать как документированное наблюдение, а не подтверждение механизма
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1505,10 +1605,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1548,10 +1648,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1596,10 +1696,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1627,6 +1727,16 @@
     quote: В PDF указан выпуск №3, июнь 2026
     quote_lang: ru
     relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:9
+    quote: PDF скачан без авторизации, текст извлечён `pdftotext -layout` и прочитан полностью
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-article-review
+    locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:5
+    quote: 'DOI в PDF: **10.66082/asrp-2026-003**'
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1644,10 +1754,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1691,10 +1801,10 @@
   assumptions_ru:
   - Условия съёмки не стандартизированы (как признаёт статья).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1736,10 +1846,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1759,7 +1869,7 @@
   evidence:
   - source: study-channel17-article-review
     locator: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md:39
-    quote: 'расходится с с. 10: там прямо указана заявка на экспертизе и отсутствие выданного патента.'
+    quote: 'Фраза «защищена патентом» в с. 2 и ссылке [3] расходится с с. 10: там прямо указана заявка на экспертизе и отсутствие выданного патента. Корректно писать «патентная заявка».'
     quote_lang: ru
     relation: supports
   independence:
@@ -1781,10 +1891,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1826,10 +1936,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1869,10 +1979,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1919,10 +2029,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1962,10 +2072,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2005,10 +2115,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2041,6 +2151,11 @@
     quote: Агентная часть исходного задания остаётся частично заблокированной, а не «успешной».
     quote_lang: ru
     relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:15
+    quote: Anthropic claude-haiku-4-5-20251001; ответ отсутствует
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2060,10 +2175,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2083,7 +2198,7 @@
   evidence:
   - source: study-channel17-agents-and-tools
     locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:18
-    quote: Запрос физиологу был **текстовым методическим**, без вложений
+    quote: Запрос физиологу был **текстовым методическим**, без вложений, и прямо запрещал утверждать, что агент видел изображения. Даже успешный такой вызов не был бы независимой визуальной экспертизой.
     quote_lang: ru
     relation: supports
   independence:
@@ -2103,10 +2218,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2148,10 +2263,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2196,10 +2311,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2239,10 +2354,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2287,10 +2402,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2337,10 +2452,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2360,7 +2475,7 @@
   evidence:
   - source: study-channel17-agents-and-tools
     locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:22
-    quote: '**Не сделано:** запуск независимого ботаника и скептика'
+    quote: '**Не сделано:** запуск независимого ботаника и скептика, проверка фенологических стадий внешней моделью, полноценная регистрация/активация нового агента.'
     quote_lang: ru
     relation: supports
   independence:
@@ -2380,10 +2495,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2428,10 +2543,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2464,6 +2579,11 @@
     quote: '| pdftotext / публичный API сайта | Выполнено |'
     quote_lang: ru
     relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:43
+    quote: '| SHA-256 / Python stdlib | Выполнено |'
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2481,10 +2601,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2529,10 +2649,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2592,10 +2712,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2618,6 +2738,11 @@
     quote: никакая модель не восстановит отсутствующий контроль или журнал экспозиции.
     quote_lang: ru
     relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:54
+    quote: 'Не следует подключать «все инструменты» без разбора: это не повышает доказательность'
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2635,10 +2760,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2666,6 +2791,31 @@
     quote: Проверить, что одинаковые растения не попадают в train/test
     quote_lang: ru
     relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:58
+    quote: Принять/исправить factory-предложение
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:59
+    quote: Подключить версионированный локальный pipeline `scripts/analyze_channel17.py` как адаптер
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:60
+    quote: Добавить фикстуры с известным масштабом, окклюзиями и несколькими видами, ручные эталонные маски
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:62
+    quote: Настроить авторизованный vision-провайдер либо локальную модель; сохранять хеши входных изображений, версии и реальные receipts.
+    quote_lang: ru
+    relation: supports
+  - source: study-channel17-agents-and-tools
+    locator: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md:63
+    quote: Выполнить независимый review и тесты центральной иерархии перед повышением статуса.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2683,10 +2833,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

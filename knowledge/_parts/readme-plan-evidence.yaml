@@ -46,10 +46,10 @@
   assumptions_ru:
   - Исследование знает план лишь из прежнего README и структуры данных, а не из текста протокола.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -96,10 +96,10 @@
   assumptions_ru:
   - Число 6 взято из прежнего README; культуры в прочитанных файлах не перечислены.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -156,10 +156,10 @@
   assumptions_ru:
   - Названия субстратов взяты из прежнего README; текста протокола в репозитории нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -210,10 +210,10 @@
   assumptions_ru:
   - В прочитанных файлах 200 не обосновано расчётом мощности.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -270,10 +270,10 @@
   assumptions_ru:
   - 13 x 200 x 6 = 15 600 верно, только если субстраты не являются множителем.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -324,10 +324,10 @@
   assumptions_ru:
   - Прежний README в archive/ надёжно описывает протокол.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -374,10 +374,10 @@
   assumptions_ru:
   - Диапазон взят из прежнего README.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -426,10 +426,10 @@
   assumptions_ru:
   - Подсчёт пустых папок относится к закоммиченному репозиторию, а не ко всему проекту.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -483,10 +483,10 @@
   assumptions_ru:
   - «Подтверждающий» означает предрегистрированный и выполненный по протоколу.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -542,10 +542,10 @@
   assumptions_ru:
   - У диапазонов нет цитируемой литературы или пилотной основы в прочитанных файлах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -593,10 +593,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -644,10 +644,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -694,10 +694,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -747,10 +747,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -797,10 +797,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -847,10 +847,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -898,10 +898,10 @@
   - Цель — гипотеза протокола; в файлах нет источника или пилотных данных о величине эффекта. Распределение по группам рандомизировано,
     измерение слепое, как запланировано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -943,10 +943,10 @@
   assumptions_ru:
   - Протокол определяет, как считаются T50 и однородность; прочитанные файлы — нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -988,10 +988,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1036,10 +1036,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1096,10 +1096,10 @@
   - Полевой мутаген может действовать подобно ионизирующему излучению; в файлах нет ни механизма, ни дозы.
   - Нужна выборка в тысячи семян, как в классическом подходе.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1144,10 +1144,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1206,10 +1206,10 @@
   assumptions_ru:
   - Параметры взяты из прежнего README; доза воздействия и спецификация излучателя не даны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1249,10 +1249,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1303,10 +1303,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1355,10 +1355,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1406,10 +1406,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1452,10 +1452,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1516,10 +1516,10 @@
   assumptions_ru:
   - Рукописные подписи верны, и пара снята одновременно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1561,10 +1561,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1609,10 +1609,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1659,10 +1659,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1712,10 +1712,10 @@
   assumptions_ru:
   - План прочитан из протокола только на русском языке, который эти страницы пересказывают.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1770,10 +1770,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1820,10 +1820,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1874,10 +1874,10 @@
   assumptions_ru:
   - Прогоны считаются лишь описательными; отчёт указывает, что они не независимы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1932,10 +1932,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1990,10 +1990,10 @@
   assumptions_ru:
   - Распределение по группам (3 и 5) по отчёту верно; ключ перечисляет 9 кадров, это открытое несоответствие.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2033,10 +2033,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2090,10 +2090,10 @@
   assumptions_ru:
   - В пермутационном тесте кадры считаются независимыми, что отчёт называет псевдорепликацией.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2137,10 +2137,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2182,10 +2182,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2230,10 +2230,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2280,10 +2280,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2323,10 +2323,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2369,10 +2369,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2421,10 +2421,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2465,10 +2465,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2508,10 +2508,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2562,10 +2562,10 @@
   - Правовой статус записан так, как его заявляет исследование; независимого подтверждения в репозитории нет. Для проверки
     владельцем.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2573,10 +2573,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0105
 - id: f-readme-plan-evidence-plan-schedule-open-issues
-  claim_en: 'The planned schedule of about 7 months in 7 phases (protocol March 2026 to publication February-March 2027) is
-    not yet done: issues #4 to #8 for the phases are still open with due dates in Q2-Q3 2026.'
-  claim_ru: 'Плановый график около 7 месяцев в 7 фазах (протокол в марте 2026 — публикация в феврале–марте 2027) не выполнен:
-    задачи #4–#8 по фазам остаются открытыми со сроками в Q2–Q3 2026.'
+  claim_en: 'The study states that the planned schedule of about 7 months in 7 phases (protocol March 2026 to publication
+    February-March 2027) is a plan, and that issues #4 to #8 for the phases are still open on the previous README''s list
+    with due dates in Q2-Q3 2026.'
+  claim_ru: Исследование указывает, что график примерно на 7 месяцев в 7 фаз (от протокола в марте 2026 до публикации в феврале–марте
+    2027) является планом, а задачи №4–8 по этим фазам в списке прежнего README ещё открыты со сроками во 2–3 кварталах 2026
+    года.
   type: review-statement
   polarity: negative
   scope_en: Schedule as of 2026-12-07
@@ -2614,10 +2616,10 @@
   assumptions_ru:
   - Статус задач взят из списка прежнего README, а не из живого трекера.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

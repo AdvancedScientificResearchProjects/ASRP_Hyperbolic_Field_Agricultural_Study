@@ -47,10 +47,10 @@
   - Замороженные эмбеддинги DINOv2 для окулярных снимков несут информацию о классе, относящуюся к вопросу.
   - Валидация по кадрам допустима как первичный скрининг, но не как строгий вывод.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -93,10 +93,10 @@
   assumptions_ru:
   - 'Кадры независимы как наблюдения (неверно: разметки по листьям нет).'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -143,10 +143,10 @@
   assumptions_ru:
   - Три измеренные прокси корректно описывают яркость, зум и цвет кадра.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -195,10 +195,10 @@
   assumptions_ru:
   - Линейная остаточная регрессия достаточно убирает влияние трёх проксей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -234,10 +234,10 @@
   assumptions_ru:
   - Кадры взаимозаменяемы при нулевой гипотезе (неверно, когда кадры кластеризованы по листьям).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -279,10 +279,10 @@
   assumptions_ru:
   - Один образец дал несколько кадров (метаданных кадр-лист нет, поэтому это предположение).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -324,10 +324,10 @@
   assumptions_ru:
   - 'Контроль и обработка снимались в нестандартизованных условиях (указано: меняются зум, фокус, экспозиция).'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -342,7 +342,7 @@
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
@@ -378,10 +378,10 @@
   - Blob-LoG по тёмным телам находит ядра, а не другие тёмные структуры.
   - Кадры независимы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -421,10 +421,10 @@
   assumptions_ru:
   - Три p-значения - правильный размер семейства для поправки; фрактал и лакунарность считались без тестов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -439,7 +439,7 @@
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
@@ -471,10 +471,10 @@
   assumptions_ru:
   - 'Зум не выравнивался по кадрам (указано: зум меняется).'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -489,7 +489,7 @@
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
@@ -523,10 +523,10 @@
   assumptions_ru:
   - Когерентность структурного тензора отражает упорядоченность ткани и устойчива к масштабу (заявлено).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -541,7 +541,7 @@
   scope_en: 52 uncalibrated phone-through-eyepiece frames of broccoli microgreen epidermis (34 control, 18 treated); frame-level analysis, no leaf/plant labels
   scope_ru: 52 некалиброванных кадра эпидермиса микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка); анализ на уровне кадров, без разметки по листьям
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: observational
   evidence:
   - source: exp-pattern-embedding-2026-07-03
@@ -558,10 +558,10 @@
   assumptions_ru:
   - Кадровые p-значения пригодны для поправки (неверно при псевдорепликации).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -603,10 +603,10 @@
   assumptions_ru:
   - Оценка box-counting на сети клеточных стенок на некалиброванных кадрах осмысленна.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -640,10 +640,10 @@
   alternatives_ru:
   - Лакунарность зависит от неоднородности освещения и виньетирования, различавшихся по сессиям.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -672,10 +672,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -722,10 +722,10 @@
   assumptions_ru:
   - Метки были скрыты от панели до фиксации оценок (указано в заметке о происхождении).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -733,8 +733,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-llm-panel-score-lean
-  claim_en: 'In the same blind LLM panel the per-image scores lean in the treated direction: pattern complexity +4.8 and nuclei prominence +9.8 on a 0-100 scale, with no difference in color or greenness.'
-  claim_ru: 'В той же слепой панели LLM поимённые оценки смещены в сторону обработки: сложность узора +4,8 и выраженность ядер +9,8 по шкале 0-100; различий по цвету и зелёности нет.'
+  claim_en: 'In the same blind LLM panel the per-image scores lean in the treated direction: pattern complexity +4.8 and nuclei prominence +9.8 on a 0-100 scale.'
+  claim_ru: 'В той же слепой панели LLM поимённые оценки смещены в сторону обработки: сложность узора +4,8 и выраженность ядер +9,8 по шкале 0-100.'
   type: observation
   polarity: positive
   scope_en: 16 frames (8/8), 6 passes, no significance test reported
@@ -763,10 +763,10 @@
   alternatives_ru:
   - 'Смещение - шум: классификация на уровне случая, теста нет.'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -798,10 +798,10 @@
   alternatives_ru:
   - При n=2 совпадение может быть случайным (около 1 из 4 при случайной разметке).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -844,10 +844,10 @@
   assumptions_ru:
   - g_chroma достаточно инвариантна к яркости.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -879,10 +879,10 @@
   alternatives_ru:
   - Раннее смещение было артефактом баланса белого или сессии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -890,20 +890,16 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0101
 - id: f-pattern-embedding-cell-size-no-difference
-  claim_en: An earlier 8-frame report found no difference in color or cell size between control and treated sets, and the 52-frame report states cell size and color show no difference.
-  claim_ru: Ранний отчёт на 8 кадрах не нашёл различий по цвету и размеру клеток между контролем и обработкой, а отчёт на 52 кадрах заявляет, что размер клеток и цвет различий не дают.
+  claim_en: The 52-frame report states that cell size and color show no difference between control and treated frames.
+  claim_ru: Отчёт на 52 кадрах заявляет, что размер клеток и цвет не показывают различий между контролем и обработкой.
   type: null-result
   polarity: 'null'
-  scope_en: 8-frame pilot; uncalibrated frames, so absolute cell size is not measurable
-  scope_ru: пилот на 8 кадрах; кадры некалиброваны, абсолютный размер клеток не измерим
+  scope_en: 52 uncalibrated frames; statement of the report, cell size was not measured in absolute units
+  scope_ru: 52 некалиброванных кадра; утверждение отчёта, размер клеток в абсолютных единицах не измерялся
   record_status: stated
   evidence_level: E1
   design: observational
   evidence:
-  - source: exp-pattern-embedding-2026-07-03
-    locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:19
-    quote: An earlier report (`2026-07-02_microscopy-cell-structure`, 8 eyepiece frames) found no difference in color or cell size.
-    relation: supports
   - source: exp-pattern-embedding-2026-07-03
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:74
     quote: Cell size and color show no difference.
@@ -915,13 +911,15 @@
     circular: 'no'
   alternatives_en:
   - Without µm/pixel calibration and with varying zoom, a cell-size difference could be hidden.
+  - The earlier 8-frame report itself found treated frames greener, so "no difference in color" in the 52-frame report holds only for that set.
   alternatives_ru:
   - Без калибровки µм/пиксель и при разном зуме различие размера клеток может быть скрыто.
+  - Ранний отчёт на 8 кадрах сам нашёл обработанные кадры более зелёными, поэтому «нет различий по цвету» в отчёте на 52 кадрах относится только к этому набору.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -963,10 +961,10 @@
   assumptions_ru:
   - Все каналы используют одни и те же кадры.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1008,10 +1006,10 @@
   assumptions_ru:
   - Контроль и обработка получены из разных физических образцов или сессий (не установлено).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: caveat
@@ -1039,10 +1037,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1070,10 +1068,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1101,10 +1099,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1132,10 +1130,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1173,10 +1171,10 @@
   assumptions_ru:
   - Обработка действует как стресс или облучение (не показано; источник не указан).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1216,10 +1214,10 @@
   assumptions_ru:
   - Эмбеддинги DINOv2 переносятся на кадры микроскопии, снятые телефоном через окуляр.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1241,10 +1239,6 @@
     locator: reports/2026-07-03_pattern-embedding-analysis/report_en.md:28
     quote: '2. **Nuclei detection**: blob-LoG (`skimage.blob_log`) on dark bodies → **nuclear area fraction**'
     relation: supports
-  - source: van-der-walt-2014-scikit-image
-    locator: knowledge/files/van-der-walt-2014-scikit-image/paper.txt:185
-    quote: '∙ feature: Feature detection and extraction, e.g., texture analysis, corners, etc.'
-    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: 'no'
@@ -1259,10 +1253,10 @@
   assumptions_ru:
   - Тёмные блобы на светлопольных кадрах окуляра - это ядра.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1294,10 +1288,10 @@
     asrp_affiliated: 'yes'
     circular: 'no'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

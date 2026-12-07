@@ -6,7 +6,7 @@
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль рядом, 10 слепых прогонов
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: case
   evidence:
   - source: exp-radish-blind-llm-2026-06-16
@@ -47,10 +47,10 @@
   - Разметка исследователя (обработка = справа) верна.
   - Каждый прогон был действительно слепым и независимым по контексту.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -65,7 +65,7 @@
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль рядом, 10 слепых прогонов
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: case
   evidence:
   - source: exp-radish-blind-llm-2026-06-16
@@ -101,10 +101,10 @@
   - 'Ориентация B - точное горизонтальное отражение ориентации A (KEY.json: transform horizontal flip).'
   - Модель не видит признаков, например текста или подписей, которые выдают переворот.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -153,10 +153,10 @@
   assumptions_ru:
   - Предпочтение фиксированной стороны экрана проявилось бы как одна и та же сторона в обеих ориентациях (раздел 2.2).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -211,10 +211,10 @@
   - Обработанные и контрольные лотки стояли только в одном расположении, обработка справа.
   - Измерения освещённости для кадра нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -265,10 +265,10 @@
   assumptions_ru:
   - Метрики покрытия полога и морфологии листа валидно измеряют величины (плотность полога, размер листа), которые называет модель в обоснованиях.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -311,10 +311,10 @@
   alternatives_ru:
   - Обоснования модели - постфактум рассказ под вердикт; они не показывают, какой признак определил выбор.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -363,10 +363,10 @@
   assumptions_ru:
   - Прогоны одной модели на одном кадре разделяют одну систематическую ошибку, поэтому они не независимые выборки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -420,10 +420,10 @@
   assumptions_ru:
   - Все десять прогонов видели одни и те же два файла (A и перевёрнутый B), поэтому новых биологических единиц они не добавляют.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -438,7 +438,7 @@
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль рядом, 10 слепых прогонов
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: n/a
   evidence:
   - source: exp-radish-blind-llm-2026-06-16
@@ -477,10 +477,10 @@
   assumptions_ru:
   - При нулевой гипотезе каждый прогон выбирает обработанную сторону с вероятностью 0.5 и прогоны независимы (исследование говорит, что это допущение не выполнено).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -488,14 +488,14 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-mean-confidence-67
-  claim_en: The mean self-reported confidence of the 10 runs was 67 out of 100 (orientation A runs 60 to 65, orientation B runs all 70).
-  claim_ru: Средняя заявленная уверенность 10 прогонов составила 67 из 100 (прогоны ориентации A - от 60 до 65, прогоны ориентации B - все 70).
+  claim_en: The mean self-reported confidence of the 10 runs was 67 out of 100.
+  claim_ru: Средняя заявленная уверенность 10 прогонов составила 67 из 100.
   type: observation
   polarity: positive
   scope_en: One model (Claude Opus 4.8), one top-down frame of radish microgreens, treated (CH17) and control side by side, 10 blind runs
   scope_ru: Одна модель (Claude Opus 4.8), один кадр микрозелени редиса сверху, обработка (CH17) и контроль рядом, 10 слепых прогонов
   record_status: stated
-  evidence_level: E1
+  evidence_level: E2
   design: n/a
   evidence:
   - source: exp-radish-blind-llm-2026-06-16
@@ -528,10 +528,10 @@
   alternatives_ru:
   - Заявленная моделью уверенность не является калиброванной вероятностью и сама по себе не имеет доказательного веса.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -569,10 +569,10 @@
   alternatives_ru:
   - Камера и баланс белого общие, но виньетирование объектива или неравномерное освещение всё равно могут различаться между левой и правой половинами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -617,10 +617,10 @@
   alternatives_ru:
   - Различия в плотности посева или позиции лотка сами по себе могли бы дать видимую разницу без всякого эффекта поля.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -669,10 +669,10 @@
   assumptions_ru:
   - Аналитики не знали об обработке, а запрос - тот, что записан в runs.json meta.question.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -680,8 +680,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0102
 - id: f-radish-blind-llm-treated-side-label
-  claim_en: 'Which half is treated rests on a researcher-provided label: in the original frame the treated (CH17) trays are on the right and the control on the left; this label is the only ground truth for scoring the runs.'
-  claim_ru: 'Какая половина обработана, определяется разметкой исследователя: в исходном кадре обработанные (CH17) лотки справа, контроль слева; эта разметка - единственная опорная истина для подсчёта прогонов.'
+  claim_en: 'Which half is treated rests on a researcher-provided label: in the original frame the treated (CH17) trays are on the right and the control on the left; this label is the ground truth used for scoring the runs.'
+  claim_ru: 'Какая половина обработана, определяется разметкой исследователя: в исходном кадре обработанные (CH17) лотки справа, контроль слева; эта разметка - опорная истина, по которой считаются прогоны.'
   type: definition
   polarity: positive
   scope_en: One frame, microgreens_2026-05-11.jpg
@@ -721,10 +721,10 @@
   assumptions_ru:
   - Разметка исследователя отражает реальное воздействие на лотки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -769,10 +769,10 @@
   alternatives_ru:
   - Перцептивное предпочтение возникает из не связанной с обработкой разницы между сторонами (плотность, свет, позиция).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: "agent:sonnet:run-hyperbolic-agricultural-0202"
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

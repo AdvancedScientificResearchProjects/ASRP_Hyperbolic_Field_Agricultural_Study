@@ -1,6 +1,6 @@
 - id: f-microscopy-exp29-treated-greener
-  claim_en: In the 8-frame pilot the treated frames are visibly greener than the control frames (warmer yellow-green tone versus blue-white).
-  claim_ru: В пилоте на 8 кадрах обработанные кадры визуально зеленее контрольных (более тёплый жёлто-зелёный тон против сине-белого).
+  claim_en: The report states that in the 8-frame pilot the treated frames look greener than the control frames (warmer yellow-green tone versus blue-white).
+  claim_ru: Отчёт сообщает, что в пилоте на 8 кадрах обработанные кадры выглядят зеленее контрольных (более тёплый жёлто-зелёный тон против сине-белого).
   type: observation
   polarity: positive
   scope_en: 8 unique uncalibrated phone-through-eyepiece frames of broccoli microgreen leaf epidermis (control 3, treated 5); one report, one scorer family
@@ -42,10 +42,10 @@
   assumptions_ru:
   - Подписи кадров (контроль / канал 17 / 17+18+фрактал) верны, как их дал исследователь.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -89,10 +89,10 @@
   - ExG - допустимый показатель зелёности на некалиброванных кадрах телефона.
   - Групповые значения - средние по кадрам (отчёт говорит лишь, что медианы неустойчивы).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -134,10 +134,10 @@
   assumptions_ru:
   - Порог hue для 'зелёного' задан заранее, а не подбирался на этих кадрах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -188,10 +188,10 @@
   assumptions_ru:
   - 'Слепота соблюдена: метки раскрывались только при агрегации (blind_key.tsv).'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -199,8 +199,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-greenness-capture-dependent
-  claim_en: On the current frames greenness partly depends on the phone white balance and exposure, because the single greenest frame is a control (246370); it therefore cannot yet be confirmed as an irradiation effect.
-  claim_ru: 'На нынешних кадрах зелёность частично зависит от баланса белого и экспозиции телефона: самый зелёный кадр - контрольный (246370); поэтому её пока нельзя подтвердить как эффект облучения.'
+  claim_en: The report judges that on the current frames greenness partly depends on the phone white balance and exposure, because the single greenest frame is a control (246370); it therefore cannot yet be confirmed as an irradiation effect.
+  claim_ru: 'Отчёт заключает, что на нынешних кадрах зелёность частично зависит от баланса белого и экспозиции телефона: самый зелёный кадр - контрольный (246370); поэтому её пока нельзя подтвердить как эффект облучения.'
   type: observation
   polarity: 'null'
   scope_en: 8 unique uncalibrated phone-through-eyepiece frames of broccoli microgreen leaf epidermis (control 3, treated 5); one report, one scorer family
@@ -240,10 +240,10 @@
   assumptions_ru:
   - Кадр 246370 верно помечен как контроль (blind_key.tsv).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -294,10 +294,10 @@
   assumptions_ru:
   - Circularity масштабо-инвариантна, а значит допустима на некалиброванных кадрах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -336,10 +336,10 @@
   assumptions_ru:
   - Слепые проходы не зависели от меток.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -383,10 +383,10 @@
   assumptions_ru:
   - Использованы настройки Cellpose cyto3 по умолчанию (отчёт параметры не называет).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -425,10 +425,10 @@
   assumptions_ru:
   - Скрипт отработал на корректных входных данных.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -472,10 +472,10 @@
   assumptions_ru:
   - Ни один кадр не содержит масштабной линейки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -483,8 +483,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-denser-look-is-zoom
-  claim_en: Frames that look smaller or denser in cell size reflect different capture zoom, not different cell size.
-  claim_ru: Кадры, где клетки кажутся мельче или плотнее, отражают разный зум съёмки, а не размер клеток.
+  claim_en: The report states that frames which look smaller or denser in cell size reflect different capture zoom, not different cell size (not checked against recorded zoom).
+  claim_ru: Отчёт утверждает, что кадры, где клетки кажутся мельче или плотнее, отражают разный зум съёмки, а не размер клеток (по записанному зуму не проверено).
   type: observation
   polarity: 'null'
   scope_en: 8 unique uncalibrated phone-through-eyepiece frames of broccoli microgreen leaf epidermis (control 3, treated 5); one report, one scorer family
@@ -514,10 +514,10 @@
   assumptions_ru:
   - Зум при съёмке не фиксировался (сказано в ограничениях).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -557,10 +557,10 @@
   assumptions_en: &id005 []
   assumptions_ru: &id006 []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -615,10 +615,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -660,10 +660,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -671,8 +671,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-standardised-capture-requirements
-  claim_en: To lock in greenness the study requires identical white balance, exposure and lighting, control and treated side by side in one frame, fixed magnification, and at least 5 leaves per group.
-  claim_ru: Чтобы зафиксировать зелёность, исследование требует одинаковый баланс белого, экспозицию и освещение, контроль и обработку рядом в одном кадре, фиксированное увеличение и не менее 5 листьев на группу.
+  claim_en: To lock in greenness the report requires identical white balance, exposure and lighting for control and treated; it ideally adds control and treated side by side in one frame, fixed magnification and at least 5 leaves per group.
+  claim_ru: Чтобы зафиксировать зелёность, отчёт требует одинаковый баланс белого, экспозицию и освещение для контроля и обработки; в идеале добавляются контроль и обработка рядом в одном кадре, фиксированное увеличение и не менее 5 листьев на группу.
   type: method
   polarity: 'null'
   scope_en: Requirement for a future capture protocol
@@ -681,6 +681,11 @@
   evidence_level: E1
   design: n/a
   evidence:
+  - source: exp-microscopy-cell-structure-2026-07-02
+    locator: reports/2026-07-02_microscopy-cell-structure/report_en.md:47
+    quote: '- identical **white balance, exposure and lighting** for control and treated;'
+    quote_lang: en
+    relation: supports
   - source: exp-microscopy-cell-structure-2026-07-02
     locator: reports/2026-07-02_microscopy-cell-structure/report_en.md:48
     quote: ideally control and treated **side by side in one frame** (as in `2026-06-16_llm-blind-photo`);
@@ -703,10 +708,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -746,10 +751,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -757,8 +762,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-exp29-groups
-  claim_en: 'Exp29 groups: 29.1 irradiated dry seeds with ordinary water; 29.2 irradiated seeds with irradiated water; 29.3 ordinary seeds with irradiated water; 29.4 ordinary seeds with ordinary water (control).'
-  claim_ru: 'Группы exp29: 29.1 облучённые сухие семена с обычной водой; 29.2 облучённые семена с облучённой водой; 29.3 обычные семена с облучённой водой; 29.4 обычные семена с обычной водой (контроль).'
+  claim_en: 'Exp29 groups: 29.1 irradiated dry seeds with ordinary water; 29.2 irradiated seeds with irradiated water; 29.3 ordinary seeds with irradiated water; 29.4 ordinary seeds with ordinary water.'
+  claim_ru: 'Группы exp29: 29.1 облучённые сухие семена с обычной водой; 29.2 облучённые семена с облучённой водой; 29.3 обычные семена с облучённой водой; 29.4 обычные семена с обычной водой.'
   type: definition
   polarity: 'null'
   scope_en: Protocol of exp29
@@ -799,10 +804,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -831,6 +836,11 @@
     quote_lang: ru
     relation: supports
   - source: study-protocol-exp29
+    locator: protocols/2026-06-29_exp29-irradiated-germination.md:25
+    quote: '**Полив обычной водой:** группы 29.1 и 29.4.'
+    quote_lang: ru
+    relation: supports
+  - source: study-protocol-exp29
     locator: protocols/2026-06-29_exp29-irradiated-germination.md:26
     quote: 3. Субстрат — кокосовый, разведён в **обычной** воде, **без заморозки** (одинаков для всех групп — контроль субстрата).
     quote_lang: ru
@@ -847,10 +857,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -887,10 +897,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -929,10 +939,10 @@
   assumptions_ru:
   - Замороженная вода во всех группах контролирует сам эффект заморозки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -976,10 +986,10 @@
   assumptions_ru:
   - Три наблюдателя были независимы и не знали, какая группа 'должна' победить.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1016,10 +1026,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1056,10 +1066,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1106,10 +1116,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1137,6 +1147,26 @@
     quote: 'НЕ относятся к exp29 (посторонние посевы в том же наборе):'
     quote_lang: ru
     relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:24
+    quote: '- `setup-01, 07` — зрелая зелёная микрозелень (другой, уже подросший посев).'
+    quote_lang: ru
+    relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:25
+    quote: '- `setup-11, 12, 13` — **эксперимент №17** («FRAC» / «O» / «17», бирки «br.17.26.06»), густые жёлтые всходы.'
+    quote_lang: ru
+    relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:26
+    quote: '- `setup-14` — крупплан-образец проросших крупных семян.'
+    quote_lang: ru
+    relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:27
+    quote: '- `setup-15, 16` — ручная сортировка семян «плохие» / «хорошие» (QC, не измерение).'
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1149,10 +1179,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1180,6 +1210,21 @@
     quote: _Наблюдатели работали независимо; приукрашивания нет. На стадии замачивания эксперимент эффекта не показывает и показать не может._
     quote_lang: ru
     relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:6
+    quote: '**Статус эксперимента:** замачивание / самые ранние всходы. Полноценный результат — через ~3 дня (≈2026-07-02).'
+    quote_lang: ru
+    relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:47
+    quote: 3. Тогда — снять чистый срез **только групп 29.1–29.4** (одинаковые контейнеры, одна стадия, читаемые подписи)
+    quote_lang: ru
+    relation: supports
+  - source: exp-exp29-setup-observation-2026-06-29
+    locator: reports/2026-06-29_exp29-setup-observation/report_ru.md:48
+    quote: и прогнать слепой LLM-анализ облучённые vs контроль по образцу `reports/2026-06-16_llm-blind-photo/`.
+    quote_lang: ru
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1192,10 +1237,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1203,8 +1248,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-agricultural-0103
 - id: f-microscopy-exp29-exp29-setup-photos-confirm-viability
-  claim_en: The set-up photo documentation confirms the fact of set-up of exp29 (groups 29.1-29.4) and seed viability.
-  claim_ru: Фотодокументация подтверждает факт закладки exp29 (группы 29.1-29.4) и жизнеспособность семян.
+  claim_en: The report states that the set-up photo documentation confirms the fact of set-up of exp29 (groups 29.1-29.4) and seed viability.
+  claim_ru: Отчёт утверждает, что фотодокументация закладки подтверждает факт закладки exp29 (группы 29.1-29.4) и жизнеспособность семян.
   type: observation
   polarity: positive
   scope_en: 16 set-up photos
@@ -1230,10 +1275,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1273,10 +1318,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1304,6 +1349,11 @@
     quote: Does NOT attribute photos to specific RCT treatment-mode bins. That attribution is a researcher-disclosure step.
     quote_lang: en
     relation: supports
+  - source: study-data-readme
+    locator: data/README.md:96
+    quote: '- **EN:** The labels now present are limited: handwritten `irradiated`/`control` notes on the 2026-06-04 pea pair, and `irradiated-ch17` on the 2026-06-10 microgreens. The CH17 attribution is manifest free-text only — no in-frame label and no paired control. All 13 RCT bins (control + ch17/19/21 × direct/water/crystal/combined) remain empty placeholders; CH19 and CH21 have zero photos.'
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1316,10 +1366,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1352,6 +1402,16 @@
     quote: '| Subjects / Объекты | plants (15), pea (4), chickpea (2), microgreens (2) |'
     quote_lang: en
     relation: supports
+  - source: study-data-readme
+    locator: data/README.md:45
+    quote: '| HEIC | 5 |'
+    quote_lang: en
+    relation: supports
+  - source: study-data-readme
+    locator: data/README.md:46
+    quote: '| JPEG | 18 |'
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1364,10 +1424,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1417,10 +1477,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1460,10 +1520,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1498,10 +1558,10 @@
   assumptions_en: *id005
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

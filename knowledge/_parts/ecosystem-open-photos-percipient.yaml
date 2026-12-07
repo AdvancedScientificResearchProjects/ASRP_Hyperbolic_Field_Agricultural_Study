@@ -40,10 +40,10 @@
   assumptions_ru:
   - Номер заявки верно перенесён из прежнего README.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -92,10 +92,10 @@
   assumptions_ru:
   - Прежний README - единственный источник статуса.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -144,10 +144,10 @@
   assumptions_ru:
   - «Отдельных» означает отдельных от заявки FBHFS.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -196,10 +196,10 @@
   assumptions_ru:
   - Имеются в виду только файлы этого репозитория.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -220,6 +220,26 @@
   - source: study-guide-ecosystem
     locator: guide/ECOSYSTEM.md:88
     quote: statuses are not verified here, and every row is an application or a register entry
+    quote_lang: en
+    relation: supports
+  - source: study-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:92
+    quote: '| **Fractal Biomedical System** | KZ 2025/1095.1 |'
+    quote_lang: en
+    relation: supports
+  - source: study-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:93
+    quote: '| **ASRP.art** | KZ 2025/0592.1 + PCT |'
+    quote_lang: en
+    relation: supports
+  - source: study-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:94
+    quote: '| **ASRP.drift** | KZ 413554 |'
+    quote_lang: en
+    relation: supports
+  - source: study-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:95
+    quote: '| **GFS** | KZ 2025/1096.1 |'
     quote_lang: en
     relation: supports
   independence:
@@ -243,10 +263,10 @@
   assumptions_ru:
   - Номера верно перенесены из прежнего README.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -290,10 +310,10 @@
   assumptions_ru:
   - Репозитории-соседи не открывались автором витрины.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -337,10 +357,10 @@
   assumptions_ru:
   - Таблица программ - фон, а не доказательство.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -389,10 +409,10 @@
   assumptions_ru:
   - Таблица задач скопирована из прежнего README, а не перечитана с GitHub.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -436,10 +456,10 @@
   assumptions_ru:
   - Поиск ограничен этим репозиторием.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -488,10 +508,10 @@
   assumptions_ru:
   - «Три отчёта» - микроскопия, эмбеддинги и редис.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -545,10 +565,10 @@
   assumptions_ru:
   - Цифра 8 в отчёте и ключ из 9 строк описывают одну серию.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -597,10 +617,10 @@
   assumptions_ru:
   - В манифесте нет объекта «радис».
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -649,10 +669,10 @@
   assumptions_ru:
   - Подсчёт систем кодирования в заметках партии верен.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -696,10 +716,10 @@
   assumptions_ru:
   - Цитируемая строка относится только к README.md.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -748,10 +768,10 @@
   assumptions_ru:
   - Таблица в ETHICS.md - полное изложение.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -800,10 +820,10 @@
   assumptions_ru:
   - «Согласие» означает согласие на публичное упоминание, а не на участие.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -847,10 +867,10 @@
   assumptions_ru:
   - per_frame_metrics.json - полный набор покадровых метрик.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -894,10 +914,10 @@
   assumptions_ru:
   - Оговорка распространяется на все страницы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -941,10 +961,10 @@
   assumptions_ru:
   - Перципиенты - добровольцы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -998,10 +1018,10 @@
   assumptions_ru:
   - Сводка README совпадает с manifest.json.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1050,10 +1070,10 @@
   assumptions_ru:
   - Составитель просмотрел все 23 кадра.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1102,10 +1122,10 @@
   assumptions_ru:
   - Свободный текст манифеста относится к партии 2026-06-10.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1154,10 +1174,10 @@
   assumptions_ru:
   - Контрольный лоток был засеян и содержался в тех же условиях, что и облучённый.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1216,10 +1236,10 @@
   assumptions_ru:
   - Набор предварительный и описательный.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1263,10 +1283,10 @@
   assumptions_ru:
   - Строка сводки совпадает с manifest.json.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1320,10 +1340,10 @@
   assumptions_ru:
   - Агенты по снимкам верно прочли рукописный текст.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1372,10 +1392,10 @@
   assumptions_ru:
   - Принадлежность к группам по меткам и надписям определена верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1424,10 +1444,10 @@
   assumptions_ru:
   - Нумерованный список в манифесте полон.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1471,10 +1491,10 @@
   assumptions_ru:
   - Просмотрены все 16 кадров.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1518,10 +1538,10 @@
   assumptions_ru:
   - Изображение достаточно резкое для агентов по снимкам.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1570,10 +1590,10 @@
   assumptions_ru:
   - Метки исследователя верны, кроме указанной поправки 17+19 -> 17.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1622,10 +1642,10 @@
   assumptions_ru:
   - Монтаж производный, а не исходный кадр.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1669,10 +1689,10 @@
   assumptions_ru:
   - Исследователь верно помнит условия экспозиции.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1721,10 +1741,10 @@
   assumptions_ru:
   - Два кадра намеренно без меток, и догадка делалась без меток.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1747,11 +1767,11 @@
     quote: nuclei/stomata not resolved (optics too weak)
     quote_lang: en
     relation: supports
-  - source: exp-percipient-plant-censor-2026-07-07
-    locator: reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:58
-    quote: ядра видны лишь у части обработки (IMG_8694–8698)
-    quote_lang: ru
-    relation: qualifies
+  - source: exp-incoming-earlier-samples-2026-07-08
+    locator: data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md:52
+    quote: 'Same tissue everywhere: dense jigsaw/lobed epidermal-cell mosaic, cold blue-white cast from'
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1773,10 +1793,10 @@
   assumptions_ru:
   - Дополнительные кадры и набор из 52 сняты на одной оптике.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1820,10 +1840,10 @@
   assumptions_ru:
   - Текст сводки - собственная позиция исследования.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1872,10 +1892,10 @@
   assumptions_ru:
   - «Единственные» относится к данным, собранным до 2026-07-07.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1919,10 +1939,10 @@
   assumptions_ru:
   - Пост-хок код - действительная обработка лотка 2.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1966,10 +1986,10 @@
   assumptions_ru:
   - Пост-хок код - действительная обработка лотка 3.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2013,10 +2033,10 @@
   assumptions_ru:
   - Прочерк означает отсутствие кода, а не контроль.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2065,10 +2085,10 @@
   assumptions_ru:
   - Сводка описывает сеансы честно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2117,10 +2137,10 @@
   assumptions_ru:
   - Сводка написана по реальному листингу папки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2164,10 +2184,10 @@
   assumptions_ru:
   - Метки групп верны; конфаунд касается получения изображений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2211,10 +2231,10 @@
   assumptions_ru:
   - Сводка верно повторяет отчёт по редису.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2258,10 +2278,10 @@
   assumptions_ru:
   - Метки групп на 52 кадрах верны, кадры независимы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2305,10 +2325,10 @@
   assumptions_ru:
   - 92% - сбалансированная точность классификатора на 52 кадрах при корректной кросс-валидации.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2352,10 +2372,10 @@
   assumptions_ru:
   - Подсчёт ядер инструментом сегментации корректен на снимках телефоном через окуляр.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2399,10 +2419,10 @@
   assumptions_ru:
   - Проверка воспроизводимости выполнена на тех же 52 кадрах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2471,10 +2491,10 @@
   assumptions_ru:
   - Метки в ключе - истинные группы, числа - покадровые метрики.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2507,6 +2527,26 @@
     quote: 1 IMG_8673.png control 0.5338 0.0602 0.1528 0.2362
     quote_lang: en
     relation: supports
+  - source: exp-percipient-plant-censor-2026-07-07
+    locator: reports/percipient_reports/BLIND_KEY_plant_round1.tsv:1
+    quote: blind file label coherence nuclear_area_frac brightness disk_frac
+    quote_lang: en
+    relation: supports
+  - source: exp-percipient-plant-censor-2026-07-07
+    locator: reports/percipient_reports/BLIND_KEY_plant_round1.tsv:3
+    quote: 2 IMG_8657.png control 0.5546 0.0595 0.1274 0.2344
+    quote_lang: en
+    relation: supports
+  - source: exp-percipient-plant-censor-2026-07-07
+    locator: reports/percipient_reports/BLIND_KEY_plant_round1.tsv:5
+    quote: 4 IMG_8648.png treated 0.6599 0.1508 0.1405 0.2328
+    quote_lang: en
+    relation: supports
+  - source: exp-percipient-plant-censor-2026-07-07
+    locator: reports/percipient_reports/BLIND_KEY_plant_round1.tsv:6
+    quote: 5 IMG_8695.png treated 0.673 0.2081 0.1571 0.3097
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2528,10 +2568,10 @@
   assumptions_ru:
   - Колонка brightness - та же величина, что исследование называет яркостью в других местах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-agricultural-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
