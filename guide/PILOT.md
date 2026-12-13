@@ -44,10 +44,10 @@ One photo of radish microgreens (a tray frame captured on 2026-05-11, treated si
 
 ## Two microscopy analyses of broccoli microgreen
 
-| Report | Frames | What it found | What the report itself says about it |
-|---|---|---|---|
-| [2026-07-02 colour and cell structure](../reports/2026-07-02_microscopy-cell-structure/report_en.md) | <!--n:micro_report_frames-->8<!--/n--> (3 control, 5 treated per the report) | treated frames greener (ExG 12.2 vs 16.6, green fraction 0.12 vs 0.20); no shape difference; cell size not measurable | preliminary; colour partly depends on phone white balance and exposure; cannot be attributed to treatment |
-| [2026-07-03 pattern and embeddings](../reports/2026-07-03_pattern-embedding-analysis/report_en.md) | <!--n:frames_total-->52<!--/n--> (<!--n:frames_control-->34<!--/n--> control, <!--n:frames_treated-->18<!--/n--> treated) | classifier balanced accuracy 0.921, permutation p=0.001; nuclear area fraction medians 0.094 vs 0.146; the 07-02 greenness did **not** reproduce; a 16-frame blind model panel scored 51%, chance | frames are distinguishable but this is not proof of a treatment effect: pseudoreplication, leakage, uncontrolled capture |
+**Report · Frames · What it found · What the report itself says about it**
+
+- [2026-07-02 colour and cell structure](../reports/2026-07-02_microscopy-cell-structure/report_en.md) · <!--n:micro_report_frames-->8<!--/n--> (3 control, 5 treated per the report) · treated frames greener (ExG 12.2 vs 16.6, green fraction 0.12 vs 0.20); no shape difference; cell size not measurable · preliminary; colour partly depends on phone white balance and exposure; cannot be attributed to treatment
+- [2026-07-03 pattern and embeddings](../reports/2026-07-03_pattern-embedding-analysis/report_en.md) · <!--n:frames_total-->52<!--/n--> (<!--n:frames_control-->34<!--/n--> control, <!--n:frames_treated-->18<!--/n--> treated) · classifier balanced accuracy 0.921, permutation p=0.001; nuclear area fraction medians 0.094 vs 0.146; the 07-02 greenness did **not** reproduce; a 16-frame blind model panel scored 51%, chance · frames are distinguishable but this is not proof of a treatment effect: pseudoreplication, leakage, uncontrolled capture
 
 The numbers of the 07-03 report can be recomputed from the committed [`per_frame_metrics.json`](../reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json).
 

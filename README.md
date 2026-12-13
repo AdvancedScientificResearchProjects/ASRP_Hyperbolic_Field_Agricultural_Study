@@ -51,17 +51,17 @@ Generated illustration, not a screenshot. A grid of the 13 planned RCT groups (c
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Quick navigation
 
-| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section | What is inside |
-|:---:|---|---|
-| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** | what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements |
-| <img src="guide/assets/icons/design.svg" width="44" alt="plan icon"> | **[The plan](guide/DESIGN.md)** | protocol <!--n:protocol_version-->v8.3<!--/n-->: groups, channel 14, <!--n:substrates-->8<!--/n--> substrates, water protocol, schedule |
-| <img src="guide/assets/icons/pilot.svg" width="44" alt="pilot icon"> | **[Pilot data](guide/PILOT.md)** | <!--n:photos-->23<!--/n--> photos, exp29, the radish panel, two microscopy analyses, the percipient layer |
-| <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** | claimed versus shown, each row with its source file |
-| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** | patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies |
-| <img src="guide/assets/icons/design.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** | every figure and photo set of the repository, with what it shows and where it lives |
-| <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** | where things are, the data layout, the folder tree |
-| <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** | gaps and inconsistencies found, what was not verified |
-| <img src="guide/assets/icons/archive.svg" width="44" alt="ethics icon"> | **[Ethics, IP and security](guide/ETHICS.md)** | what the study handles, classification, contact, disclaimer |
+| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section · What is inside |
+|:---:|---|
+| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** · what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements |
+| <img src="guide/assets/icons/design.svg" width="44" alt="plan icon"> | **[The plan](guide/DESIGN.md)** · protocol <!--n:protocol_version-->v8.3<!--/n-->: groups, channel 14, <!--n:substrates-->8<!--/n--> substrates, water protocol, schedule |
+| <img src="guide/assets/icons/pilot.svg" width="44" alt="pilot icon"> | **[Pilot data](guide/PILOT.md)** · <!--n:photos-->23<!--/n--> photos, exp29, the radish panel, two microscopy analyses, the percipient layer |
+| <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** · claimed versus shown, each row with its source file |
+| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** · patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies |
+| <img src="guide/assets/icons/design.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** · every figure and photo set of the repository, with what it shows and where it lives |
+| <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** · where things are, the data layout, the folder tree |
+| <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** · gaps and inconsistencies found, what was not verified |
+| <img src="guide/assets/icons/archive.svg" width="44" alt="ethics icon"> | **[Ethics, IP and security](guide/ETHICS.md)** · what the study handles, classification, contact, disclaimer |
 
 Full list: [guide index](guide/README.md).
 
@@ -281,12 +281,12 @@ The main gaps, each described with its source on [Open questions](guide/OPEN.md)
 ## Security
 
 <!-- excerpt ETHICS 1 -->
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+**Level · Access · Marking · Description**
+
+- **PUBLIC** · Open · GREEN · General information
+- **RESEARCH** · Team Only · YELLOW · Research data
+- **RESTRICTED** · Core Team · RED · Sensitive analysis
+- **INTERNAL** · Director Only · BLACK · Director-level review only
 
 The repository does not say which of its folders sits on which level; that mapping is an [open question](guide/OPEN.md).
 <!-- /excerpt -->

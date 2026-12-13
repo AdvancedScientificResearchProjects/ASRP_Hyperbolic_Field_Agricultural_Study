@@ -14,12 +14,12 @@ The study works on **plants, images and model outputs**, not on patients. The on
 
 ## Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+**Level · Access · Marking · Description**
+
+- **PUBLIC** · Open · GREEN · General information
+- **RESEARCH** · Team Only · YELLOW · Research data
+- **RESTRICTED** · Core Team · RED · Sensitive analysis
+- **INTERNAL** · Director Only · BLACK · Director-level review only
 
 The repository does not say which of its folders sits on which level; that mapping is an [open question](OPEN.md).
 
