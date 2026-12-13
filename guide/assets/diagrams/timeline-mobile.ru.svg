@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1434" width="400" height="1434" role="img" aria-labelledby="t d">
+<title id="t">План и то, что произошло</title>
+<desc id="d">Две дорожки, без масштаба. Первая, план: 2026 Q1 Март: протокол v8.3 финализирован; 2026 Q2 Апр: оборудование, май: пилот, июнь: старт основного; 2026 Q3 Июль-авг: основной эксперимент, сен: мониторинг роста; 2026 Q4 Окт-ноя: мониторинг роста, дек: старт анализа; 2027 Q1 Янв: анализ данных, фев-март: публикация. Вторая, пилотный слой: 2026-05-02 Первое фото набора из 23; 2026-06-04 Маркированная пара гороха; плесень в контроле; 2026-06-16 Слепая панель по редису: один кадр, одна модель; 2026-06-29 Заложен exp29 (2 x 2 семена x вода); 2026-07-02 Микроскопия, пилот, 8 кадров; 2026-07-03 Анализ паттернов, 52 кадра; 2026-07-07 Спроектирован слепой протокол с перципиентами; результата нет; 2026-07-08 Получена партия ранних образцов; анализа нет.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1434' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ХРОНОЛОГИЯ</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>План и то, что произошло</text>
+<text x='20.0' y='87' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Без масштаба; каждая дата пилота взята из</text>
+<text x='20.0' y='107' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>одного текста репозитория</text>
+<text x='20.0' y='145' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН (СХЕМА В РЕПОЗИТОРИИ)</text>
+<rect x='44.0' y='155.0' width='336.0' height='80.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='181.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q1</text>
+<text x='54.0' y='201.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Март: протокол v8.3 финализирован</text>
+<path d='M60.0,211.3 L66.0,217.3 L60.0,223.3 L54.0,217.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='72.0' y='222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН</text>
+<rect x='44.0' y='243.0' width='336.0' height='100.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q2</text>
+<text x='54.0' y='289.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Апр: оборудование, май: пилот, июнь:</text>
+<text x='54.0' y='309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>старт основного</text>
+<path d='M60.0,319.3 L66.0,325.3 L60.0,331.3 L54.0,325.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='72.0' y='330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН</text>
+<rect x='44.0' y='351.0' width='336.0' height='100.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='377.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q3</text>
+<text x='54.0' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Июль-авг: основной эксперимент, сен:</text>
+<text x='54.0' y='417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>мониторинг роста</text>
+<path d='M60.0,427.3 L66.0,433.3 L60.0,439.3 L54.0,433.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='72.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН</text>
+<rect x='44.0' y='459.0' width='336.0' height='100.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q4</text>
+<text x='54.0' y='505.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Окт-ноя: мониторинг роста, дек: старт</text>
+<text x='54.0' y='525.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>анализа</text>
+<path d='M60.0,535.3 L66.0,541.3 L60.0,547.3 L54.0,541.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='72.0' y='546.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН</text>
+<rect x='44.0' y='567.0' width='336.0' height='100.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='54.0' y='593.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2027 Q1</text>
+<text x='54.0' y='613.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Янв: анализ данных, фев-март:</text>
+<text x='54.0' y='633.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>публикация</text>
+<path d='M60.0,643.3 L66.0,649.3 L60.0,655.3 L54.0,649.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='72.0' y='654.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ПЛАН</text>
+<line x1='27.0' y1='155.0' x2='27.0' y2='589.0' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='27.0' cy='177.0' r='6' fill='#a78bfa'/>
+<line x1='27.0' y1='177.0' x2='44.0' y2='177.0' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='27.0' cy='265.0' r='6' fill='#a78bfa'/>
+<line x1='27.0' y1='265.0' x2='44.0' y2='265.0' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='27.0' cy='373.0' r='6' fill='#a78bfa'/>
+<line x1='27.0' y1='373.0' x2='44.0' y2='373.0' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='27.0' cy='481.0' r='6' fill='#a78bfa'/>
+<line x1='27.0' y1='481.0' x2='44.0' y2='481.0' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='27.0' cy='589.0' r='6' fill='#a78bfa'/>
+<line x1='27.0' y1='589.0' x2='44.0' y2='589.0' stroke='#a78bfa' stroke-width='2'/>
+<text x='20.0' y='709' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800'>ЧТО ЕСТЬ (ДАТИРОВАННЫЕ ФАЙЛЫ)</text>
+<rect x='44.0' y='719.0' width='336.0' height='59.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='745.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-05-02</text>
+<text x='54.0' y='765.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Первое фото набора из 23</text>
+<rect x='44.0' y='786.0' width='336.0' height='79.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='812.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-06-04</text>
+<text x='54.0' y='832.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Маркированная пара гороха; плесень в</text>
+<text x='54.0' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>контроле</text>
+<rect x='44.0' y='873.0' width='336.0' height='79.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='899.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-06-16</text>
+<text x='54.0' y='919.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Слепая панель по редису: один кадр,</text>
+<text x='54.0' y='939.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>одна модель</text>
+<rect x='44.0' y='960.0' width='336.0' height='59.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='986.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-06-29</text>
+<text x='54.0' y='1006.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Заложен exp29 (2 x 2 семена x вода)</text>
+<rect x='44.0' y='1027.0' width='336.0' height='59.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='1053.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-07-02</text>
+<text x='54.0' y='1073.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Микроскопия, пилот, 8 кадров</text>
+<rect x='44.0' y='1094.0' width='336.0' height='59.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='1120.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-07-03</text>
+<text x='54.0' y='1140.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Анализ паттернов, 52 кадра</text>
+<rect x='44.0' y='1161.0' width='336.0' height='79.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='1187.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-07-07</text>
+<text x='54.0' y='1207.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Спроектирован слепой протокол с</text>
+<text x='54.0' y='1227.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>перципиентами; результата нет</text>
+<rect x='44.0' y='1248.0' width='336.0' height='79.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='54.0' y='1274.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-07-08</text>
+<text x='54.0' y='1294.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Получена партия ранних образцов;</text>
+<text x='54.0' y='1314.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>анализа нет</text>
+<line x1='27.0' y1='719.0' x2='27.0' y2='1270.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='741.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='741.0' x2='44.0' y2='741.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='808.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='808.0' x2='44.0' y2='808.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='895.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='895.0' x2='44.0' y2='895.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='982.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='982.0' x2='44.0' y2='982.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='1049.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='1049.0' x2='44.0' y2='1049.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='1116.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='1116.0' x2='44.0' y2='1116.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='1183.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='1183.0' x2='44.0' y2='1183.0' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='27.0' cy='1270.0' r='6' fill='#4ecdc4'/>
+<line x1='27.0' y1='1270.0' x2='44.0' y2='1270.0' stroke='#4ecdc4' stroke-width='2'/>
+<text x='20.0' y='1376' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Кварталы взяты со схемы плана</text>
+<text x='20.0' y='1395' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>charts/mermaid/root_2.png; репозиторий не</text>
+<text x='20.0' y='1414' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>говорит, соблюдались ли они.</text>
+</svg>

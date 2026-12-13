@@ -34,3 +34,4 @@
 |---|---|---|
 | <img src="assets/icons/archive.svg" width="30" alt="значок архива"> | [archive/](../archive/README_2026-11-19_pre-showcase.md) | прежний README, сохранён байт в байт |
 | <img src="assets/icons/study.svg" width="30" alt="значок данных"> | [data/README.md](../data/README.md) | хаб данных репозитория |
+| <img src="assets/icons/navigation.svg" width="30" alt="значок телефона"> | [Проверка на телефоне](PHONE_CHECK.ru.md) | что открыть на телефоне и на что смотреть |

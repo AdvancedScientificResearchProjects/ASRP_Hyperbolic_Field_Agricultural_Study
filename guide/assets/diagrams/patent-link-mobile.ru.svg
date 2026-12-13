@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 672" width="400" height="672" role="img" aria-labelledby="t d">
+<title id="t">Исследование, технология и патентная заявка</title>
+<desc id="d">Перерисованная схема. Заявка KZ 2025/1095.1, Fractal Biomedical Hyperbolic Field System, экспертиза по существу: заявка, а не выданный патент, как её описывает прежний README. Она ведёт к технологии излучателей гиперболического поля, а та к трём исследованиям: это агрономическое, плазма крови, кристалл DAAT.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='672' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>СВЯЗЬ С ИС</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследование, технология</text>
+<text x='20.0' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>и патентная заявка</text>
+<text x='20.0' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перерисовано с charts/mermaid/root_3.png; те</text>
+<text x='20.0' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>же блоки и связи</text>
+<rect x='20.0' y='154.0' width='360.0' height='128.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='185.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='700'>KZ 2025/1095.1</text>
+<text x='200.0' y='205.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Fractal Biomedical Hyperbolic Field System</text>
+<text x='200.0' y='225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Экспертиза по существу</text>
+<path d='M81.5,235.3 L87.5,241.3 L81.5,247.3 L75.5,241.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='93.5' y='246.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВКА, НЕ ВЫДАННЫЙ ПАТЕНТ</text>
+<rect x='70.1' y='257.3' width='10' height='10' fill='none' stroke='#ffa657' stroke-width='1.6'/><rect x='70.1' y='257.3' width='5.0' height='10' fill='#ffa657'/>
+<text x='87.1' y='267.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО, ЗДЕСЬ НЕ ПРОВЕРЕНО</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,284.0 L200.0,304.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='306.0' width='360.0' height='68.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='336.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>Технология излучателей</text>
+<text x='200.0' y='359.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>гиперболического поля</text>
+<rect x='48.0' y='388.0' width='332.0' height='63.0' rx='12' fill='#10223a' stroke='#34d399' stroke-width='1.6'/>
+<text x='60.0' y='416.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Это исследование</text>
+<text x='60.0' y='436.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Агрономическое исследование</text>
+<rect x='48.0' y='461.0' width='332.0' height='43.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='60.0' y='489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследование плазмы</text>
+<rect x='48.0' y='514.0' width='332.0' height='63.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='60.0' y='542.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследование кристаллов</text>
+<text x='60.0' y='562.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>DAAT</text>
+<line x1='28.0' y1='374.0' x2='28.0' y2='538.0' stroke='#8ea0d6' stroke-width='2'/>
+<path d='M28.0,412.0 L46.0,412.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M28.0,482.5 L46.0,482.5' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M28.0,538.0 L46.0,538.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<text x='20.0' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Репозиторий не называет заявителей и не</text>
+<text x='20.0' y='633' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>показывает общих данных между</text>
+<text x='20.0' y='652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>исследованиями.</text>
+</svg>
