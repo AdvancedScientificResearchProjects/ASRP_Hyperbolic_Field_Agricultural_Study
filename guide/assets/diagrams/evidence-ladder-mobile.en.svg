@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 781" width="400" height="781" role="img" aria-labelledby="t d">
+<title id="t">Evidence ladder: which rungs exist</title>
+<desc id="d">Five rungs from plan to result. Rung one, protocol v8.3 with 13 groups: planned only. Rung two, 23 photos and 17 set-up files: observation. Rung three, one-frame blind-model panel and an 8-frame microscopy pilot: not confirmed. Rung four, a 52-frame pattern classifier: frame level and leakage inflated. Rung five, a randomised, replicated result: none yet.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='781' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>EVIDENCE</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Evidence ladder: which</text>
+<text x='20.0' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>rungs exist</text>
+<text x='20.0' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>A plan is not a result; a pilot is not a trial</text>
+<rect x='20.0' y='134.0' width='360.0' height='85.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Protocol</text>
+<text x='32.0' y='183.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>13 groups, 6 crops, 15,600 seeds on paper</text>
+<path d='M38.0,193.3 L44.0,199.3 L38.0,205.3 L32.0,199.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='204.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED ONLY</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,221.0 L200.0,241.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='243.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='272.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Observation</text>
+<text x='32.0' y='292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>23 tray photos, 17 exp29 set-up files, no</text>
+<text x='32.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>measurements</text>
+<rect x='33.0' y='323.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='323.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>OBSERVATION</text>
+<path d='M200.0,350.0 L200.0,370.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='372.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='401.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Small pilots</text>
+<text x='32.0' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>one-frame blind panel; 8-frame microscopy;</text>
+<text x='32.0' y='441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>colour not calibrated</text>
+<rect x='33.0' y='452.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='452.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='462.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>NOT CONFIRMED</text>
+<path d='M200.0,479.0 L200.0,499.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='501.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='530.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Classifier</text>
+<text x='32.0' y='550.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>52 frames, frame-level, pseudoreplicated;</text>
+<text x='32.0' y='570.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>not proof of an effect</text>
+<rect x='33.0' y='581.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='581.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='591.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>NOT CONFIRMED</text>
+<path d='M200.0,608.0 L200.0,628.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='630.0' width='360.0' height='85.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='32.0' y='659.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5 · RCT result</text>
+<text x='32.0' y='679.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>randomised, replicated, per-group counts</text>
+<path d='M33.0,690.3 L43.0,700.3 M43.0,690.3 L33.0,700.3' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='50.0' y='700.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>NONE YET</text>
+<text x='20.0' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Rungs 3 and 4 are the repository's own reports and</text>
+<text x='20.0' y='761' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>say so in their conclusions.</text>
+</svg>
