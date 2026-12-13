@@ -13,7 +13,13 @@
 ## What exists today
 
 <div align="center">
-<a href="assets/diagrams/timeline.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></a>
+<a href="assets/diagrams/timeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/timeline-mobile.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two lanes, not to scale. Lane one, the plan: 2026 Q1 Mar: protocol v8.3 finalised; 2026 Q2 Apr equipment setup, May pilot, Jun main experiment starts; 2026 Q3 Jul-Aug main experiment, Sep growth monitoring; 2026 Q4 Oct-Nov growth monitoring, Dec data analysis starts; 2027 Q1 Jan data analysis, Feb-Mar publication. Lane two, the pilot layer: 2026-05-02 First photo of the 23-photo set; 2026-06-04 Labelled pea pair; mould confound in the control; 2026-06-16 Radish blind panel: one frame, one model; 2026-06-29 Exp29 laid down (2 x 2 seed x water); 2026-07-02 Microscopy pilot, 8 frames; 2026-07-03 Pattern analysis, 52 frames; 2026-07-07 Blind plant protocol with percipients designed; no result; 2026-07-08 Earlier-samples batch received; not analysed.
+
+</details>
 </div>
 
 The repository holds **no RCT data**. What it holds is a **pilot layer** collected between <!--n:photo_first-->2026-05-02<!--/n--> and 2026-07-08, in six parts: a set of <!--n:photos-->23<!--/n--> tray photographs, the laid-down germination experiment exp29, a blind-model comparison on one radish frame, two microscopy analyses, a subjective percipient layer and an incoming batch under review. The repository's own reports call every one of them preliminary; none is a controlled, replicated result. Per-part detail and the verdict of each report are below; the claim-by-claim table is on the [Evidence](EVIDENCE.md) page.

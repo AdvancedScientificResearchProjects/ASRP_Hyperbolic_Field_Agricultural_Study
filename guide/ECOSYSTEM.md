@@ -11,7 +11,13 @@
 ## Patent connection
 
 <div align="center">
-<a href="assets/diagrams/family-map.en.svg"><img src="assets/diagrams/family-map.en.svg" width="100%" alt="A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent; below it four study cards, blood plasma, yeast, DAAT crystal and this plant study, which asserts no separate IP claim"></a>
+<a href="assets/diagrams/family-map.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/family-map-mobile.en.svg"><img src="assets/diagrams/family-map.en.svg" width="100%" alt="A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent; below it four study cards, blood plasma, yeast, DAAT crystal and this plant study, which asserts no separate IP claim"></picture></a>
+
+<details><summary>Figure description</summary>
+
+A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent, applicants being individuals. Four study cards below it: blood plasma, yeast, DAAT crystal, and this agricultural study, highlighted, which makes no separate IP claim. Sibling studies are listed in the previous README only; no repository link shows shared data or results.
+
+</details>
 </div>
 
 This study belongs to ASRP's **hyperbolic-field** research family and uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture). That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status. This agricultural study is exploratory and asserts no separate IP claim of its own.
@@ -22,7 +28,13 @@ The repository does not name the applicants. An application is not a granted pat
 |---|---|---|
 | **Fractal Biomedical System** | KZ 2025/1095.1 | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
-![Patent application KZ 2025/1095.1, emitter technology and three studies](assets/diagrams/patent-link.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/patent-link-mobile.en.svg"><img src="assets/diagrams/patent-link.en.svg" alt="Patent application KZ 2025/1095.1, emitter technology and three studies"></picture>
+
+<details><summary>Figure description</summary>
+
+Redrawn schema. Application KZ 2025/1095.1, Fractal Biomedical Hyperbolic Field System, substantive exam, an application and not a granted patent, as the previous README states it. It leads to Hyperbolic Field Emitter Technology, which leads to three studies: this agricultural study, blood plasma, DAAT crystal.
+
+</details>
 
 Original figure: [`charts/mermaid/root_3.png`](../charts/mermaid/root_3.png)
 

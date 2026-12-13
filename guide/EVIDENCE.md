@@ -11,7 +11,13 @@
 ## Claimed versus shown
 
 <div align="center">
-<a href="assets/diagrams/claimed-vs-shown.en.svg"><img src="assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: RCT of 13 groups planned with no group holding data; germination and growth targets with no counts; regolith survival target with no data; exp29 laid down without a growth result; radish panel 10 of 10 runs on one frame by one model with pixel metrics disagreeing; microscopy colour not reproduced on 52 frames; pattern classifier at frame level and leakage inflated; percipient layer subjective"></a>
+<a href="assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: RCT of 13 groups planned with no group holding data; germination and growth targets with no counts; regolith survival target with no data; exp29 laid down without a growth result; radish panel 10 of 10 runs on one frame by one model with pixel metrics disagreeing; microscopy colour not reproduced on 52 frames; pattern classifier at frame level and leakage inflated; percipient layer subjective"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eight rows: topic, what the plan or a report claims, what the files show, and a status word. RCT: 13 groups planned, no group holds data. Germination and growth targets: planned ranges, no counts. Regolith survival above 80 percent: a target, no data. Exp29: laid down, no growth result. Radish panel: 10 of 10 runs picked the treated side on one frame by one model, pixel metrics did not confirm. Microscopy greenness: not reproduced on 52 frames. Pattern classifier: frame level, leakage inflated. Percipient layer: subjective.
+
+</details>
 </div>
 
 **In one sentence:** the study has a complete plan and a small pilot layer, and **no result**. The plan states targets; the pilot reports say, in their own conclusions, that their signals are preliminary and not proof of a treatment effect. What follows is the full table, each row with the file it comes from. A plan, a protocol or a "will" is never counted as a result.
@@ -57,7 +63,13 @@ Status words: **proven** = a statement the repository's own files support (often
 ## How to read the evidence
 
 <div align="center">
-<a href="assets/diagrams/evidence-ladder.en.svg"><img src="assets/diagrams/evidence-ladder.en.svg" width="100%" alt="Five rungs from plan to result: protocol planned only, observation of 23 photos, small pilots not confirmed, a 52-frame classifier at frame level, and an RCT result that does not exist yet"></a>
+<a href="assets/diagrams/evidence-ladder.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/evidence-ladder-mobile.en.svg"><img src="assets/diagrams/evidence-ladder.en.svg" width="100%" alt="Five rungs from plan to result: protocol planned only, observation of 23 photos, small pilots not confirmed, a 52-frame classifier at frame level, and an RCT result that does not exist yet"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Five rungs from plan to result. Rung one, protocol v8.3 with 13 groups: planned only. Rung two, 23 photos and 17 set-up files: observation. Rung three, one-frame blind-model panel and an 8-frame microscopy pilot: not confirmed. Rung four, a 52-frame pattern classifier: frame level and leakage inflated. Rung five, a randomised, replicated result: none yet.
+
+</details>
 </div>
 
 The study sits on rungs 1 to 4 of a five-rung ladder; rung 5, a randomised and replicated result with per-group counts, does not exist. Two rules help when reading the reports. First, a **model panel is not a measurement**: the radish result is one model family judging one frame, and its stated reasons were not confirmed by pixels. Second, a **separable set of frames is not an effect**: the 52-frame classifier was trained and tested on frames from a few captures, which the report calls pseudoreplication. Fixed capture (one white balance, exposure and zoom, control and treated in one frame, at least five leaves per group) is what both microscopy reports ask for.
