@@ -1,0 +1,57 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0001
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.0
+inputs:
+- path: README.md
+  sha256: a03a22b679b7def8948f0a880439e8dd5c96f13ca71135de70376c517f31245c
+- path: README.ru.md
+  sha256: 5ac358d84b3a01086e6bb9414b7400106ed7e991a7f750563699ae3a8708c0d7
+- path: guide/STUDY.md
+  sha256: 85b0b9b066b86b1fa8d89e58431fe645064b30d70a51eac44350b3a776e68911
+- path: guide/DESIGN.md
+  sha256: 5f4f14494eaead2942f88ab10eecf67ce04253f7f04c2fb56cc9a9264e5e84cc
+- path: guide/PILOT.md
+  sha256: 4ba158533453edc11e21312136c25d02239d27df06527496d0eea8c324d77443
+- path: guide/EVIDENCE.md
+  sha256: d2e30eb4a1348b70b49b5ba29023ab154ae90de173e17d2ca8238c37b20c8de0
+- path: guide/ECOSYSTEM.md
+  sha256: 2f8d652d0eee139fe1086388beb58038683d8d15d4323c0657139a0425321e0c
+- path: guide/OPEN.md
+  sha256: 5c5d67eb3e24807b06f192cc4f7418e6ff6c64557da29d59314976f58d4da5eb
+- path: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md
+  sha256: 96c920112509847438a5b2b34fdab46d2ad55c995947b58f00ecfc6074d60019
+- path: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md
+  sha256: 1c6ef37060f3888d40db6ae365d15e31331cbab4c6ce6b0f5b198b253eea9e29
+- path: studies/2026-11-28-channel17/evidence/article-source.json
+  sha256: 3b953a87d909a09fb529569a934842a42d8fd4ed0dd6abfedfad97b1180f9387
+- path: reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  sha256: 467f5ff3fe714c9a56f2500c5f764d865027f4ae23263b7d71e9b6b9305df59a
+- path: reports/2026-07-02_microscopy-cell-structure/report_en.md
+  sha256: 798da56f02a34075780b4aa1460232c4b31052bd345e35a585e623465b8ba0e7
+- path: reports/2026-06-16_llm-blind-photo/report_en.md
+  sha256: 64febdf65b26669b48ea832ba7b7777b1fab4ba01cbb7d37211ccb6055a42c27
+outputs:
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+- path: knowledge/files/gehan-2017-plantcv/paper.txt
+  sha256: 7a3723b7b28e44ce66ce8c1832f1ce676e6f5fdddbaa34a556d093555a1fff70
+- path: knowledge/files/oquab-2024-dinov2/paper.txt
+  sha256: 1bdecc1d3e771de9621c018bb0e792c265bcdc4617082ee43f1c72b9b75df8af
+- path: knowledge/files/ravi-2025-sam2/paper.txt
+  sha256: 2684666196f1826defdbb17f7a12937f91b2df27085609d8d3abb9bdeeaa89b2
+- path: knowledge/files/stringer-2025-cellpose3/paper.txt
+  sha256: d5484baed0da9ede9fece9e908cd6a2bbd299ea5e275e07ea9cde7dea3fff48c
+- path: knowledge/files/van-der-walt-2014-scikit-image/paper.txt
+  sha256: df9ce57f0b7c374c882cf1f507c54467d7bad61fcc7f3e8a77cf21ac1f6e0d44
+counts:
+  sources: 36
+  findings: 0
+  stored_full_texts: 5
+  external_works: 8
+  own_and_internal: 28
+notes: 'Sources built by a script kept outside the repo from the study text (no machine-readable reference list exists in this study). External works are tools named by the study without a reference; standard citations were resolved through OpenAlex. Five open (CC-BY) works stored as text only; PDFs not stored because they carry author e-mail addresses. ASRP article 10.66082/asrp-2026-003 is free to read but has no licence statement: not stored. Space-programme names (NASA Veggie, APH, Chang e-4, Lunar Palace 1, MELiSSA, EDEN-ISS, BIOS-3) are context labels without references and were not turned into sources. The study cites almost no external literature: no hypothesis-bearing paper, no prior germination or plant-field work. Open sources left for a later run: 0. LFS push check passed.'

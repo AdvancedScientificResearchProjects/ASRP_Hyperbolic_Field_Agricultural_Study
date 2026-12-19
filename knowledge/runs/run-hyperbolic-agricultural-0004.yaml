@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0004
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: adversarial
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-adversarial/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 792113fd75d56ac06ba9db31188bbd8076468f034c5e06a119ea35640cd35432
+- path: guide/ECOSYSTEM.md
+  sha256: 2f8d652d0eee139fe1086388beb58038683d8d15d4323c0657139a0425321e0c
+- path: guide/ETHICS.md
+  sha256: b835dc4fd3a5084408fde146a860bf4508d0d77aa3b0e7303656646492910514
+- path: guide/STUDY.md
+  sha256: 85b0b9b066b86b1fa8d89e58431fe645064b30d70a51eac44350b3a776e68911
+- path: guide/OPEN.md
+  sha256: 5c5d67eb3e24807b06f192cc4f7418e6ff6c64557da29d59314976f58d4da5eb
+- path: guide/DESIGN.md
+  sha256: 5f4f14494eaead2942f88ab10eecf67ce04253f7f04c2fb56cc9a9264e5e84cc
+- path: guide/PILOT.md
+  sha256: 4ba158533453edc11e21312136c25d02239d27df06527496d0eea8c324d77443
+- path: guide/EVIDENCE.md
+  sha256: d2e30eb4a1348b70b49b5ba29023ab154ae90de173e17d2ca8238c37b20c8de0
+- path: README.md
+  sha256: a03a22b679b7def8948f0a880439e8dd5c96f13ca71135de70376c517f31245c
+- path: archive/README_2026-11-19_pre-showcase.md
+  sha256: 3ae5c51030898372baf42a39446f81de1b16e8423ac53e341992caf1100b30f0
+- path: data/README.md
+  sha256: c241c9be42ca8f6f37660121f1729a76ebec31d94f2a990c659cf62c813f7d35
+- path: data/photos/README.md
+  sha256: 619a0f5fade373b386c49ae7de53845b556879fc2df5ce8d0b382205f70210dd
+- path: data/photos/manifest.json
+  sha256: 16e4ca71a12bf7a1e7ae79d14ad589771b8838329eb2991f6dffde9341e26c91
+- path: data/photos/jpg/2026-06-04_pea_02.jpg
+  sha256: d0d7414f6137cb897f3ff5a6e4057846de32208c309a6a21c88ae7575ddf4f8d
+- path: data/incoming/2026-07-08_earlier-samples/DESCRIPTIONS.md
+  sha256: 9a473d38710d366781d9abab552e9530b15590484622b89d61c1f5373c5717df
+- path: data/incoming/2026-07-08_earlier-samples/MANIFEST.md
+  sha256: 1acc9380f3a825eebeba0a677a266be328c4cde0d5313d8d561652922ef6300d
+- path: protocols/2026-06-29_exp29-irradiated-germination.md
+  sha256: 1e80f59a9abb0743cf239aecc42d87a5b9067b452f0724afba582c2b2d11a711
+- path: reports/2026-06-29_exp29-setup-observation/report_ru.md
+  sha256: 7266f3f453de157bc7c8a89b96333858f3b46331fc4c5fb9d95cb24817786433
+- path: reports/2026-07-02_microscopy-cell-structure/report_en.md
+  sha256: 798da56f02a34075780b4aa1460232c4b31052bd345e35a585e623465b8ba0e7
+- path: reports/2026-07-02_microscopy-cell-structure/report_ru.md
+  sha256: 99270454d857940ae263bf1764f3ca59d3e92c3238e0c2064937289bc6fad95f
+- path: reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
+  sha256: f6edb6ddb06cae71c139bec49bfe449b3f49d8d56ca9a8f4e26b32fdef2a8235
+- path: reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  sha256: 467f5ff3fe714c9a56f2500c5f764d865027f4ae23263b7d71e9b6b9305df59a
+- path: reports/2026-07-03_pattern-embedding-analysis/report_ru.md
+  sha256: 5b4a1b916ab9c5a90642f1fa621835644524c8960c8af911b68916643975d262
+- path: reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json
+  sha256: 4953cb7b6fdbdac0c75057913e4740587d4d08019f0b28a7aa03af548da0fbad
+- path: reports/2026-06-16_llm-blind-photo/report_en.md
+  sha256: 64febdf65b26669b48ea832ba7b7777b1fab4ba01cbb7d37211ccb6055a42c27
+- path: reports/2026-06-16_llm-blind-photo/report_ru.md
+  sha256: 1f5bd91398e7897c308a56d91f4f00f8898d6dca4d9868906ef7a82e5d81ec13
+- path: results/llm_blind/runs.json
+  sha256: 2a3348948c61039de9ad1c1f2c7c9c51c31fdb1fba9c2f9ae9612b6b407a1b6a
+- path: results/llm_blind/KEY.json
+  sha256: 5cb2aa6f4a4df5d291621e176539ac1d9cd076f82d8018a15b79f4c878a794ce
+- path: reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  sha256: 8c8cad16e2d8d63ed04964d3262c5f6641b72d698050826728919de1952d2fb8
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 67d203a9d2ac5b153f9a4be88472b8b56744d233b75ddf8900ecec1e54c0d23d
+counts:
+  sources: 0
+  findings: 32
+  semantic_pass: 32
+  semantic_fail: 0
+  reworded: 19
+  raised_to_E2: 3
+  evidence_added: 6
+  evidence_removed: 1
+notes: 'Adversarial pass (Opus) on the 32 findings left semantic pending by run 0003. All 32 pass after
+  fixes; none failed outright. Reworded 19 claims so they say what the source states (attribution to the
+  report/guide) or narrowed them: microscopy-prelim-status no longer says "no difference in cell size"
+  (body: size not measurable); exp29-setup-no-effect says rootlet, not sprout; pilot-data-no-effect-support
+  scoped to the photo set; frames-separable drops "a few captures" (not in the report); dinov2 and nuclear-area
+  now carry the leakage and Bonferroni caveats. Recomputed from committed data: per_frame_metrics.json
+  (nuclear area medians 0.0938/0.1457, MWU p=0.0276, delta 0.376; coherence p=0.0024; density p=0.0017)
+  and runs.json (10/10, 5/5 per orientation) -> E2 for three frame-level/panel statistics, not for any
+  treatment effect. Manifest recount (23 photos, 18 JPEG/5 HEIC) and repository checks (no v8.3 text,
+  13 bins hold only .gitkeep, no emitter hardware description) confirm the absence findings. Template
+  assumptions ("Russian-only protocol") removed from 3 findings; duplicate alternatives merged in 3. All
+  records stay stated; no E3/E4, no external: ok. Owner list: patent application KZ 2025/1095.1 status
+  is the study''s own statement, not register-checked; the control-frame "mould" may be root hairs.'

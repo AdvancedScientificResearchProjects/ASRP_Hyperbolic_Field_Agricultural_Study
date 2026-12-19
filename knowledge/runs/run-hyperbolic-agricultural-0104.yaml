@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0104
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: studies/2026-11-28-channel17/README.md
+  sha256: 149359ef7a7bfc1c46830ff6afa6a3bba05f1d3293ad8fc62ecb7b417169f1c8
+- path: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md
+  sha256: 96c920112509847438a5b2b34fdab46d2ad55c995947b58f00ecfc6074d60019
+- path: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md
+  sha256: 1c6ef37060f3888d40db6ae365d15e31331cbab4c6ce6b0f5b198b253eea9e29
+- path: studies/2026-11-28-channel17/GALLERY.md
+  sha256: 18b3c20c883caf09167fd22854b94473599cd72e9b7d0f1f293eece9f29190ce
+outputs:
+- path: knowledge/_parts/channel17-series.yaml
+  sha256: 0a6585148281c954bc6b96384320286012135d30e283279ad5151f67b7d48fc7
+counts:
+  sources: 0
+  findings: 57
+notes: 'Part channel17-series: 2026-11-28 CH17 seedling series, article 10.66082/asrp-2026-003 as reported and critiqued by the study, agent attempt (HTTP 401), tool status. All findings stated/E1, verification pending. Article full text is not stored, so article findings rest on the study review (ARTICLE_REVIEW.ru.md). Patent wording item (critique-patent-wording) to be listed in the PR body for the owner. Candidates for E3/E4 sign-off: none.'

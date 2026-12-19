@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0601
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 67d203a9d2ac5b153f9a4be88472b8b56744d233b75ddf8900ecec1e54c0d23d
+- path: knowledge/argument.yaml
+  sha256: 3a0ec99e9931106527d52d29045d1adea816bef646f6bb79bfd54bcf9df7137e
+outputs:
+- path: knowledge/findings.yaml
+  sha256: a5a6aa8ac1c0f59758acb9e2dc9cda4939d45595b18db1a2be01670778c57a1d
+counts:
+  sources: 0
+  findings: 213
+  checked: 46
+  core: 38
+  core_fail: 3
+  sample: 8
+  sample_fail: 0
+  k8_rewritten: 2
+  locators_fixed: 0
+notes: 'Core 38 checked, 3 failed. Sample 8 checked, 0 failed; sample error rate 0/8 = 0%, 95% upper bound
+  about 31% (small n, weak evidence about the 175 non-core findings). Core error rate 3/38 = 7.9%. Rules:
+  CORE = findings used by a critical premise plus E2+ or external != no; SAMPLE = every 20th sorted id
+  of the other 175. FAILED: f-pattern-embedding-dinov2-classifier-balanced-accuracy (core): Claim states
+  model (logistic regression on frozen DINOv2 ViT-S/14), 1000 label permutations and 5-fold stratified
+  CV; none of the quoted lines (table rows at :42/:47 and guide lines) contains ViT-S/14, 1000 permutations
+  or 5-fold; these sit at report lines 27 and 40, outside the cited locators. Quotes support only 0.921
+  / p=0.001 / leakage inflation.; f-pattern-embedding-llm-panel-chance-classification (core): Claim states
+  6 LLM passes; no quote contains the number of passes (it is at report line 31, not cited). Quotes at
+  :68, :89 and the guide lines support only 16 frames 8/8 and 51% chance.; f-readme-plan-evidence-emitter-not-described
+  (core): Claim says a search finds only exposure settings (10 cm, 60 min) and links to patent application
+  KZ 2025/1095.1; quotes support only ''emitter hardware not described'' and the 10 cm distance row. The
+  patent number is not in DESIGN.md and the search statement is not in any quoted text. Default-reject
+  check of quote vs claim wording in file context. E2 numbers (nuclear area fraction, density, coherence)
+  were recomputed from per_frame_metrics.json (medians, Mann-Whitney p and Cliff delta match). runs.json
+  values for the radish panel were read directly. record_status stays stated: no quote comes from a stored
+  full text in knowledge/files/. No locator of form "p. N" exists in the corner.'

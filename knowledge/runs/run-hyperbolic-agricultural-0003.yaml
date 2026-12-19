@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0003
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-argument/1.0
+inputs:
+- path: knowledge/_parts/channel17-series.yaml
+  sha256: fabde6aed32c47831e366548b47a5c1121e6b5c85a622e09156f35c6121efb60
+- path: knowledge/_parts/ecosystem-open-photos-percipient.yaml
+  sha256: 0adddbd7f75c62f1c3572c069142d3872f1fc6a06ad47c89b6c1a16723b10aa4
+- path: knowledge/_parts/microscopy-exp29.yaml
+  sha256: 63346fa65ce56bd88a23876d942b2e6f48d089d6f81b3e650e370c5c03a8a3f7
+- path: knowledge/_parts/pattern-embedding.yaml
+  sha256: 392a188827201c247b49407c609110e8946ebc02350daf12c955cef00299b21d
+- path: knowledge/_parts/radish-blind-llm.yaml
+  sha256: 3bbb4f3719d8bc80ec36a59a458393fbb1a39626de4b16450ebea607a8140713
+- path: knowledge/_parts/readme-plan-evidence.yaml
+  sha256: 0e207ea10ca0a9693cbfd22c0c02d4fdee58301ac42c5fd5f816524a9636f834
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 792113fd75d56ac06ba9db31188bbd8076468f034c5e06a119ea35640cd35432
+- path: knowledge/argument.yaml
+  sha256: 3a0ec99e9931106527d52d29045d1adea816bef646f6bb79bfd54bcf9df7137e
+counts:
+  sources: 0
+  findings: 213
+notes: 'Assembled 237 part findings into 213 (24 near-duplicates merged into 19 kept findings; evidence
+  combined, ids of kept findings unchanged). 20 findings that absorbed evidence and 12 findings that received
+  new K8 text reset to semantic pending; three merged findings (nuclear-area, coherence-density Bonferroni,
+  radish ten-of-ten) lowered E2 to E1 until a different agent re-passes them. Argument: 1 thesis, 11 premises
+  (3 critical). K8 fields filled for 14 findings. Checker: 0 errors, 0 warnings. _parts/ deleted. Owner
+  list: patent items (KZ 2025/1095.1, KZ 2025/0592.1, PCT, KZ 413554) and percipient consent remain for
+  owner review.'

@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0202
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: reports/2026-06-16_llm-blind-photo/report_en.md
+  sha256: 64febdf65b26669b48ea832ba7b7777b1fab4ba01cbb7d37211ccb6055a42c27
+- path: results/llm_blind/runs.json
+  sha256: 2a3348948c61039de9ad1c1f2c7c9c51c31fdb1fba9c2f9ae9612b6b407a1b6a
+- path: results/llm_blind/KEY.json
+  sha256: 5cb2aa6f4a4df5d291621e176539ac1d9cd076f82d8018a15b79f4c878a794ce
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/_parts/radish-blind-llm.yaml
+  sha256: 3bbb4f3719d8bc80ec36a59a458393fbb1a39626de4b16450ebea607a8140713
+counts:
+  findings: 15
+  evidence_items: 44
+notes: Part radish-blind-llm. Mechanical 15 pass, semantic 15 pass. Edits - mean-confidence claim narrowed (per-orientation range not in quote), treated-side-label "only ground truth" softened. E2 for four count/arithmetic findings reproducible from runs.json. None proven (source has no stored file).

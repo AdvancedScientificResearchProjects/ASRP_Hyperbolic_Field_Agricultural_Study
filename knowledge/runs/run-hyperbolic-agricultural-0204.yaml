@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0204
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: studies/2026-11-28-channel17/README.md
+  sha256: 149359ef7a7bfc1c46830ff6afa6a3bba05f1d3293ad8fc62ecb7b417169f1c8
+- path: studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md
+  sha256: 96c920112509847438a5b2b34fdab46d2ad55c995947b58f00ecfc6074d60019
+- path: studies/2026-11-28-channel17/AGENTS_AND_TOOLS.md
+  sha256: 1c6ef37060f3888d40db6ae365d15e31331cbab4c6ce6b0f5b198b253eea9e29
+- path: studies/2026-11-28-channel17/GALLERY.md
+  sha256: 18b3c20c883caf09167fd22854b94473599cd72e9b7d0f1f293eece9f29190ce
+outputs:
+- path: knowledge/_parts/channel17-series.yaml
+  sha256: fabde6aed32c47831e366548b47a5c1121e6b5c85a622e09156f35c6121efb60
+counts:
+  sources: 0
+  findings: 57
+notes: 'Part channel17-series: mechanical 57 pass / 0 fail; semantic 57 pass / 0 fail / 0 contested. Fixes: added verbatim quotes so every clause of multi-part claims is covered (13+ findings); claim wording narrowed for article-ch17-software-id (study inference separated from article report) and article-dinov2-metrics (dropped unsupported link to the 52 micrographs). All stay stated/E1: quotes come from the study own prose, not stored source text. Patent wording item (critique-patent-wording) stays on the owner list.'

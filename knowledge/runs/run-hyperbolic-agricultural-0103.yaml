@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-agricultural-0103
+date: '2026-12-07'
+corner: hyperbolic-agricultural
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: reports/2026-07-02_microscopy-cell-structure/report_en.md
+  sha256: 798da56f02a34075780b4aa1460232c4b31052bd345e35a585e623465b8ba0e7
+- path: reports/2026-07-02_microscopy-cell-structure/report_ru.md
+  sha256: 99270454d857940ae263bf1764f3ca59d3e92c3238e0c2064937289bc6fad95f
+- path: reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
+  sha256: f6edb6ddb06cae71c139bec49bfe449b3f49d8d56ca9a8f4e26b32fdef2a8235
+- path: reports/2026-06-29_exp29-setup-observation/report_ru.md
+  sha256: 7266f3f453de157bc7c8a89b96333858f3b46331fc4c5fb9d95cb24817786433
+- path: protocols/2026-06-29_exp29-irradiated-germination.md
+  sha256: 1e80f59a9abb0743cf239aecc42d87a5b9067b452f0724afba582c2b2d11a711
+- path: data/README.md
+  sha256: c241c9be42ca8f6f37660121f1729a76ebec31d94f2a990c659cf62c813f7d35
+- path: knowledge/sources.yaml
+  sha256: c352e8d68c4324a20d5424e736d62cde0e1d4680dee6f3e2318d63599f9491f1
+outputs:
+- path: knowledge/_parts/microscopy-exp29.yaml
+  sha256: 200adea06eff450f3cf8aa41ff1e9d1950000912982eabd5d391abfdb9c3d17f
+counts:
+  findings: 33
+  evidence_items: 66
+notes: Part microscopy-exp29. All quotes self-checked (normalised quote within line..line+3,
+  starts on locator line). Cellpose3 paper.txt used as a qualifying second item for
+  one finding. No finding stored above stated/E1.
