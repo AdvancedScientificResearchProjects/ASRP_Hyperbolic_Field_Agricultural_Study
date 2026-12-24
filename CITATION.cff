@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Hyperbolic Field Agricultural Study"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"
+references:
+  - type: article
+    title: "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)"
+    authors:
+      - family-names: Banchenko
+        given-names: Denis
+      - family-names: Ovseannicova
+        given-names: Valeria
+      - family-names: Kapustin
+        given-names: Mykhailo
+      - family-names: Zmiienko
+        given-names: Kyryl
+    doi: 10.66082/asrp-2026-003
+    year: 2026
+    journal: "ASRP Science"
+    notes: "Self-published: ASRP Science is ASRP's own imprint."
+abstract: >-
+  Seed germination, plant growth and yield under hyperbolic field exposure: a planned trial. No trial results exist yet; pilot material is preliminary and no effect is established.
