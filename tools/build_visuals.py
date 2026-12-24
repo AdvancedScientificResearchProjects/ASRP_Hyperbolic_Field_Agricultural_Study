@@ -12,6 +12,8 @@ Output (English and Russian twin for every picture)
     guide/assets/diagrams/evidence-ladder.{en,ru}.svg     from plan to RCT result: which rungs exist
     guide/assets/diagrams/family-map.{en,ru}.svg          where the study sits in the hyperbolic-field family
     guide/assets/diagrams/{treatment-groups,planned-schedule,patent-link}.{en,ru}.svg   redrawn charts/mermaid/root_1..3.png
+    guide/assets/{banner,diagrams}/NAME-mobile.{en,ru}.svg   portrait twin of each figure above, for a phone
+                                                          (pages offer it through tools/mobile_pictures.py)
     guide/assets/icons/*.svg                              navigation icons
 
 Every number printed on a picture comes from tools/facts.py (computed from the repository at build time).
@@ -547,6 +549,338 @@ def patentfig(lang):
     return "\n".join(cv.o + ["</svg>\n"])
 
 
+# --- phone twins (NAME-mobile.<lang>.svg) ------------------------------------------------------
+# Every figure above has a portrait twin for a narrow screen: the same data dicts, labels and tokens, re-flowed into one
+# column (rows become cards, lanes become vertical spines, side-by-side boxes are stacked) and not just scaled. The pages
+# offer the twin through <picture><source media="(max-width: 600px)"> (tools/mobile_pictures.py). The twin is 400 units
+# wide, so on a 390 px phone one unit is about one pixel: body text 14, nothing below 13. A status keeps its word and its
+# shape, but the shape is drawn as geometry (diamond, half-filled square, cross, filled square) instead of a glyph,
+# because common phone fonts lack the glyphs.
+PW, PX = 400, 20
+PIN = PW - 2 * PX
+SHAPE_OF = {"◇": "diamond", "◧": "half", "✕": "cross", "■": "square"}
+
+
+def pwrap(s, size, width, bold=False):
+    """wrap() with a safety margin: real fonts run up to ~8 % wider than the estimate for bold text."""
+    return wrap(s, size, width * (0.91 if bold else 0.96), bold)
+
+
+def shape(kind, cx, cy, col, r=6):
+    if kind == "diamond":
+        return ("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='none' stroke='%s' stroke-width='1.8'/>"
+                % (cx, cy - r, cx + r, cy, cx, cy + r, cx - r, cy, col))
+    if kind == "half":
+        return ("<rect x='%.1f' y='%.1f' width='%d' height='%d' fill='none' stroke='%s' stroke-width='1.6'/>"
+                "<rect x='%.1f' y='%.1f' width='%.1f' height='%d' fill='%s'/>"
+                % (cx - r + 1, cy - r + 1, 2 * r - 2, 2 * r - 2, col, cx - r + 1, cy - r + 1, r - 1, 2 * r - 2, col))
+    if kind == "cross":
+        return ("<path d='M%.1f,%.1f L%.1f,%.1f M%.1f,%.1f L%.1f,%.1f' stroke='%s' stroke-width='2.2' stroke-linecap='round'/>"
+                % (cx - r + 1, cy - r + 1, cx + r - 1, cy + r - 1, cx + r - 1, cy - r + 1, cx - r + 1, cy + r - 1, col))
+    return "<rect x='%.1f' y='%.1f' width='%d' height='%d' fill='%s'/>" % (cx - r + 1, cy - r + 1, 2 * r - 2, 2 * r - 2, col)
+
+
+def split_status(label):
+    """'◇ PLANNED ONLY' -> ('diamond', 'PLANNED ONLY')."""
+    if label[:1] in SHAPE_OF:
+        return SHAPE_OF[label[0]], label[1:].strip()
+    return None, label
+
+
+class Phone(Canvas):
+    """A portrait canvas PW wide whose height follows its content: draw top to bottom with self.y as the cursor,
+    then finish(). Header: kicker tag, wrapped heading, wrapped subtitle."""
+
+    def __init__(self, title, desc, heading=None, sub=None, tag=None):
+        self.w, self.title, self.desc = PW, title, desc
+        self.o, self._markers = [], set()
+        self.y = 12
+        if tag:
+            self.line(tag, FS_KICKER, TEAL, 700, adv=22, spacing=2)
+            self.y += 4
+        if heading:
+            for ln in pwrap(heading, 22, PIN, True):
+                self.line(ln, 22, INK, 700, adv=29)
+        if sub:
+            for ln in pwrap(sub, FS_KICKER, PIN):
+                self.line(ln, FS_KICKER, MUTED, 400, adv=20)
+        self.y += 18
+
+    def line(self, s, size, color, weight=400, x=PX, adv=None, anchor="start", spacing=0, box=PIN):
+        self.y += adv or round(size * 1.4)
+        self.o.append(text("%.1f" % x, self.y, s, size, color, anchor, weight, spacing, box))
+
+    def status(self, x, y, label, col, size=FS_SMALL):
+        """A status word with its shape drawn in front; y is the text baseline."""
+        kind, word = split_status(label)
+        if kind:
+            self.o.append(shape(kind, x + 6, y - size * 0.36, col))
+            x += 18
+        self.o.append(text("%.1f" % x, "%.1f" % y, word, size, col, "start", 800))
+
+    def card(self, x, y, w, title=None, lines=(), status=(), stroke=TEAL, fill=PANEL, title_size=16, body_size=14,
+             pad=12, center=False, h=None):
+        """A card that grows with its content. lines: str (muted body) or (text, size, colour, weight). Returns height."""
+        inner = w - 2 * pad
+        rows = []
+        if title:
+            for ln in pwrap(title, title_size, inner, True):
+                rows.append(("t", ln, title_size, INK, 700, title_size + 6))
+        for item in lines:
+            s, size, col, wt = (item, body_size, MUTED, 400) if isinstance(item, str) else item
+            for ln in pwrap(s, size, inner, wt >= 600):
+                rows.append(("t", ln, size, col, wt, size + 6))
+        for lab, col in status:
+            kind, word = split_status(lab)
+            for k, ln in enumerate(pwrap(word, FS_SMALL, inner - 18, True)):
+                rows.append(("s", (kind if k == 0 else None, ln), FS_SMALL, col, 800, FS_SMALL + 8))
+        need = pad + sum(r[5] for r in rows) + pad - 2
+        h = max(h or 0, need)
+        self.o.append("<rect x='%.1f' y='%.1f' width='%.1f' height='%.1f' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
+                      % (x, y, w, h, RADIUS, fill, stroke))
+        cy = y + pad + (h - need) / 2
+        for kind, s, size, col, wt, adv in rows:
+            cy += adv
+            base = cy - 5
+            if kind == "s":
+                shp, word = s
+                if center:
+                    full = text_width(word, size, True) + 18
+                    sx = x + (w - full) / 2
+                else:
+                    sx = x + pad
+                if shp:
+                    self.o.append(shape(shp, sx + 6, base - size * 0.36, col))
+                self.o.append(text("%.1f" % (sx + 18), "%.1f" % base, word, size, col, "start", wt))
+            elif center:
+                self.o.append(text("%.1f" % (x + w / 2), "%.1f" % base, s, size, col, "middle", wt))
+            else:
+                self.o.append(text("%.1f" % (x + pad), "%.1f" % base, s, size, col, "start", wt))
+        return h
+
+    def foot(self, parts):
+        self.y += 8
+        for p in ([parts] if isinstance(parts, str) else parts):
+            for ln in pwrap(p, FS_SMALL, PIN):
+                self.line(ln, FS_SMALL, MUTED, 400, adv=19)
+
+    def spine(self, x, y0, y1, col=MUTED):
+        self.o.append("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='2'/>" % (x, y0, x, y1, col))
+
+    def finish(self):
+        h = int(self.y + 20)
+        return "\n".join([svg_open(self.w, h, self.title, self.desc)] + self.o + ["</svg>\n"])
+
+
+def banner_m(lang):
+    c = BANNER[lang]
+    p = Phone(c["title"], fmt(c["desc"]))
+    p.line(c["kicker"], FS_KICKER, TEAL, 700, adv=26, spacing=2)
+    p.y += 6
+    for ln in pwrap(c["title"], 34, PIN, True):
+        p.line(ln, 34, INK, 800, adv=40)
+    p.y += 4
+    for s in c["sub"]:
+        for ln in pwrap(s, 17, PIN):
+            p.line(ln, 17, MUTED, 400, adv=24)
+    p.y += 12
+    p.line(c["tag"], FS_SMALL, MUTED, 700, adv=18, spacing=2)
+    # the same grid as the desktop banner: control on top, then three channel rows of four modes
+    cw, ch, g = 64, 36, 8
+    gy = p.y + 16
+    p.add("<rect x='%d' y='%d' width='%d' height='%d' rx='8' fill='none' stroke='%s' stroke-width='1.6' stroke-dasharray='5 5'/>"
+          % (PX, gy, cw * 2 + g, ch, TEAL))
+    p.add(text(PX + (cw * 2 + g) / 2, gy + 23, "control" if lang == "en" else "контроль", FS_SMALL, INK, "middle", 700, 0, cw * 2))
+    for r, chn in enumerate(CHANNELS):
+        y = gy + (ch + g) * (r + 1) + 6
+        for k in range(4):
+            p.add("<rect x='%d' y='%d' width='%d' height='%d' rx='8' fill='none' stroke='%s' stroke-width='1.6' stroke-dasharray='5 5'/>"
+                  % (PX + k * (cw + g), y, cw, ch, [GOLD, VIOLET, BLUE][r]))
+        p.add(text(PX + 4 * (cw + g) + 4, y + 24, "ch" + chn, FS_SMALL, MUTED, "start", 700, 0, PW - PX - (PX + 4 * (cw + g) + 4)))
+    p.y = gy + (ch + g) * 4 + 6
+    p.line("0 / %s" % F["rct_bins"], 30, AMBER, 800, adv=44, box=200)
+    p.add(text(PX + 116, p.y, "groups with data" if lang == "en" else "групп с данными", FS_BODY, MUTED, "start", 400, 0, PIN - 116))
+    p.y += 18
+    for i, chip in enumerate(c["chips"]):
+        chip = fmt(chip)
+        w = text_width(chip, FS_KICKER, True) / 0.91 + 28
+        if w > PIN:
+            raise SystemExit("chip wider than the phone banner: %r" % chip)
+        col = [AMBER, TEAL, GREEN][i]
+        p.add("<rect x='%d' y='%.1f' width='%.1f' height='36' rx='18' fill='%s' stroke='%s'/>" % (PX, p.y, w, PANEL, col))
+        p.add(text("%.1f" % (PX + w / 2), "%.1f" % (p.y + 23), chip, FS_KICKER, INK, "middle", 700))
+        p.y += 46
+    p.foot(c["foot"])
+    return p.finish()
+
+
+def matrix_m(lang):
+    c = MATRIX[lang]
+    p = Phone(c["title"], fmt(c["desc"]), c["title"], c["sub"], c["tag"])
+    lab_w, g = 44, 4
+    x0 = PX + lab_w
+    cw = (PW - PX - x0 - 3 * g) / 4
+    h = p.card(x0, p.y, 2 * cw + g, c["ctrl"], [c["cell"]], stroke=TEAL, title_size=15, pad=8, center=True)
+    p.y += h + 6
+    for k, m in enumerate(MODES[lang]):
+        p.add(text("%.1f" % (x0 + k * (cw + g) + cw / 2), p.y + 18, m, FS_SMALL, TEAL, "middle", 700, 0, cw))
+    p.y += 28
+    cols = [GOLD, VIOLET, BLUE]
+    for r, chn in enumerate(CHANNELS):
+        p.add(text(PX, "%.1f" % (p.y + 27), "ch" + chn, FS_BODY, cols[r], "start", 800, 0, lab_w - 2))
+        for k in range(4):
+            p.card(x0 + k * (cw + g), p.y, cw, None, [c["cell"]], stroke=cols[r], pad=6, center=True, h=40)
+        p.y += 40 + g + 2
+    p.y += 12
+    t, lines, st = c["factors"]
+    p.y += p.card(PX, p.y, PIN, t, [fmt(x) for x in lines], status=[(st, VIOLET)], stroke=VIOLET) + 10
+    t, lines, st = c["ch14"]
+    p.y += p.card(PX, p.y, PIN, t, lines, status=[(st, VIOLET)], stroke=VIOLET)
+    p.foot(c["foot"])
+    return p.finish()
+
+
+def claimed_m(lang):
+    c = CLAIM[lang]
+    st = STATE[lang]
+    p = Phone(c["title"], fmt(c["desc"]), c["title"], c["sub"], c["tag"])
+    for topic, claim, shown, state in c["rows"]:
+        label, col = st[state]
+        lines = [(c["cols"][1], FS_SMALL, BLUE, 700), fmt(claim), (c["cols"][2], FS_SMALL, col, 700), (fmt(shown), 14, INK, 400)]
+        p.y += p.card(PX, p.y, PIN, topic, lines, status=[(label, col)], stroke=col) + 10
+    return p.finish()
+
+
+def timeline_m(lang):
+    check_dates()
+    c = TL[lang]
+    desc = c["desc"].format(plan="; ".join("%s %s" % (d, t[lang]) for d, t, _, _ in PLAN),
+                            pilot="; ".join("%s %s" % (d, t[lang]) for d, t, _, _ in PILOT))
+    p = Phone(c["title"], desc, c["title"], c["sub"], c["tag"])
+    sx = PX + 7
+    for lane, (events, col, lab) in enumerate(((PLAN, VIOLET, c["lanes"][0]), (PILOT, TEAL, c["lanes"][1]))):
+        for ln in pwrap(lab, FS_KICKER, PIN, True):
+            p.line(ln, FS_KICKER, col, 800, adv=20)
+        p.y += 10
+        top = p.y
+        dots = []
+        for date, t, _s, _n in events:
+            h = p.card(PX + 24, p.y, PIN - 24, date, [t[lang]], status=[(c["state"], VIOLET)] if lane == 0 else [],
+                       stroke=col, title_size=15, pad=10)
+            dots.append(p.y + 22)
+            p.y += h + 8
+        p.spine(sx, top, dots[-1], col)
+        for d in dots:
+            p.add("<circle cx='%.1f' cy='%.1f' r='6' fill='%s'/>" % (sx, d, col))
+            p.add("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='2'/>" % (sx, d, PX + 24, d, col))
+        p.y += 14
+    p.foot({"en": "Quarters are copied from the plan diagram charts/mermaid/root_2.png; the repository does not say whether they were kept.",
+            "ru": "Кварталы взяты со схемы плана charts/mermaid/root_2.png; репозиторий не говорит, соблюдались ли они."}[lang])
+    return p.finish()
+
+
+def ladder_m(lang):
+    c = LADDER[lang]
+    st = STATE[lang]
+    p = Phone(c["title"], fmt(c["desc"]), c["title"], c["sub"], c["tag"])
+    n = len(c["rungs"])
+    for i, (t, body, s) in enumerate(c["rungs"]):
+        lab, col = st[s]
+        p.y += p.card(PX, p.y, PIN, t, [fmt(b) for b in body], status=[(lab, col)], stroke=col)
+        if i < n - 1:
+            p.arrow([(PW / 2, p.y + 2), (PW / 2, p.y + 22)], MUTED)
+            p.y += 24
+    p.foot(c["foot"])
+    return p.finish()
+
+
+def branches(p, kids, title_size=15):
+    """Cards hanging off a vertical spine on the left (the phone form of a one-to-many fan-out)."""
+    sx = PX + 8
+    top = p.y
+    mids = []
+    p.y += 14
+    for kt, kl, me in kids:
+        h = p.card(PX + 28, p.y, PIN - 28, kt, kl, stroke=GREEN if me else TEAL, title_size=title_size,
+                   fill="#10223a" if me else PANEL)
+        mids.append(p.y + min(h / 2, 24))
+        p.y += h + 10
+    p.spine(sx, top, mids[-1])
+    for m in mids:
+        p.arrow([(sx, m), (PX + 26, m)], MUTED)
+
+
+def family_m(lang):
+    c = FAMILY[lang]
+    p = Phone(c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    t, lines, st = c["hub"]
+    p.y += p.card(PX, p.y, PIN, t, lines, status=[(st, VIOLET)], stroke=VIOLET, title_size=18, center=True)
+    branches(p, c["kids"])
+    p.foot(c["foot"])
+    return p.finish()
+
+
+def groups_m(lang):
+    c = GROUPS[lang]
+    p = Phone(c["title"], fmt(c["desc"]), c["title"], c["sub"], c["tag"])
+    cols = [AMBER, BLUE, GREEN]
+    sx, bx = PX + 8, PX + 28
+    bw = PW - PX - bx
+    joins = []
+    h = p.card(bx, p.y, bw, None, c["control"], stroke=MUTED, center=True, h=48)
+    joins.append(p.y + h / 2)
+    top = p.y + h / 2
+    p.y += h + 14
+    for i, ch in enumerate(CHANNELS):
+        y0 = p.y
+        ph = 40 + 4 * 42 + 6
+        p.panel(bx, y0, bw, ph, c["chan"].format(n=ch), cols[i])
+        for j, m in enumerate(MODE_LAB[lang]):  # one mode per row: "Комбинированный" does not fit half the width
+            p.card(bx + 14, y0 + 40 + j * 42, bw - 28, m, [], stroke=cols[i], title_size=14, pad=6, center=True, h=36)
+        joins.append(y0 + 20)
+        p.y += ph + 14
+    p.spine(sx, top, p.y + 4)
+    for j in joins:
+        p.add("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='2'/>" % (sx, j, bx, j, MUTED))
+    p.arrow([(sx, p.y + 4), (sx, p.y + 18), (PW / 2, p.y + 18), (PW / 2, p.y + 32)], MUTED)
+    p.y += 34
+    p.y += p.card(PW / 2 - 110, p.y, 220, c["meas"], [], stroke=VIOLET, center=True, h=48)
+    p.foot(fmt(c["foot"]))
+    return p.finish()
+
+
+def planfig_m(lang):
+    c = PLANFIG[lang]
+    desc = c["desc"].format(q="; ".join("%s: %s" % (t, ", ".join(l)) for t, l in QUARTERS[lang]))
+    p = Phone(c["title"], desc, c["title"], c["sub"], c["tag"])
+    n = len(QUARTERS[lang])
+    for i, (t, ls) in enumerate(QUARTERS[lang]):
+        p.y += p.card(PX, p.y, PIN, t, ls, status=[(c["state"], VIOLET)], stroke=VIOLET)
+        if i < n - 1:
+            p.arrow([(PW / 2, p.y + 2), (PW / 2, p.y + 22)], MUTED)
+            p.y += 24
+    p.foot(c["foot"])
+    return p.finish()
+
+
+def patentfig_m(lang):
+    c = PATENT[lang]
+    p = Phone(c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    t, ls, st = c["top"]
+    p.y += p.card(PX, p.y, PIN, t, ls, status=[(st[0], VIOLET), (st[1], AMBER)], stroke=GOLD, title_size=18, center=True)
+    p.arrow([(PW / 2, p.y + 2), (PW / 2, p.y + 22)], MUTED)
+    p.y += 24
+    p.y += p.card(PX, p.y, PIN, c["mid"], [], stroke=VIOLET, title_size=17, center=True)
+    branches(p, c["kids"])
+    p.foot(c["foot"])
+    return p.finish()
+
+
+PHONE = [("banner/hero-banner", banner_m), ("diagrams/design-matrix", matrix_m), ("diagrams/claimed-vs-shown", claimed_m),
+         ("diagrams/timeline", timeline_m), ("diagrams/evidence-ladder", ladder_m), ("diagrams/family-map", family_m),
+         ("diagrams/treatment-groups", groups_m), ("diagrams/planned-schedule", planfig_m), ("diagrams/patent-link", patentfig_m)]
+
+
 # --- icons -----------------------------------------------------------------------------------
 def icon(col, body, title):
     return ("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\">\n"
@@ -581,6 +915,8 @@ def main():
         write("guide/assets/diagrams/treatment-groups.%s.svg" % lang, groups(lang))
         write("guide/assets/diagrams/planned-schedule.%s.svg" % lang, planfig(lang))
         write("guide/assets/diagrams/patent-link.%s.svg" % lang, patentfig(lang))
+        for name, fn in PHONE:  # portrait twin of every figure above, for a phone
+            write("guide/assets/%s-mobile.%s.svg" % (name, lang), fn(lang))
     for name, (col, body, title) in ICONS.items():
         write("guide/assets/icons/%s.svg" % name, icon(col, body, title))
 

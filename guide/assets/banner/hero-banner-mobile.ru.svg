@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 693" width="400" height="693" role="img" aria-labelledby="t d">
+<title id="t">Гиперполе и растения</title>
+<desc id="d">Сгенерированная иллюстрация, не скриншот. Сетка из 13 запланированных групп RCT (контроль и три канала на четыре режима), каждая ячейка нарисована пустой, потому что 13 из 13 корзин данных без фото; заголовок; три числа, посчитанные по репозиторию: 13 групп в плане, из них 13 пустых, 23 фото пилота, 10 прогонов слепой модели на одном кадре.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='693' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>АГРОНОМИЧЕСКОЕ ИССЛЕДОВАНИЕ</text>
+<text x='20.0' y='102' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='34' fill='#e6ecff' text-anchor='start' font-weight='800'>Гиперполе и</text>
+<text x='20.0' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='34' fill='#e6ecff' text-anchor='start' font-weight='800'>растения</text>
+<text x='20.0' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Испытание на 13 групп описано</text>
+<text x='20.0' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>полностью;</text>
+<text x='20.0' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>пока есть только пилотный слой</text>
+<text x='20.0' y='248' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700' letter-spacing='2'>РЕЗУЛЬТАТОВ RCT ПОКА НЕТ</text>
+<rect x='20' y='264' width='136' height='36' rx='8' fill='none' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='88.0' y='287' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>контроль</text>
+<rect x='20' y='314' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='314' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='314' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='314' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch17</text>
+<rect x='20' y='358' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='358' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='358' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='358' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch19</text>
+<rect x='20' y='402' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='402' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='402' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='402' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch21</text>
+<text x='20.0' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#ffa657' text-anchor='start' font-weight='800'>0 / 13</text>
+<text x='136' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>групп с данными</text>
+<rect x='20' y='508.0' width='206.1' height='36' rx='18' fill='#0b1430' stroke='#ffa657'/>
+<text x='123.1' y='531.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>13 групп, 13 пустых</text>
+<rect x='20' y='554.0' width='94.8' height='36' rx='18' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='67.4' y='577.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>23 фото</text>
+<rect x='20' y='600.0' width='199.9' height='36' rx='18' fill='#0b1430' stroke='#34d399'/>
+<text x='119.9' y='623.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>10 прогонов, 1 кадр</text>
+<text x='20.0' y='673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>сетка = группы плана; каждая ячейка пока пуста</text>
+</svg>

@@ -13,7 +13,13 @@
 ## What exists today
 
 <div align="center">
-<a href="assets/diagrams/timeline.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></a>
+<a href="assets/diagrams/timeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/timeline-mobile.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two lanes, not to scale. Lane one, the plan: 2026 Q1 Mar: protocol v8.3 finalised; 2026 Q2 Apr equipment setup, May pilot, Jun main experiment starts; 2026 Q3 Jul-Aug main experiment, Sep growth monitoring; 2026 Q4 Oct-Nov growth monitoring, Dec data analysis starts; 2027 Q1 Jan data analysis, Feb-Mar publication. Lane two, the pilot layer: 2026-05-02 First photo of the 23-photo set; 2026-06-04 Labelled pea pair; mould confound in the control; 2026-06-16 Radish blind panel: one frame, one model; 2026-06-29 Exp29 laid down (2 x 2 seed x water); 2026-07-02 Microscopy pilot, 8 frames; 2026-07-03 Pattern analysis, 52 frames; 2026-07-07 Blind plant protocol with percipients designed; no result; 2026-07-08 Earlier-samples batch received; not analysed.
+
+</details>
 </div>
 
 The repository holds **no RCT data**. What it holds is a **pilot layer** collected between <!--n:photo_first-->2026-05-02<!--/n--> and 2026-07-08, in six parts: a set of <!--n:photos-->23<!--/n--> tray photographs, the laid-down germination experiment exp29, a blind-model comparison on one radish frame, two microscopy analyses, a subjective percipient layer and an incoming batch under review. The repository's own reports call every one of them preliminary; none is a controlled, replicated result. Per-part detail and the verdict of each report are below; the claim-by-claim table is on the [Evidence](EVIDENCE.md) page.
@@ -38,10 +44,10 @@ One photo of radish microgreens (a tray frame captured on 2026-05-11, treated si
 
 ## Two microscopy analyses of broccoli microgreen
 
-| Report | Frames | What it found | What the report itself says about it |
-|---|---|---|---|
-| [2026-07-02 colour and cell structure](../reports/2026-07-02_microscopy-cell-structure/report_en.md) | <!--n:micro_report_frames-->8<!--/n--> (3 control, 5 treated per the report) | treated frames greener (ExG 12.2 vs 16.6, green fraction 0.12 vs 0.20); no shape difference; cell size not measurable | preliminary; colour partly depends on phone white balance and exposure; cannot be attributed to treatment |
-| [2026-07-03 pattern and embeddings](../reports/2026-07-03_pattern-embedding-analysis/report_en.md) | <!--n:frames_total-->52<!--/n--> (<!--n:frames_control-->34<!--/n--> control, <!--n:frames_treated-->18<!--/n--> treated) | classifier balanced accuracy 0.921, permutation p=0.001; nuclear area fraction medians 0.094 vs 0.146; the 07-02 greenness did **not** reproduce; a 16-frame blind model panel scored 51%, chance | frames are distinguishable but this is not proof of a treatment effect: pseudoreplication, leakage, uncontrolled capture |
+**Report · Frames · What it found · What the report itself says about it**
+
+- [2026-07-02 colour and cell structure](../reports/2026-07-02_microscopy-cell-structure/report_en.md) · <!--n:micro_report_frames-->8<!--/n--> (3 control, 5 treated per the report) · treated frames greener (ExG 12.2 vs 16.6, green fraction 0.12 vs 0.20); no shape difference; cell size not measurable · preliminary; colour partly depends on phone white balance and exposure; cannot be attributed to treatment
+- [2026-07-03 pattern and embeddings](../reports/2026-07-03_pattern-embedding-analysis/report_en.md) · <!--n:frames_total-->52<!--/n--> (<!--n:frames_control-->34<!--/n--> control, <!--n:frames_treated-->18<!--/n--> treated) · classifier balanced accuracy 0.921, permutation p=0.001; nuclear area fraction medians 0.094 vs 0.146; the 07-02 greenness did **not** reproduce; a 16-frame blind model panel scored 51%, chance · frames are distinguishable but this is not proof of a treatment effect: pseudoreplication, leakage, uncontrolled capture
 
 The numbers of the 07-03 report can be recomputed from the committed [`per_frame_metrics.json`](../reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json).
 

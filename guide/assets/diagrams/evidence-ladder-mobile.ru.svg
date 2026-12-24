@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 821" width="400" height="821" role="img" aria-labelledby="t d">
+<title id="t">Лестница доказательств: какие ступени есть</title>
+<desc id="d">Пять ступеней от плана к результату. Первая, протокол v8.3 с 13 группами: только план. Вторая, 23 фото и 17 файлов закладки: наблюдение. Третья, слепая панель моделей по одному кадру и микроскопический пилот на 8 кадрах: не подтверждено. Четвёртая, классификатор паттернов на 52 кадрах: на уровне кадров, завышен утечкой. Пятая, рандомизированный воспроизведённый результат: пока нет.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='821' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ДОКАЗАТЕЛЬСТВА</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Лестница доказательств:</text>
+<text x='20.0' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>какие ступени есть</text>
+<text x='20.0' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>План не результат; пилот не испытание</text>
+<rect x='20.0' y='134.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Протокол</text>
+<text x='32.0' y='183.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>13 групп, 6 культур, 15,600 семян на</text>
+<text x='32.0' y='203.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>бумаге</text>
+<path d='M38.0,213.3 L44.0,219.3 L38.0,225.3 L32.0,219.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='224.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>ТОЛЬКО ПЛАН</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,241.0 L200.0,261.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='263.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Наблюдение</text>
+<text x='32.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>23 фото лотков, 17 файлов закладки exp29,</text>
+<text x='32.0' y='332.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>измерений нет</text>
+<rect x='33.0' y='343.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='343.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='353.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>НАБЛЮДЕНИЕ</text>
+<path d='M200.0,370.0 L200.0,390.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='392.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Малые пилоты</text>
+<text x='32.0' y='441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>слепая панель по одному кадру; 8 кадров</text>
+<text x='32.0' y='461.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>микроскопии; цвет не калиброван</text>
+<rect x='33.0' y='472.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='472.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>НЕ ПОДТВЕРЖДЕНО</text>
+<path d='M200.0,499.0 L200.0,519.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='521.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='32.0' y='550.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Классификатор</text>
+<text x='32.0' y='570.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>52 кадров, уровень кадров, псевдоповторы;</text>
+<text x='32.0' y='590.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>не доказательство эффекта</text>
+<rect x='33.0' y='601.3' width='10' height='10' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='33.0' y='601.3' width='5.0' height='10' fill='#ffcf5c'/>
+<text x='50.0' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>НЕ ПОДТВЕРЖДЕНО</text>
+<path d='M200.0,628.0 L200.0,648.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='650.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='32.0' y='679.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5 · Результат RCT</text>
+<text x='32.0' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>рандомизированный, воспроизведённый,</text>
+<text x='32.0' y='719.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>подсчёты по группам</text>
+<path d='M33.0,730.3 L43.0,740.3 M43.0,730.3 L33.0,740.3' stroke='#ffa657' stroke-width='2.2' stroke-linecap='round'/>
+<text x='50.0' y='740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>ПОКА НЕТ</text>
+<text x='20.0' y='782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ступени 3 и 4 это собственные отчёты</text>
+<text x='20.0' y='801' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>репозитория, и они так и пишут в выводах.</text>
+</svg>

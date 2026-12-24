@@ -11,14 +11,26 @@
 ## The plan in one picture
 
 <div align="center">
-<a href="assets/diagrams/design-matrix.en.svg"><img src="assets/diagrams/design-matrix.en.svg" width="100%" alt="Grid of the 13 planned groups: control and channels 17, 19, 21 in four modes each, every cell reading zero photos; on the right the design factors, 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds, and channel 14 as a separate hypothesis"></a>
+<a href="assets/diagrams/design-matrix.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/design-matrix-mobile.en.svg"><img src="assets/diagrams/design-matrix.en.svg" width="100%" alt="Grid of the 13 planned groups: control and channels 17, 19, 21 in four modes each, every cell reading zero photos; on the right the design factors, 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds, and channel 14 as a separate hypothesis"></picture></a>
+
+<details><summary>Figure description</summary>
+
+A table of the 13 planned groups of protocol v8.3: one control group, and channels 17, 19 and 21 each in four modes, direct, water, crystal and combined. Every cell reads zero photos, 13 of 13 bins are empty placeholders. On the right the design factors: 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds in total, a design number and not an executed trial. Channel 14, mutagenesis, is a separate hypothesis without a group.
+
+</details>
 </div>
 
 The planned trial has <!--n:rct_bins-->13<!--/n--> groups: one control and channels 17, 19 and 21, each in four modes (**direct** exposure, **water**, **crystal**, **combined**). With <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates and <!--n:seeds_per_group-->200<!--/n--> seeds per group and crop the design counts **<!--n:seeds_total-->15,600<!--/n-->** seeds. The protocol text of v8.3 itself is **not in this repository**; the plan is known from the previous README and the data layout. Everything below is a plan; the folders `data/<channel>-<mode>/` exist as <!--n:rct_bins_empty-->13<!--/n--> empty placeholders.
 
 ## Treatment groups
 
-![Treatment groups: control C0 and channels 17, 19, 21 with four modes each, all leading to Measurements](assets/diagrams/treatment-groups.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/treatment-groups-mobile.en.svg"><img src="assets/diagrams/treatment-groups.en.svg" alt="Treatment groups: control C0 and channels 17, 19, 21 with four modes each, all leading to Measurements"></picture>
+
+<details><summary>Figure description</summary>
+
+Redrawn schema. Control C0 and three channels, 17, 19 and 21, each with four modes: direct, water, crystal, combined. Control and all three channels lead to one box, Measurements. 13 groups planned, 13 without data.
+
+</details>
 
 Original figure: [`charts/mermaid/root_1.png`](../charts/mermaid/root_1.png)
 
@@ -58,7 +70,13 @@ The emitter hardware itself is not described anywhere in the repository.
 
 ## Planned timeline
 
-![Planned schedule: five quarters from March 2026 to March 2027](assets/diagrams/planned-schedule.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/planned-schedule-mobile.en.svg"><img src="assets/diagrams/planned-schedule.en.svg" alt="Planned schedule: five quarters from March 2026 to March 2027"></picture>
+
+<details><summary>Figure description</summary>
+
+Redrawn schema, five quarters left to right: 2026 Q1: Mar: Protocol Finalization v8.3; 2026 Q2: Apr: Equipment Setup, May: Pilot Experiment, Jun: Main Experiment Start; 2026 Q3: Jul-Aug: Main Experiment, Sep: Growth Monitoring; 2026 Q4: Oct-Nov: Growth Monitoring, Dec: Data Analysis Start; 2027 Q1: Jan: Data Analysis, Feb-Mar: Publication. All of it is a plan.
+
+</details>
 
 Original figure: [`charts/mermaid/root_2.png`](../charts/mermaid/root_2.png)
 
