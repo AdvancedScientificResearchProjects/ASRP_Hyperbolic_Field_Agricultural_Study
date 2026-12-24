@@ -1,7 +1,7 @@
 **English | [Русский](README.ru.md)**
 
-> **New · 2026-11-28:** [Valeria's seedlings: CH17, crystals and coils (RU report)](studies/2026-11-28-channel17/README.md) · [27-frame storyboard](studies/2026-11-28-channel17/GALLERY.md) · [Published article review (RU)](studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md) · [Research log](studies/README.md).
-> Preliminary observation, not evidence of efficacy; hierarchy review partially blocked by provider authentication. The new 2 photos and 1 video are separate from the historical 23 photos below.
+> **New · 2026-11-28:** <!-- claim:s-agricultural-new-ch17-seedlings-report -->[Valeria's seedlings: CH17, crystals and coils (RU report)](studies/2026-11-28-channel17/README.md)<!-- /claim:s-agricultural-new-ch17-seedlings-report --> · [27-frame storyboard](studies/2026-11-28-channel17/GALLERY.md) · [Published article review (RU)](studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md) · [Research log](studies/README.md).
+> Preliminary observation, not evidence of efficacy; hierarchy review partially blocked by provider authentication.<!-- /claim:s-agricultural-new-observation-not-efficacy --> <!-- claim:s-agricultural-new-media-separate-from-23 -->The new 2 photos and 1 video are separate from the historical 23 photos below.<!-- /claim:s-agricultural-new-media-separate-from-23 -->
 
 <div align="center">
 
@@ -36,28 +36,28 @@ Generated illustration, not a screenshot. A grid of the 13 planned RCT groups (c
 
 </div>
 
-> A trial is planned in full; **no RCT results exist yet**, and the pilot analyses are preliminary. A patent application is an IP claim, not validation of an effect.
+> A trial is planned in full; **no RCT results exist yet**, and the pilot analyses are preliminary.<!-- /claim:s-agricultural-trial-planned-no-rct-results --> <!-- claim:s-agricultural-patent-claim-not-validation -->A patent application is an IP claim, not validation of an effect.<!-- /claim:s-agricultural-patent-claim-not-validation -->
 
 <!-- legacy-anchors --><a name="hyperbolic-field-agricultural-study--исследование-влияния-гиперболических-полей-на-сельское-хозяйство"></a><a name="navigation-index--навигационный-индекс"></a>
 ## At a glance
 
-- **What it is.** The design of a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth (<!--n:rct_bins-->13<!--/n--> groups, <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates, <!--n:seeds_total-->15,600<!--/n--> seeds, protocol <!--n:protocol_version-->v8.3<!--/n-->), plus a small pilot layer.
-- **What was shown.** Nothing that decides the question. <!--n:rct_bins_empty-->13<!--/n--> of <!--n:rct_bins-->13<!--/n--> data bins are empty; there are <!--n:photos-->23<!--/n--> tray photos, one laid-down germination experiment (exp29) without a result, a blind-model comparison on one frame (<!--n:llm_correct-->10<!--/n--> of <!--n:llm_runs-->10<!--/n--> runs picked the treated side, pixel metrics did not agree) and two microscopy analyses.
-- **What is not established.** Any effect on germination, growth, yield, regolith survival or water. The reports themselves call their signals preliminary: a <!--n:frames_total-->52<!--/n-->-frame pattern classifier is "reliably distinguishable at frame level but not proof of a treatment effect".
-- **IP.** The study rests on emitter technology described in patent application KZ 2025/1095.1, **an application, not a granted patent**, and asserts no separate IP claim.
+- **What it is.** <!-- claim:s-agricultural-design-definition -->The design of a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth<!-- /claim:s-agricultural-design-definition --> (<!--n:rct_bins-->13<!--/n--> groups, <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates, <!--n:seeds_total-->15,600<!--/n--> seeds, protocol <!--n:protocol_version-->v8.3<!--/n-->), plus a small pilot layer.
+- **What was shown.** Nothing that decides the question. <!-- claim:s-agricultural-bins-empty-pilot-inventory --><!--n:rct_bins_empty-->13<!--/n--> of <!--n:rct_bins-->13<!--/n--> data bins are empty; there are <!--n:photos-->23<!--/n--> tray photos, one laid-down germination experiment (exp29) without a result<!-- /claim:s-agricultural-bins-empty-pilot-inventory -->, <!-- claim:s-agricultural-radish-ten-of-ten -->a blind-model comparison on one frame (<!--n:llm_correct-->10<!--/n--> of <!--n:llm_runs-->10<!--/n--> runs picked the treated side, pixel metrics did not agree)<!-- /claim:s-agricultural-radish-ten-of-ten --> and two microscopy analyses.
+- **What is not established.** Any effect on germination, growth, yield, regolith survival or water.<!-- /claim:s-agricultural-no-effect-established --> The reports themselves call their signals preliminary: <!-- claim:f-pattern-embedding-conclusion-distinguishable-not-causal -->a <!--n:frames_total-->52<!--/n-->-frame pattern classifier is "reliably distinguishable at frame level but not proof of a treatment effect"<!-- /claim:f-pattern-embedding-conclusion-distinguishable-not-causal -->.
+- **IP.** The study rests on emitter technology described in <!-- claim:s-agricultural-ip-application-not-granted -->patent application KZ 2025/1095.1, **an application, not a granted patent**, and asserts no separate IP claim.<!-- /claim:s-agricultural-ip-application-not-granted -->
 - **Where to start.** [Evidence](guide/EVIDENCE.md) for claimed versus shown; [Pilot data](guide/PILOT.md) for what exists.
-- **What is open.** 13 gaps and inconsistencies, see [Open questions](guide/OPEN.md).
+- **What is open.** <!-- claim:s-agricultural-gaps-13 -->13 gaps and inconsistencies, see [Open questions](guide/OPEN.md).<!-- /claim:s-agricultural-gaps-13 -->
 
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Quick navigation
 
 | &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section · What is inside |
 |:---:|---|
-| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** · what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements |
+| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** · <!-- claim:s-agricultural-goals-count-7 -->what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements<!-- /claim:s-agricultural-goals-count-7 --> |
 | <img src="guide/assets/icons/design.svg" width="44" alt="plan icon"> | **[The plan](guide/DESIGN.md)** · protocol <!--n:protocol_version-->v8.3<!--/n-->: groups, channel 14, <!--n:substrates-->8<!--/n--> substrates, water protocol, schedule |
 | <img src="guide/assets/icons/pilot.svg" width="44" alt="pilot icon"> | **[Pilot data](guide/PILOT.md)** · <!--n:photos-->23<!--/n--> photos, exp29, the radish panel, two microscopy analyses, the percipient layer |
 | <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** · claimed versus shown, each row with its source file |
-| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** · patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies |
+| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** · <!-- claim:s-agricultural-issues-total-7 -->patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies<!-- /claim:s-agricultural-issues-total-7 --> |
 | <img src="guide/assets/icons/design.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** · every figure and photo set of the repository, with what it shows and where it lives |
 | <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** · where things are, the data layout, the folder tree |
 | <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** · gaps and inconsistencies found, what was not verified |
@@ -73,11 +73,11 @@ Full list: [guide index](guide/README.md).
 ## What this study is
 
 <!-- excerpt STUDY 0 -->
-This repository holds the **design of a planned randomized controlled trial (RCT)** of hyperbolic-field exposure on seed germination, plant growth dynamics and agricultural yield, **plus a small pilot layer** of photographs and image analyses. The trial would compare direct exposure, water-mediated effects and crystal-based treatment across <!--n:crops-->6<!--/n--> crop varieties and <!--n:substrates-->8<!--/n--> substrates, including Mars and Moon regolith simulants for space agriculture.
+This repository holds the **design of a planned randomized controlled trial (RCT)** of hyperbolic-field exposure on seed germination, plant growth dynamics and agricultural yield, **plus a small pilot layer** of photographs and image analyses.<!-- /claim:s-agricultural-repo-holds-rct-design --> <!-- claim:s-agricultural-trial-would-compare-arms -->The trial would compare direct exposure, water-mediated effects and crystal-based treatment across <!--n:crops-->6<!--/n--> crop varieties and <!--n:substrates-->8<!--/n--> substrates, including Mars and Moon regolith simulants for space agriculture.<!-- /claim:s-agricultural-trial-would-compare-arms -->
 
-**Read the data status before any result is inferred.** Protocol <!--n:protocol_version-->v8.3<!--/n--> is complete (as the previous README states; its text is not in this repository), but **no quantitative RCT results exist yet**: all <!--n:rct_bins-->13<!--/n--> group bins in `data/` are empty placeholders (<!--n:rct_bins_empty-->13<!--/n--> of <!--n:rct_bins-->13<!--/n-->). **No claim anywhere in the repository is confirmatory, statistically significant, dose-response, or based on completed trials.** Targets in the goals table below are protocol-defined hypotheses, not measured outcomes.
+**Read the data status before any result is inferred.** Protocol <!--n:protocol_version-->v8.3<!--/n--> is complete (as the previous README states; its text is not in this repository), but <!-- claim:s-agricultural-protocol-v83-complete-no-results -->**no quantitative RCT results exist yet**: all <!--n:rct_bins-->13<!--/n--> group bins in `data/` are empty placeholders<!-- /claim:s-agricultural-protocol-v83-complete-no-results --> (<!--n:rct_bins_empty-->13<!--/n--> of <!--n:rct_bins-->13<!--/n-->). <!-- claim:f-readme-plan-evidence-no-confirmatory-claim -->**No claim anywhere in the repository is confirmatory, statistically significant, dose-response, or based on completed trials.**<!-- /claim:f-readme-plan-evidence-no-confirmatory-claim --> <!-- claim:f-readme-plan-evidence-goals-are-targets -->Targets in the goals table below are protocol-defined hypotheses, not measured outcomes.<!-- /claim:f-readme-plan-evidence-goals-are-targets -->
 
-The pilot layer is real but small: <!--n:photos-->23<!--/n--> tray photographs, one laid-down germination experiment (exp29) without a result, a one-frame blind-model comparison, two microscopy analyses, and a subjective percipient layer. See [Pilot data](guide/PILOT.md) and [Evidence](guide/EVIDENCE.md).
+The pilot layer is real but small: <!-- claim:s-agricultural-pilot-layer-composition --><!--n:photos-->23<!--/n--> tray photographs, one laid-down germination experiment (exp29) without a result, a one-frame blind-model comparison, two microscopy analyses, and a subjective percipient layer.<!-- /claim:s-agricultural-pilot-layer-composition --> See [Pilot data](guide/PILOT.md) and [Evidence](guide/EVIDENCE.md).
 <!-- /excerpt -->
 
 Full page: [The study](guide/STUDY.md)
@@ -88,19 +88,19 @@ Full page: [The study](guide/STUDY.md)
 ## Key metrics and goals
 
 <!-- excerpt STUDY 2 -->
-These are design numbers of the plan, not outcomes. The seed total is the product of the groups, seeds per group and crops (checked at build time).
+These are design numbers of the plan, not outcomes. <!-- claim:s-agricultural-seed-total-build-check -->The seed total is the product of the groups, seeds per group and crops (checked at build time).<!-- /claim:s-agricultural-seed-total-build-check -->
 
 | Parameter | Value |
 |---|---|
-| **Study type** | Randomized controlled trial (RCT), planned |
-| **Protocol version** | <!--n:protocol_version-->v8.3<!--/n--> (March 2026) |
-| **Duration** | 196–226 days (~7 months), planned |
-| **Treatment groups** | <!--n:rct_bins-->13<!--/n--> (1 control + 12 treatment) |
-| **Crops** | <!--n:crops-->6<!--/n--> |
-| **Seeds per group** | <!--n:seeds_per_group-->200<!--/n--> |
-| **Total seeds** | <!--n:seeds_total-->15,600<!--/n--> |
-| **Substrates** | <!--n:substrates-->8<!--/n--> (including Mars/Moon regolith simulants) |
-| **Channels** | 17, 19, 21 (+ Channel 14 mutagenic) |
+| **Study type** | <!-- claim:s-agricultural-study-type-rct-planned -->Randomized controlled trial (RCT), planned<!-- /claim:s-agricultural-study-type-rct-planned --> |
+| **Protocol version** | <!-- claim:s-agricultural-protocol-version-date --><!--n:protocol_version-->v8.3<!--/n--> (March 2026)<!-- /claim:s-agricultural-protocol-version-date --> |
+| **Duration** | <!-- claim:f-readme-plan-evidence-duration-196-226-days -->196–226 days (~7 months), planned<!-- /claim:f-readme-plan-evidence-duration-196-226-days --> |
+| **Treatment groups** | <!-- claim:f-readme-plan-evidence-groups-13 --><!--n:rct_bins-->13<!--/n--> (1 control + 12 treatment)<!-- /claim:f-readme-plan-evidence-groups-13 --> |
+| <!-- claim:s-agricultural-crops-6 -->**Crops**<!-- /claim:s-agricultural-crops-6 --> | <!--n:crops-->6<!--/n--> |
+| **Seeds per group** | <!-- claim:f-readme-plan-evidence-seeds-200-per-group-crop --><!--n:seeds_per_group-->200<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-200-per-group-crop --> |
+| **Total seeds** | <!-- claim:f-readme-plan-evidence-seeds-total-15600 --><!--n:seeds_total-->15,600<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-total-15600 --> |
+| **Substrates** | <!-- claim:f-readme-plan-evidence-substrates-8 --><!--n:substrates-->8<!--/n--> (including Mars/Moon regolith simulants)<!-- /claim:f-readme-plan-evidence-substrates-8 --> |
+| **Channels** | <!-- claim:s-agricultural-channels-17-19-21-14 -->17, 19, 21 (+ Channel 14 mutagenic)<!-- /claim:s-agricultural-channels-17-19-21-14 --> |
 | **Patent** | KZ 2025/1095.1 (an application, not a granted patent) |
 <!-- /excerpt -->
 
@@ -109,13 +109,13 @@ Seven measurable goals. The expected effects are **targets written into the plan
 
 | Goal | Target | Expected effect (planned) |
 |---|---|---|
-| **G1** Germination acceleration | T50 (time to 50% germination) | -20–40% reduction |
-| **G2** Germination rate | Germination percentage | +10–20% increase |
-| **G3** Growth rate | Plant height, biomass | +15–30% increase |
-| **G4** Stress resilience | Survival in poor substrates | >80% in regolith |
-| **G5** Yield optimization | Seed yield per plant | +10–25% increase |
-| **G6** Water treatment | Treated water effects | Measurable growth difference |
-| **G7** Crystal treatment | Passive field effects | Validate crystal efficacy |
+| **G1** Germination acceleration | T50 (time to 50% germination) | <!-- claim:f-readme-plan-evidence-g1-t50 -->-20–40% reduction<!-- /claim:f-readme-plan-evidence-g1-t50 --> |
+| **G2** Germination rate | Germination percentage | <!-- claim:f-readme-plan-evidence-g2-germination-rate -->+10–20% increase<!-- /claim:f-readme-plan-evidence-g2-germination-rate --> |
+| **G3** Growth rate | Plant height, biomass | <!-- claim:f-readme-plan-evidence-g3-growth-rate -->+15–30% increase<!-- /claim:f-readme-plan-evidence-g3-growth-rate --> |
+| **G4** Stress resilience | Survival in poor substrates | <!-- claim:f-readme-plan-evidence-g4-regolith-survival -->>80% in regolith<!-- /claim:f-readme-plan-evidence-g4-regolith-survival --> |
+| **G5** Yield optimization | Seed yield per plant | <!-- claim:f-readme-plan-evidence-g5-yield -->+10–25% increase<!-- /claim:f-readme-plan-evidence-g5-yield --> |
+| **G6** Water treatment | Treated water effects | <!-- claim:f-readme-plan-evidence-g6-water -->Measurable growth difference<!-- /claim:f-readme-plan-evidence-g6-water --> |
+| **G7** Crystal treatment | Passive field effects | <!-- claim:f-readme-plan-evidence-g7-crystal -->Validate crystal efficacy<!-- /claim:f-readme-plan-evidence-g7-crystal --> |
 <!-- /excerpt -->
 
 Full page: [The study](guide/STUDY.md)
@@ -136,7 +136,7 @@ A table of the 13 planned groups of protocol v8.3: one control group, and channe
 </details>
 </div>
 
-The planned trial has <!--n:rct_bins-->13<!--/n--> groups: one control and channels 17, 19 and 21, each in four modes (**direct** exposure, **water**, **crystal**, **combined**). With <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates and <!--n:seeds_per_group-->200<!--/n--> seeds per group and crop the design counts **<!--n:seeds_total-->15,600<!--/n-->** seeds. The protocol text of v8.3 itself is **not in this repository**; the plan is known from the previous README and the data layout. Everything below is a plan; the folders `data/<channel>-<mode>/` exist as <!--n:rct_bins_empty-->13<!--/n--> empty placeholders.
+The planned trial has <!--n:rct_bins-->13<!--/n--> groups: one control and channels 17, 19 and 21, each in four modes (**direct** exposure, **water**, **crystal**, **combined**).<!-- /claim:f-readme-plan-evidence-groups-13 --> With <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates and <!--n:seeds_per_group-->200<!--/n--> seeds per group and crop the design counts **<!--n:seeds_total-->15,600<!--/n-->** seeds. <!-- claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing -->The protocol text of v8.3 itself is **not in this repository**; the plan is known from the previous README and the data layout.<!-- /claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing --> Everything below is a plan; the folders `data/<channel>-<mode>/` exist as <!--n:rct_bins_empty-->13<!--/n--> empty placeholders.
 <!-- /excerpt -->
 
 Full page: [The plan](guide/DESIGN.md)
@@ -157,17 +157,17 @@ Two lanes, not to scale. Lane one, the plan: 2026 Q1 Mar: protocol v8.3 finalise
 </details>
 </div>
 
-The repository holds **no RCT data**. What it holds is a **pilot layer** collected between <!--n:photo_first-->2026-05-02<!--/n--> and 2026-07-08, in six parts: a set of <!--n:photos-->23<!--/n--> tray photographs, the laid-down germination experiment exp29, a blind-model comparison on one radish frame, two microscopy analyses, a subjective percipient layer and an incoming batch under review. The repository's own reports call every one of them preliminary; none is a controlled, replicated result. Per-part detail and the verdict of each report are below; the claim-by-claim table is on the [Evidence](guide/EVIDENCE.md) page.
+The repository holds **no RCT data**. What it holds is a **pilot layer** collected <!-- claim:f-readme-plan-evidence-pilot-no-rct-data-six-parts -->between <!--n:photo_first-->2026-05-02<!--/n--> and 2026-07-08, in six parts<!-- /claim:f-readme-plan-evidence-pilot-no-rct-data-six-parts -->: a set of <!--n:photos-->23<!--/n--> tray photographs, the laid-down germination experiment exp29, a blind-model comparison on one radish frame, two microscopy analyses, a subjective percipient layer and an incoming batch under review. The repository's own reports call every one of them preliminary; none is a controlled, replicated result. Per-part detail and the verdict of each report are below; the claim-by-claim table is on the [Evidence](guide/EVIDENCE.md) page.
 <!-- /excerpt -->
 
 <!-- excerpt PILOT 1 -->
-**Status: observational only, not an analysis, not confirmatory.** `data/photos/` holds **<!--n:photos-->23<!--/n--> photos** (<!--n:photos_jpeg-->18<!--/n--> JPEG + <!--n:photos_heic-->5<!--/n--> HEIC, <!--n:photo_first-->2026-05-02<!--/n--> to <!--n:photo_last-->2026-06-10<!--/n-->) of plant, pea, chickpea and microgreen trays, with one manifest entry per image. There are **no quantitative measurements** (no germination counts, T50, heights, biomass or scale bar) and channel attribution is incomplete.
+**Status: observational only, not an analysis, not confirmatory.** <!-- claim:f-ecosystem-open-photos-percipient-photo-set-23-photos -->`data/photos/` holds **<!--n:photos-->23<!--/n--> photos** (<!--n:photos_jpeg-->18<!--/n--> JPEG + <!--n:photos_heic-->5<!--/n--> HEIC, <!--n:photo_first-->2026-05-02<!--/n--> to <!--n:photo_last-->2026-06-10<!--/n-->) of plant, pea, chickpea and microgreen trays, with one manifest entry per image.<!-- /claim:f-ecosystem-open-photos-percipient-photo-set-23-photos --> <!-- claim:f-readme-plan-evidence-photos-no-measurements -->There are **no quantitative measurements** (no germination counts, T50, heights, biomass or scale bar) and channel attribution is incomplete.<!-- /claim:f-readme-plan-evidence-photos-no-measurements -->
 
-- Only **one in-frame labelled pair** exists: a handwritten *irradiated* vs *control* pea/microgreen comparison from 2026-06-04 (single replicate, channel unspecified). In the control frame the microgreen tray shows **heavy white mould, an uncontrolled confound**, not a treatment effect.
-- Two further 2026-06-10 microgreen photos are tagged `irradiated-ch17` **in manifest free text only** (no in-frame label, no paired control).
-- **CH19 and CH21 have zero photographs.** All <!--n:rct_bins-->13<!--/n--> RCT bins (`control` + `ch17/ch19/ch21 × direct/water/crystal/combined`) are empty placeholders awaiting researcher attribution.
+- Only **one in-frame labelled pair** exists: a handwritten *irradiated* vs *control* pea/microgreen comparison from 2026-06-04 (single replicate, channel unspecified).<!-- /claim:f-ecosystem-open-photos-percipient-photo-only-inframe-labels-pea-pair --> <!-- claim:f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound -->In the control frame the microgreen tray shows **heavy white mould, an uncontrolled confound**, not a treatment effect.<!-- /claim:f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound -->
+- Two further 2026-06-10 microgreen photos are tagged `irradiated-ch17` **in manifest free text only** (no in-frame label, no paired control).<!-- /claim:f-ecosystem-open-photos-percipient-photo-ch17-label-free-text-only -->
+- **CH19 and CH21 have zero photographs.** <!-- claim:f-microscopy-exp29-data-layout-13-bins -->All <!--n:rct_bins-->13<!--/n--> RCT bins (`control` + `ch17/ch19/ch21 × direct/water/crystal/combined`) are empty placeholders awaiting researcher attribution.<!-- /claim:f-microscopy-exp29-data-layout-13-bins -->
 
-> **Caveat:** Nothing in the current data supports any effect-size, germination-percentage, dose-response or channel-specific claim. See [`data/README.md`](data/README.md) for what the data hub does NOT claim, and [`data/photos/README.md`](data/photos/README.md) for the per-image inventory.
+> **Caveat:** <!-- claim:f-readme-plan-evidence-pilot-data-no-effect-support -->Nothing in the current data supports any effect-size, germination-percentage, dose-response or channel-specific claim.<!-- /claim:f-readme-plan-evidence-pilot-data-no-effect-support --> See [`data/README.md`](data/README.md) for what the data hub does NOT claim, and [`data/photos/README.md`](data/photos/README.md) for the per-image inventory.
 <!-- /excerpt -->
 
 Full page: [Pilot data](guide/PILOT.md)
@@ -187,7 +187,7 @@ Eight rows: topic, what the plan or a report claims, what the files show, and a 
 </details>
 </div>
 
-**In one sentence:** the study has a complete plan and a small pilot layer, and **no result**. The plan states targets; the pilot reports say, in their own conclusions, that their signals are preliminary and not proof of a treatment effect. What follows is the full table, each row with the file it comes from. A plan, a protocol or a "will" is never counted as a result.
+**In one sentence:** <!-- claim:f-readme-plan-evidence-study-no-result-summary -->the study has a complete plan and a small pilot layer, and **no result**.<!-- /claim:f-readme-plan-evidence-study-no-result-summary --> The plan states targets; <!-- claim:s-agricultural-reports-say-preliminary -->the pilot reports say, in their own conclusions, that their signals are preliminary and not proof of a treatment effect.<!-- /claim:s-agricultural-reports-say-preliminary --> What follows is the full table, each row with the file it comes from. A plan, a protocol or a "will" is never counted as a result.
 <!-- /excerpt -->
 
 <!-- excerpt EVIDENCE 2 mode=images -->
@@ -212,9 +212,9 @@ A hub card for the emitter and channel technology behind patent application KZ 2
 </details>
 </div>
 
-This study belongs to ASRP's **hyperbolic-field** research family and uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture). That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status. This agricultural study is exploratory and asserts no separate IP claim of its own.
+This study belongs to ASRP's **hyperbolic-field** research family and <!-- claim:s-agricultural-emitter-patent-family -->uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture).<!-- /claim:s-agricultural-emitter-patent-family --> That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. <!-- claim:f-ecosystem-open-photos-percipient-patent-status-unconfirmed -->The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status.<!-- /claim:f-ecosystem-open-photos-percipient-patent-status-unconfirmed --> <!-- claim:f-ecosystem-open-photos-percipient-no-separate-ip-claim -->This agricultural study is exploratory and asserts no separate IP claim of its own.<!-- /claim:f-ecosystem-open-photos-percipient-no-separate-ip-claim -->
 
-The repository does not name the applicants. An application is not a granted patent. The previous README lists the company only in its contact block and never says that it holds any patent.
+The repository does not name the applicants.<!-- /claim:f-ecosystem-open-photos-percipient-applicants-not-named --> An application is not a granted patent. The previous README lists the company only in its contact block and never says that it holds any patent.
 
 | Patent | Application | Link |
 |---|---|---|
@@ -269,11 +269,11 @@ ASRP_Hyperbolic_Field_Agricultural_Study/
 ```
 <!-- /tree -->
 
-Full page: [Navigation and structure](guide/NAVIGATION.md) · the previous README is kept in [`archive/`](archive/README_2026-11-19_pre-showcase.md). Its Russian sections were marked "machine translation (GLM) from the English original".
+Full page: [Navigation and structure](guide/NAVIGATION.md) · the previous README is kept in [`archive/`](archive/README_2026-11-19_pre-showcase.md). <!-- claim:s-agricultural-archive-ru-machine-translation -->Its Russian sections were marked "machine translation (GLM) from the English original".<!-- /claim:s-agricultural-archive-ru-machine-translation -->
 
 ## Open questions
 
-The main gaps, each described with its source on [Open questions](guide/OPEN.md): the protocol v8.3 text is not in the repository; the status header lags the pilot work; the README says "no quantitative results" while three reports give pilot numbers; the microscopy pilot reports 8 frames but its key lists 9; the radish frame is absent from the photo manifest; it is not stated which crystal the crystal arm uses; the patent status is not independently confirmed.
+The main gaps, each described with its source on [Open questions](guide/OPEN.md): <!-- claim:s-agricultural-open-status-lag -->the protocol v8.3 text is not in the repository; the status header lags the pilot work;<!-- /claim:s-agricultural-open-status-lag --> <!-- claim:f-ecosystem-open-photos-percipient-readme-no-results-vs-reports -->the README says "no quantitative results" while three reports give pilot numbers<!-- /claim:f-ecosystem-open-photos-percipient-readme-no-results-vs-reports -->; <!-- claim:f-ecosystem-open-photos-percipient-microscopy-frame-count-mismatch -->the microscopy pilot reports 8 frames but its key lists 9<!-- /claim:f-ecosystem-open-photos-percipient-microscopy-frame-count-mismatch -->; <!-- claim:s-agricultural-open-radish-frame-crystal -->the radish frame is absent from the photo manifest; it is not stated which crystal the crystal arm uses<!-- /claim:s-agricultural-open-radish-frame-crystal -->; the patent status is not independently confirmed.
 
 ---
 
@@ -288,7 +288,7 @@ The main gaps, each described with its source on [Open questions](guide/OPEN.md)
 - **RESTRICTED** · Core Team · RED · Sensitive analysis
 - **INTERNAL** · Director Only · BLACK · Director-level review only
 
-The repository does not say which of its folders sits on which level; that mapping is an [open question](guide/OPEN.md).
+The repository does not say which of its folders sits on which level<!-- /claim:f-ecosystem-open-photos-percipient-security-levels-unassigned -->; that mapping is an [open question](guide/OPEN.md).
 <!-- /excerpt -->
 
 Full page: [Ethics, IP and security](guide/ETHICS.md)
@@ -316,15 +316,15 @@ The address row of the previous README is kept in [`archive/README_2026-11-19_pr
 
 <div align="center">
 
-**Last Updated:** July 2026
+**Last Updated:** July 2026<!-- /claim:s-agricultural-last-updated-july-2026 -->
 
-**Status:** Protocol Complete, Equipment Setup Pending
+**Status:** Protocol Complete, Equipment Setup Pending<!-- /claim:s-agricultural-status-protocol-complete-pending -->
 
 </div>
 
-The two lines above are kept from the previous README as written; they are older than the pilot work described here. Items it listed as still to do (TBD):
+The two lines above are kept from the previous README as written; <!-- claim:s-agricultural-status-older-than-pilot -->they are older than the pilot work described here<!-- /claim:s-agricultural-status-older-than-pilot -->. Items it listed as still to do (TBD):
 
-- Seed photos BEFORE/DURING/AFTER exposure
+- Seed photos BEFORE/DURING/AFTER exposure<!-- /claim:s-agricultural-tbd-exposure-photos -->
 - Equipment setup photos
 
-> All findings are preliminary and subject to validation.
+> All findings are preliminary and subject to validation.<!-- /claim:f-ecosystem-open-photos-percipient-all-results-preliminary -->
