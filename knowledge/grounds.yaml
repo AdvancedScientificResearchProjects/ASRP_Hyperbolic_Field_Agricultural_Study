@@ -1,0 +1,667 @@
+# What the statements of this study rest on (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4, section 15).
+# README.md copies sections of guide/, so marks stand in guide/; README.md is marked only outside the copied sections.
+# Memory facts and journal articles written from this study are its retellings: such links are circular and are not written.
+standard: asrp-knowledge/1.4
+corner: hyperbolic-agricultural
+enforce: warn
+marks:
+- id: f-pattern-embedding-conclusion-distinguishable-not-causal
+  at: README.md
+  sha: {en: 'h1:712f0021b9d915dad50802ea01ab7e0eee01525e79b14454fee35b9e6ba2f5cf', ru: 'h1:ca5eb94e7f1d7ca88c7f40fb366f222dce83f3762efad7397b8d1b2a10594ba9'}
+- id: f-readme-plan-evidence-no-confirmatory-claim
+  at: guide/STUDY.md
+  sha: {en: 'h1:2e7fcf4a204e165189f6410dad5335555e8481eaa56b57080f4ec425466f99d4', ru: 'h1:77e1f20986426e1fcf3b93073ac38c9a8c6582f58f56588368d6bb89f59d7e21'}
+- id: f-readme-plan-evidence-goals-are-targets
+  at: guide/STUDY.md
+  sha: {en: 'h1:7dbbaa5c6452064980f06bfa3b82241e549fabeaeed30d0ba2643bfc75bea8bf', ru: 'h1:444c4567ef755cb180e73ca032eb6174bb1653401334ce10196dc5f870c46e17'}
+- id: f-readme-plan-evidence-duration-196-226-days
+  at: guide/STUDY.md
+  sha: {en: 'h1:4e5f2ea55e4452ee2340ce88f53fdd46794da0ae81989a8e0004520d765d61b0', ru: 'h1:da8619d50274a5358eaf9d697ffbef0898c5cf5db0341c8d3069aaa0cc648b65'}
+- id: f-readme-plan-evidence-groups-13
+  at: guide/STUDY.md
+  sha: {en: 'h1:4f5eb5d508636427070aeccc439f64c29a4b6201b7134c36ce7eec88898bf90c', ru: 'h1:86f7c31e1ad8102172b4f575a1f0c56ef2693d061a57d2b6d3f6cfe125f7685a'}
+- id: f-readme-plan-evidence-seeds-200-per-group-crop
+  at: guide/STUDY.md
+  sha: {en: 'h1:23bb7493e8c64463ac2574dc41a31507fce025c88c2d183a2b6072bf895b2faa', ru: 'h1:23bb7493e8c64463ac2574dc41a31507fce025c88c2d183a2b6072bf895b2faa'}
+- id: f-readme-plan-evidence-seeds-total-15600
+  at: guide/STUDY.md
+  sha: {en: 'h1:ec58835f329cf0df2b682705c5d1dec136b5fc78159988adffef77518f4996db', ru: 'h1:ec58835f329cf0df2b682705c5d1dec136b5fc78159988adffef77518f4996db'}
+- id: f-readme-plan-evidence-substrates-8
+  at: guide/STUDY.md
+  sha: {en: 'h1:d13cad57c373464eaaf980577b34961a2186bd9fd3168e5256ddff0b5d5f0e8c', ru: 'h1:74093db2ab76b8d69d49c74001a324e2cd6152a1eebf3f30d5179e145a3260a1'}
+- id: f-readme-plan-evidence-g1-t50
+  at: guide/STUDY.md
+  sha: {en: 'h1:543e60bf7159c8b8e36e07dc373be862e6fd6d2bcb8ce89fda3987b53718fbf1', ru: 'h1:deb3df97bbf25138d3568efdff80d4e940647a1ec3ae0912ee057bf5ddd392aa'}
+- id: f-readme-plan-evidence-g2-germination-rate
+  at: guide/STUDY.md
+  sha: {en: 'h1:48187f74f38fe8e70e00e6e1a24af2703e62c83c4c5b6c78ceec418f49c08a74', ru: 'h1:a82e2d1c2caa802882e879c5e0b23b2d25b5a18c62a216c4bc99071f64a7e6e0'}
+- id: f-readme-plan-evidence-g3-growth-rate
+  at: guide/STUDY.md
+  sha: {en: 'h1:1aa98d5178279f64d42ea9c2aa8f1fb54b1cea8ebb1f7c480519103eb251feac', ru: 'h1:7d278228465b604b8be707e308d3618ffc33e55885568847818b5d6038323cf7'}
+- id: f-readme-plan-evidence-g4-regolith-survival
+  at: guide/STUDY.md
+  sha: {en: 'h1:915aabe26585dbf8aa07b579ff4a72f4e1c829508a70974e6f32caa28695926d', ru: 'h1:98969fa566f24892504224e39c0b91b709f2bc494aaade0e395dccddee0a54ed'}
+- id: f-readme-plan-evidence-g5-yield
+  at: guide/STUDY.md
+  sha: {en: 'h1:e7e27d54169f6f26116291536cb689c2c7f2be6b8f370091332ef0d8238b2949', ru: 'h1:4bef6915024e1f5a78403a4d8497135bbc56da747cd14831ec187988c5b8730f'}
+- id: f-readme-plan-evidence-g6-water
+  at: guide/STUDY.md
+  sha: {en: 'h1:9b5e943a3c0852f38da50bb2a44b37da5e2dc5250efdd93f0ac8ceb428d15ade', ru: 'h1:423a03e654444c5e33d270ea128d8d056ddeeb62b8b26a78b671057fed7c7dd6'}
+- id: f-readme-plan-evidence-g7-crystal
+  at: guide/STUDY.md
+  sha: {en: 'h1:e783d4c6002b4faddd53b6b217bfd87cce2bfad67d98d6cdb1f1f0a3dccbb845', ru: 'h1:edbdbba28cba1f0e3e1f599bf466e9b12277b4a8a1de2eb9c89f145a33cfeaf0'}
+- id: f-readme-plan-evidence-groups-13
+  at: guide/DESIGN.md
+  sha: {en: 'h1:ff6927d9205f29d3980584c1579df0317e968960ae77f5b089098644ffe7bf32', ru: 'h1:d7443eca83e1d92133971cda0d40e7b0f73d5fc67663f0306af1ffff63364673'}
+- id: f-ecosystem-open-photos-percipient-protocol-v83-text-missing
+  at: guide/DESIGN.md
+  sha: {en: 'h1:798aab0f961e4de8a5a7d729dacdab6a4cfd149ffc7ebb44544920709b4f362a', ru: 'h1:7a34833315f6ca8dfe1396acbc425e2c2efd8879f671662fbeb4df8ab3fd184d'}
+- id: f-readme-plan-evidence-pilot-no-rct-data-six-parts
+  at: guide/PILOT.md
+  sha: {en: 'h1:4a7f88dd611cdecbd7a652c3adcf8c662ba38240b79592d0d794234331745e15', ru: 'h1:600a93afce25c35dab279c34c1b422f98db0cae8346b3f4e52da08d55c535a2a'}
+- id: f-ecosystem-open-photos-percipient-photo-set-23-photos
+  at: guide/PILOT.md
+  sha: {en: 'h1:cd3fa33cdbebea9ee533f358487c31230bc4aa2bda0e71167a2ef491f5bc6b76', ru: 'h1:eb57798dee9d61884fba57317007e12f7d518cf453c4fca183dd68b0ef52003b'}
+- id: f-readme-plan-evidence-photos-no-measurements
+  at: guide/PILOT.md
+  sha: {en: 'h1:06b21443973ac876c58b9e47613baff5dd9aab5ff8b25f330ed033d32ff0b4ec', ru: 'h1:30b0eb20f632b2e76925b0f7951280416f54a392d59f1c9a598a14e77d414207'}
+- id: f-ecosystem-open-photos-percipient-photo-only-inframe-labels-pea-pair
+  at: guide/PILOT.md
+  sha: {en: 'h1:abd518e0dc5c439b816994a522a192f7f085e1dbe820ebffb4adefc580277e84', ru: 'h1:739bce5011dd0e75cba316af11e60be8ac3aae4ea88e33156298f3729a3ea920'}
+- id: f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound
+  at: guide/PILOT.md
+  sha: {en: 'h1:7d09a315d04307ab24c221c8ab64caa72d63650ba6ee74a5cf3f720735fdfce5', ru: 'h1:94cd9506f1f1f3e7c451da2e198955d89c581f42988b689928ed9bf2d40be593'}
+- id: f-ecosystem-open-photos-percipient-photo-ch17-label-free-text-only
+  at: guide/PILOT.md
+  sha: {en: 'h1:a3ba3282c8012d516dde45f7db7fedfbc743dbb7c49ebfaf0c11a7b0f5157a22', ru: 'h1:00205b8ee5b02d2c80dab710192a7056f75e83c5af91eb3ab045e742843e2acf'}
+- id: f-microscopy-exp29-data-layout-13-bins
+  at: guide/PILOT.md
+  sha: {en: 'h1:8136aaa4f2997e9e9ecce4260e7769cebab13679923e50d44265743da60b1ba5', ru: 'h1:649ebc5bb183b83e9a07f3fcc8c46d98737b96c93ad278d47df9028539363417'}
+- id: f-readme-plan-evidence-pilot-data-no-effect-support
+  at: guide/PILOT.md
+  sha: {en: 'h1:6214a06eb62b6e47c6d3943fa668dad76dc53c31349b8de9ce9515f1f7dbf370', ru: 'h1:e1a4861e615caeae6d997898e0d924189ffe28d21aacd7c23e86235ff64fccf7'}
+- id: f-readme-plan-evidence-study-no-result-summary
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:a2a4009a4dfbe29d8021f3b7a8b7dc6f59ffb9c5c0969e2778722ecadc801dbc', ru: 'h1:8cc37ed6462bd2f1a5fb133544bdb3a1fe2138c693224ffcdd33f68662af4d86'}
+- id: f-ecosystem-open-photos-percipient-patent-status-unconfirmed
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:8f9a201ab50282dd240bb203885e1eb38490d322a374a9868f16c7f14ff85a20', ru: 'h1:7283c4f8d60a43e4661f0e3c294e7f19183a21c3243afd64d886b93ed333d0af'}
+- id: f-ecosystem-open-photos-percipient-no-separate-ip-claim
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:8c7079dd117facd2277a52cb6670496df8c7029ba773e881186978edcf8fab92', ru: 'h1:564ee3f3666e9d47c9c0c38e1dd451583395f4aad4fb6fcae4c9adb5bf34eb86'}
+- id: f-ecosystem-open-photos-percipient-applicants-not-named
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:cb02ff6faf82199ee65c0e2ba50e467e314dae5035df0f4983e2618832509f8b', ru: 'h1:c6f73e9eaaeeaf116a5018313a5e05d4cdb7dfed4e0facbf8549631cd719c677'}
+- id: f-ecosystem-open-photos-percipient-readme-no-results-vs-reports
+  at: README.md
+  sha: {en: 'h1:6b40336ee5c1f88f9398c13cf7668b069bfc2afc044f8936fd57be23cf683860', ru: 'h1:495e3106a427b29ebc48862d5710d068efc74423817c0fb0f6a0b29b2e80f8c8'}
+- id: f-ecosystem-open-photos-percipient-microscopy-frame-count-mismatch
+  at: README.md
+  sha: {en: 'h1:dbf39956420cf40224811b4da43da828c1f8dcdea1bbe886e73cbf59450f9d0a', ru: 'h1:a2b1752c06d791a2bb9c0e4b859067881218337193f2b235437ddfdd4680a7e7'}
+- id: f-ecosystem-open-photos-percipient-all-results-preliminary
+  at: README.md
+  sha: {en: 'h1:69cc808bdad86f51489779bfea4bac2ee7466224de61f1b7c9d1dcab0d1b319d', ru: 'h1:ef8fc460933467023f793665fd59edb7a343b5c139fae1fbf7514b40a13d1028'}
+- id: f-ecosystem-open-photos-percipient-security-levels-unassigned
+  at: guide/ETHICS.md
+  sha: {en: 'h1:0c84c4d4cc849b032e82e76c05ac0faa1d968f98d614e23a65df9001889c9343', ru: 'h1:880b2898c5a12a77e88ac1d96b9e82892a6a410ad05dc09dcedb880176c0a616'}
+- id: f-readme-plan-evidence-channel14-mutagenesis-hypothesis
+  at: guide/DESIGN.md
+  sha: {en: 'h1:80374a9fc5cc8732a8d5094b42220d434571547b2849075d38b2edb339a66af8', ru: 'h1:576904f7a6410da9df19902ba514f19290bb4923be971dbf98f91d2d53aad786'}
+- id: f-readme-plan-evidence-channel14-no-data
+  at: guide/DESIGN.md
+  sha: {en: 'h1:531b665fa3d7d2ff2e36574ce5b5e24af66ccf5389185cabfe9c1147453a7927', ru: 'h1:aa3113fd5c82b6aa630c7b6d4e6b7564e2813582319321c5b82684fa7aca74ce'}
+- id: f-readme-plan-evidence-emitter-not-described
+  at: guide/DESIGN.md
+  sha: {en: 'h1:50def95296a1246b4fa66f405e9e9d6b5e2528e8059237027f13116749539fd4', ru: 'h1:f88293cfe53c065fee382d4d01334360d0ddeb07ef8f763d69ad354ed5cec91c'}
+- id: f-readme-plan-evidence-plan-schedule-open-issues
+  at: guide/DESIGN.md
+  sha: {en: 'h1:c82b35edf671813bd46b6b2d72a91ac7b1165fd8d3bd4fc7381987e22b9336e7', ru: 'h1:58b210ea32cb392216bec3ae3795aece19e3f5d469ef83f3e2ab8118a4b6c8b4'}
+- id: f-ecosystem-open-photos-percipient-space-agri-context-only
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:e4ad59d9350d027e438c000373ddd7d447355e4684e911af22c4003e7714511f', ru: 'h1:95e0ef855070263479fbab170c990bdf6f8fb0a818594409528960750c1ff2c1'}
+- id: f-ecosystem-open-photos-percipient-sibling-studies-no-shared-data
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:a1a59cddea432767fca36d376b5f57f8ad120706eecc4d5f5b90d937ec48bb8c', ru: 'h1:54811ae790b0899edef8b1d3afb878db67a40b99cabe549e95eb696cc7b0764a'}
+- id: f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:297d19b6c494104641a1b2b73cf505989e3d0a678a777f4102a3a3c435b82b3e', ru: 'h1:d11bb856805c85e489dc91164c3d993750c91ef2fa2851d1a637a2717047e3a5'}
+- id: f-ecosystem-open-photos-percipient-percipient-consent-not-recorded
+  at: guide/ETHICS.md
+  sha: {en: 'h1:cf252e49cb1ea114f5fcc7bc39008825e95f7e2d537fdb29eedff498e8710921', ru: 'h1:6d7bc96ef51acff3913796980ea71d63564c6af89d889565e3532a6008cb9a3f'}
+- id: f-ecosystem-open-photos-percipient-percipient-consent-not-recorded
+  at: guide/OPEN.md
+  sha: {en: 'h1:ab9de33d33c813afeaa87c1d9767ecea18a3ad06858e93792bb09071b9ff2c1f', ru: 'h1:ea1216c228719485dc2f2a21bc666ef3f85e684d1406c280a79f29ae2d14be9a'}
+- id: f-microscopy-exp29-exp29-setup-no-effect
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:d0e060d31821718292b13046b05e0751342b5e15681d475cdb4d6410e4af32bc', ru: 'h1:3970b079f31a39f9cf447794eb45b2003a5c439f46bb200c8a30e89198f127fb'}
+- id: f-microscopy-exp29-greenness-capture-dependent
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:c6afff74d6bfc550b0311eaba7b925dc37704d6d88a3d2536894b1808ca4421d', ru: 'h1:8d444844e0e49c6d3c56ee6cc2e5cc4fa2b5a14fe33d25861a92ab7c501b425b'}
+- id: f-pattern-embedding-dinov2-classifier-balanced-accuracy
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:e559df04ca035abed0fb4b1751eb19beb7caffe24cb327cdb3e55e496f958d0c', ru: 'h1:1ed68cfb62eb1bb46e25fb1097b85f14e02a4e47d2712f8a2e180d453dc7da99'}
+- id: f-pattern-embedding-llm-panel-chance-classification
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:c200a62bd49975de5da270eef3342fd5d9ee6d2691c6bad3e9a6f61d6414a3dd', ru: 'h1:e04704ed075414f0fd064042c0773a09db346399995c63aabcb15026f0c59a79'}
+- id: f-pattern-embedding-greener-lean-small-set-not-replicated
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:43061a9959c8b95d97d66c4c8059c3da7c48ef2d06d97a88552b78a1ee574981', ru: 'h1:2e72e14f756c9f0e601cd4be235987516170748c24e2611bff5feab5da31500e'}
+- id: f-readme-plan-evidence-micro-pattern-plausibility-weak
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:5fa0e8abd84bc34bead24b63f7fc9df56e58b5bf51aacf879c82e0adc62129e4', ru: 'h1:6872c36a9428bd39c6a0b28bd524ccf7a29a18165a6195b44affb387a37eccd6'}
+- id: p-percipient
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:aa66663eb3fbabce69e25b2b48acaf5526e62e7ffe24a84d0e5a4986e86fe58f', ru: 'h1:9e67da1ec639609183a346bb5cf8e0c1220b24e1be78ea55bf87b8b92419fd8b'}
+- id: f-ecosystem-open-photos-percipient-percipient-fractal-sessions-led-not-blind
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:ea3da104936d8c66d06222828665dd76ddd1153bb50d736572bd2d39fdec5edb', ru: 'h1:852ba6604f7dc278b9ef3404b47c87c487d2942b769e8a7dfd15fb4cf3d81f9b'}
+- id: f-ecosystem-open-photos-percipient-no-main-experiment-recorded
+  at: guide/OPEN.md
+  sha: {en: 'h1:7b35dcf6f80ac6234d991ab35d3d9b3b542948d03afcfd88be7b9db16f4357b7', ru: 'h1:43f4c9e262003078d6035dc8925ad48b496ec064cd226668dd15329f5b78ead2'}
+- id: f-ecosystem-open-photos-percipient-showcase-52-frame-recomputed-medians-only
+  at: guide/OPEN.md
+  sha: {en: 'h1:0961c81d1485ad40ce8afa3cc07b79195d3355545fc2e9e5c9e9e0438b3b963f', ru: 'h1:16314e8bdd863f31b8f9b5bb730d3e3ae79911d0b96c557aeae8d7f705cf6ed3'}
+- id: f-readme-plan-evidence-measures-primary
+  at: guide/STUDY.md
+  sha: {en: 'h1:a0c609b3a46e414cffddbc798cc0c6283aef0e4cb828e049033fb7d08fbef2fe', ru: 'h1:4d40989888720d6a94b1c909147453d7497a109033fecd3920b17f80b3a6a756'}
+- id: f-readme-plan-evidence-measures-none-done
+  at: guide/STUDY.md
+  sha: {en: 'h1:1b5ed9426506dd2dd1b2725d0a2e97dc078193ad78fa1f38f33f35c4d82b5e13', ru: 'h1:6dd79b043e08182d735a2436cac5545ce32888dbdc7024a975936b74438028d4'}
+statements:
+- id: s-agricultural-new-ch17-seedlings-report
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-new-observation-not-efficacy
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-channel17-series-status-no-group-log'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:365a4a7f181d8749d5d100c3a844182deccc2d96a9a43933b239ae1913f3f7e7', ru: 'h1:583fafe5613868921cca92974bd5f32b9ecf7033545408595710cf683156688a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: preliminary, not evidence of efficacy."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-channel17-series-agent-physiologist-http-401'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:09ad0b278d4e5ddc3bf5b658de7b122cc9d7d5def745803b2836e222c3c01eca', ru: 'h1:36b92db810a3ccc2b853982920f30cd46d7059dbb1977c32bc53926fb3059012'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: hierarchy review partially blocked by provider authentication."
+  - rel: cites
+    target: 'hyperbolic-agricultural:p-ch17-series'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:156a5b978ed54f91c5a7249464f66b5a70c4e7011f596e88e7a6a0462cf0bef0', ru: 'h1:2f17e9c2474e9e1d759970ce7bb7fe3cce04f8a26d44a1315f925eb415305b02'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: preliminary observation, not evidence of efficacy."
+- id: s-agricultural-new-media-separate-from-23
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-trial-planned-no-rct-results
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:182f4503d4ab20540a17f736ea0068b774768f66a2814013a2aa031288e63612', ru: 'h1:b7b1a433b77ea9ebd9b4669f4a23554d322097048ef0e2600a150bf34cbef8b9'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no RCT results exist yet."
+- id: s-agricultural-patent-claim-not-validation
+  at: README.md
+  kind: teaching
+  basis: missing
+- id: s-agricultural-design-definition
+  at: README.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:p-design'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:523e670168383e68739324128c7535fa7a56fbd7902b1f71a0ad8ebfbb5218b5', ru: 'h1:6df42eaf2bb292568b6690122295bcb4e86a641e2275e8211b2d702dc6bf6653'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-agricultural-bins-empty-pilot-inventory
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-no-effect-established
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:t-main'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-agricultural-ip-application-not-granted
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-application-not-granted'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:11ca63af18ab79b566bbc5c2cc637a818f1a095ffabf881d35537e683cbaf504', ru: 'h1:55dde850acc29b21cb58f4efe392f194de687928445714d64bda9f33dddf0736'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: KZ 2025/1095.1 is an application, not a granted patent."
+- id: s-agricultural-gaps-13
+  at: README.md
+  kind: number
+  basis: own
+- id: s-agricultural-goals-count-7
+  at: README.md
+  kind: number
+  basis: own
+- id: s-agricultural-issues-total-7
+  at: README.md
+  kind: number
+  basis: own
+- id: s-agricultural-repo-holds-rct-design
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:t-main'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-agricultural-trial-would-compare-arms
+  at: guide/STUDY.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-substrates-8'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:bc848f6058f87f5e589551d6ec94fe11b5b49a1db7e47caf31baae9b21fbb907', ru: 'h1:1b140781a95d071ffdb10bd639595aa08aa0ba2455ebe8df2acb93e76705d49b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 8 substrates including Mars and Moon regolith simulants."
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-groups-13'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ac79656e964a74ad74498a31f4810ee4980150e2e67046ec87c3bbd66dee128f', ru: 'h1:e01047263ad905c5b2dc5e206900cb0b75e196d0392d5fff573de448e5204b7d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: direct, water and crystal treatment modes."
+- id: s-agricultural-protocol-v83-complete-no-results
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+- id: s-agricultural-pilot-layer-composition
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-pilot-no-rct-data-six-parts'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:a5801ad2b623ea96a089d84e048eec4b97a84046bddd1e514a94843d815e20da', ru: 'h1:9c477d77549db2915709c2a8b1c15640dca510c1a3c64102d9ea77a2cf7fcfed'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-agricultural-study-type-rct-planned
+  at: guide/STUDY.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:p-design'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:523e670168383e68739324128c7535fa7a56fbd7902b1f71a0ad8ebfbb5218b5', ru: 'h1:6df42eaf2bb292568b6690122295bcb4e86a641e2275e8211b2d702dc6bf6653'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: trial is planned and specified on paper."
+- id: s-agricultural-protocol-version-date
+  at: guide/STUDY.md
+  kind: number
+  basis: own
+- id: s-agricultural-crops-6
+  at: guide/STUDY.md
+  kind: number
+  basis: own
+- id: s-agricultural-channels-17-19-21-14
+  at: guide/STUDY.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-channel14-mutagenesis-hypothesis'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:641fabddababd03ffd2fa979151d2f777614e080f67283997a1028482a61c33d', ru: 'h1:4e41672516c9c0faea033539ba795e2cfd79ff7a97c10e70e97bff0a652f85ee'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Channel 14 as mutagenic."
+- id: s-agricultural-reports-say-preliminary
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:p-pilot-preliminary'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ba07753889c1b0538bf49840f9037808f95630362b859c98bae3c890bf8c6197', ru: 'h1:cd06c24a1f6ec6cbebd94a1ef3f5ff924b1fa5556ce232ff9d67c2910727f8dc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-agricultural-emitter-patent-family
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:p-ip-context'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:8c5bf67bb33cea1538ecdecf17b30a7d1080d1287bd6e4db56091f78ef0b56b9', ru: 'h1:fe60730421e06dece08a11851cc99b37371d3a2adc8c181ecf28aafaaa326fcc'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: emitter technology rests on patent application KZ 2025/1095.1."
+- id: s-agricultural-open-status-lag
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-open-radish-frame-crystal
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-ecosystem-open-photos-percipient-radish-frame-not-in-photo-manifest'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:66e3a6c2d845f707f0a119d551d3ba8a3b72f97544fdfa30421b06f39a1dd707', ru: 'h1:0aad7af126c054ab608b3baf57cfab41f750422fdcfe26b954e188996751ab71'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: radish frame absent from the photo manifest."
+- id: s-agricultural-status-protocol-complete-pending
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-status-older-than-pilot
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-radish-ten-of-ten
+  at: README.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: 10 of 10 runs picked treated side on one frame."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-pixel-metrics-disagree'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:7d0599de7fd11d628431fd07a072b255f8cb363bb65fa6fcf0d0abac27a96e2f', ru: 'h1:02636de7739b735ee9a81ac4936078812201dd10fad111b79f9c575a6c9d43a4'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: pixel metrics did not agree."
+- id: s-agricultural-seed-total-build-check
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-seeds-total-15600'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:53b1a229fe64d11f938e8603dd616db5e1931e80356b3835d990231e728eca70', ru: 'h1:07d35c6bb8e971a6898679213f5033fdecaa414b177cc7edf0817ff05f49e03e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-agricultural-archive-ru-machine-translation
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-agricultural-last-updated-july-2026
+  at: README.md
+  kind: number
+  basis: own
+- id: s-agricultural-tbd-exposure-photos
+  at: README.md
+  kind: announcement
+  basis: own
+- id: s-agricultural-water-treatment-protocol
+  at: guide/DESIGN.md
+  kind: number
+  basis: own
+- id: s-agricultural-schedule-publication-2027
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-readme-plan-evidence-plan-schedule-open-issues'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2af39c7a2f9c8180ac21b6ffaf832aecf543b35c36cc3ad362fbfcf99ecac4d3', ru: 'h1:593dc48b689a02d17737bafc8b6b5b4bb8c97807fd268cbad17e2db56e658d44'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: publication planned for February-March 2027."
+- id: s-agricultural-collaborator-point-rouge
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-agricultural-issues-2-done-5-open
+  at: guide/ECOSYSTEM.md
+  kind: number
+  basis: own
+- id: s-agricultural-not-patients-percipient
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-ecosystem-open-photos-percipient-percipient-layer-is-subjective-volunteers'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:df6b2d014dc968c9a490f8a7bf611cb0e116328fe06bc9f2df3b29dccfff1696', ru: 'h1:5051d034d00741cc767ad691c39c7330bd8fe2e7ea20386bc9b0456db9036304'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: percipient layer is volunteer impressions, not patient data."
+- id: s-agricultural-no-publication-cited
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'hyperbolic-agricultural:f-channel17-series-critique-repo-phrase-outdated'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2a95a876aa84006ea19513ea93d247c8e93e59fcf5f9d99b6544a31448bc32f2', ru: 'h1:5c8b4fb3e572b1b3c181dbc9c630722a6eb9160f1e1f4a648687afbd5e9f04f0'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'asrp:fact/pub-chrono-regulatory.doi-first-hyperbolic-pub'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f3104a1df127317082431fc8b0a00f62338b850bf2e675f84f330fdeaa474116', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: the repository cites no publications."
+- id: s-agricultural-microscopy-exg-green
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-exg-control-vs-treated'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:e6b9f801aa16b14db997b4ae199354abf29366bf25140b88ba7237216088b241', ru: 'h1:d6ca18d8be3b03acf1ad85172125acbdf63c8bc8c4fbd03219b3f7af9e107271'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: ExG 12.2 vs 16.6."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-green-pixel-fraction'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:b597715814c52a1334a36fbeb59678f1c16a74cc0bd28bc22a19accdbc229e9d', ru: 'h1:593c6a39b953cde78670b914f5c34b65ae20f80e05c7381e045baf31c85dd297'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: green pixel fraction 0.12 vs 0.20."
+- id: s-agricultural-cell-shape-no-difference
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-circularity-no-difference'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:762129bb26866405ddc60e6785f6d84b00732935835f30350f93a5127f1c8ee1', ru: 'h1:bff84f6666d975163985df6846f46435279d77a2223c3304d15a34fa5ce1033f'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: circularity shows no treated-vs-control difference."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-cell-size-not-measurable'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:1ede470493b1e1ddc80b3169a3d23636791c39fb23d82d18c08a8d1a27b9a73e', ru: 'h1:4fdddda1a90dbab24a47ec116853bd74234e974743e4a367f6fe6c42b99ea32d'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: cell size could not be measured."
+- id: s-agricultural-nuclear-area-density
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-higher-treated'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ee9989cac5c20eec33cd337e2e5aa03e36bc4d08c0ac8d07f0e033294a0e28b8', ru: 'h1:6daf2bdd6d9ddf79badd0d3fe5c1d268e3ebfc6eacb05dee1c1575dc4d395b2f'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: nuclear area fraction 0.094 vs 0.146."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-pattern-embedding-nuclei-density-higher-treated'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ef60c50d63c126dc551585026f3efc59ad218d79fb50276b99f0fdcf5e09ee34', ru: 'h1:87396cec4381b25a84118842c62051fcea8b229b951eabc033b0257df5330b34'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: nuclei density 7.5 vs 11.4."
+- id: s-agricultural-bonferroni-survivors
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:5c7282af0a042e7b83c84948d745efb7a505a940310dc7fc2a3a3c5988293290', ru: 'h1:8523f3fb2d0347e559ba30d94757428db6efa29f62461890ea891abca240281e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: coherence and nuclei density survive Bonferroni."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-fails-bonferroni'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:6bc31b0725a94b1b4ba163cc611b25f7527f48c192ffa0504913695cbe3e8435', ru: 'h1:25251a6af2a4bfe6ce073380128d22b0ef120d484641f04f18de9ad244242e1e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: nuclear area fraction is marginal."
+- id: s-agricultural-analytics-removed-on-purpose
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-agricultural-exp29-experiment17-mixed
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-exp29-photo-set-mixed'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:33d4a9d1239731eb807678b2deec712630ae4ae12cd86b78ca051cc989c9ef48', ru: 'h1:ff021321a9cfdb203a27d1c7b706a8210e3fc891668b89ec8b775a00559d97be'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: set-up photo set mixes in other sowings."
+- id: s-agricultural-hotlinked-old-diagrams
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-agricultural-ch17-series-provisional
+  at: guide/PILOT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:p-ch17-series'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:156a5b978ed54f91c5a7249464f66b5a70c4e7011f596e88e7a6a0462cf0bef0', ru: 'h1:2f17e9c2474e9e1d759970ce7bb7fe3cce04f8a26d44a1315f925eb415305b02'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: treatment assignments remain provisional."
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-channel17-series-status-no-group-log'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:365a4a7f181d8749d5d100c3a844182deccc2d96a9a43933b239ae1913f3f7e7', ru: 'h1:583fafe5613868921cca92974bd5f32b9ecf7033545408595710cf683156688a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: treatment assignments remain provisional."
+- id: s-agricultural-exp29-2x2-no-growth-result
+  at: guide/PILOT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:p-exp29-setup'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:efa74d1a227db2deffdfb16c906914bcd68a2af9ea97a427f4ee85aae7f8fef7', ru: 'h1:f10c27686515926fcadae8d7169c0e193e6d283d1dd0470761bb2611755da3b7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: 2x2 seed-by-water design laid down 2026-06-29."
+- id: s-agricultural-radish-one-frame-limits
+  at: guide/PILOT.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:5eeed96d08b66a12c45ef205729b20c6b93a33354406f4b4b0bb0052ec7cba41', ru: 'h1:938160e1c95d70cbc4d7668b25cc16a7fea73ce6b49ccc10ad2cdd6e1b294641'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: runs not independent, p-value descriptive only."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-single-model-family'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2a534a7f404fbe560fccd75903ef705f70339b39a2b46d389f0a26baf3924adb', ru: 'h1:c52a5759b1bd93c969ec7399f944ced30b68c90e227c8c627f783cd0279de5b8'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: one model family, runs measure consistency."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:40c1ee5bd46e57df23dd7a6ebefd5a554d3907525d6ab722f56b6af7661a3e33', ru: 'h1:25b3ba64be94b1e20a6052ccf67c915f8e08f8d6f7d3df3ae29553198d29df40'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-agricultural-blind-plant-protocol-key
+  at: guide/PILOT.md
+  kind: claim
+  basis: own
+- id: s-agricultural-incoming-batch-unanalysed
+  at: guide/PILOT.md
+  kind: claim
+  basis: own
+- id: s-agricultural-incoming-three-codings
+  at: guide/PILOT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-ecosystem-open-photos-percipient-incoming-macro-three-coding-systems'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:5a306189e5be65e97c6ab66177b56a1b57513893e3abf28a23f91d9db27040ea', ru: 'h1:06cd20bf3e14c0f7db1de80863763d76f5b3a533ed6fdbded6ad172c9e939844'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: group labels in three inconsistent coding systems."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-ecosystem-open-photos-percipient-incoming-macro-no-scale-or-colour-reference'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:193c317ba4e3a7891efb67926243a8acd846c0e074a8ebd8891581a892fc541a', ru: 'h1:b81abf974a0b6bb74ba9983bd4a23e72c08cb020762fd170ead07eada89aac3b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no scale bar or colour reference."
+- id: s-agricultural-effect-on-seeds-question
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:t-main'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+edges:
+- id: f-channel17-series-critique-random-level-claim
+  grounds:
+  - rel: corrects
+    target: 'science-documents:f-chrono-ru-synthesis-inference'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:23fb26ec6f0bee8997f629307c20e3956c4f2a404bfdca0800f25b1c5c5c9819', ru: 'h1:39182a53b022d29a36f35d2e3f4ae939eb8ecc0cd7cb76561d19d12cdda6b942'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-channel17-series-critique-plasma-p-multiple
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ecosystem-open-photos-percipient-no-main-experiment-recorded
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.c21-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ecosystem-open-photos-percipient-percipient-axes-nuclei-marginal
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chrono-ru-plant-multiplicity'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:30e192a0801e11da3b8d7ca87da40c4e2183f17e7cf6cb989331c6a3e298e433', ru: 'h1:ee393bdd60e02e835e94bb60700d591cecbc879114ea206b3a5c281f8cf86f78'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-microscopy-exp29-treated-greener
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-agricultural.s-agr-3'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f07a0db30a17b8282b6d947784614b87deb4aedec59e560d1096615207edee10', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-pattern-embedding-coherence-higher-treated
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.reanalysis-coherence'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4da37c1098cf6d409091a587058946be4f0bd3ce7c469ed702fafc8de0a9267b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Mann-Whitney p=0.003 only."
+- id: f-readme-plan-evidence-no-rct-results
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.c21-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: t-main
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.c21-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-no-rct-data
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.c21-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-readme-plan-evidence-no-confirmatory-claim
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-agricultural.c21-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-ecosystem-open-photos-percipient-photo-ch17-label-free-text-only
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-data-few-labelled-photos'
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:13bdf081a9e18d8ab46017ccf6109e6379f9eee06f722bce980881521f39b80b', ru: 'h1:7896e1ef7a7485277e5af7d678128b445e0630f732f746c6e5406dce009c40b0'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+retired: []

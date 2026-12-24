@@ -20,9 +20,9 @@ A hub card for the emitter and channel technology behind patent application KZ 2
 </details>
 </div>
 
-This study belongs to ASRP's **hyperbolic-field** research family and uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture). That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status. This agricultural study is exploratory and asserts no separate IP claim of its own.
+This study belongs to ASRP's **hyperbolic-field** research family and <!-- claim:s-agricultural-emitter-patent-family -->uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture).<!-- /claim:s-agricultural-emitter-patent-family --> That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. <!-- claim:f-ecosystem-open-photos-percipient-patent-status-unconfirmed -->The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status.<!-- /claim:f-ecosystem-open-photos-percipient-patent-status-unconfirmed --> <!-- claim:f-ecosystem-open-photos-percipient-no-separate-ip-claim -->This agricultural study is exploratory and asserts no separate IP claim of its own.<!-- /claim:f-ecosystem-open-photos-percipient-no-separate-ip-claim -->
 
-The repository does not name the applicants. An application is not a granted patent. The previous README lists the company only in its contact block and never says that it holds any patent.
+The repository does not name the applicants.<!-- /claim:f-ecosystem-open-photos-percipient-applicants-not-named --> An application is not a granted patent. The previous README lists the company only in its contact block and never says that it holds any patent.
 
 | Patent | Application | Link |
 |---|---|---|
@@ -50,11 +50,11 @@ Original figure: [`charts/mermaid/root_3.png`](../charts/mermaid/root_3.png)
 - **Denis Banchenko** · Program Director, Author of Research Methodology & Technology · Project management, hyperbolic field physics
 - **Olesya Chirkova** · Consultant · Blood plasma methodology
 
-**Collaborator:** SASU Point Rouge, France (Chirkova). Its role in this study is not described.
+**Collaborator:** SASU Point Rouge, France<!-- /claim:s-agricultural-collaborator-point-rouge --> (Chirkova). Its role in this study is not described.
 
 ## Active issues and tasks
 
-The list is copied from the previous README (not re-read from GitHub): <!--n:issues_done-->2<!--/n--> complete, <!--n:issues_open-->5<!--/n--> open. The open phase issues carry due dates in Q2-Q3 2026.
+The list is copied from the previous README (not re-read from GitHub): <!-- claim:s-agricultural-issues-2-done-5-open --><!--n:issues_done-->2<!--/n--> complete, <!--n:issues_open-->5<!--/n--> open<!-- /claim:s-agricultural-issues-2-done-5-open -->. The open phase issues carry due dates in Q2-Q3 2026.
 
 | # | Title · Priority · Due · Status |
 |---|---|
@@ -68,7 +68,7 @@ The list is copied from the previous README (not re-read from GitHub): <!--n:iss
 
 ## Space agriculture context
 
-External programmes named in the previous README as context only; the study has no data dependence on any of them.
+External programmes named in the previous README as context only; the study has no data dependence on any of them.<!-- /claim:f-ecosystem-open-photos-percipient-space-agri-context-only -->
 
 | Program | Organization · Year · Achievement |
 |---|---|
@@ -93,11 +93,11 @@ External programmes named in the previous README as context only; the study has 
 | **UAP Reverse Engineering** | UAP analysis · [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
 | **PLFM RADAR** | Phased array radar · [View](https://github.com/AdvancedScientificResearchProjects/PLFM_RADAR) |
 
-The repository names the sibling studies but shows no shared data. One method link is visible: the incoming-batch notes copy the blind channel-prediction approach from the blood-plasma work, and the consultant bridges the plasma methodology.
+The repository names the sibling studies but shows no shared data.<!-- /claim:f-ecosystem-open-photos-percipient-sibling-studies-no-shared-data --> One method link is visible: the incoming-batch notes copy the blind channel-prediction approach from the blood-plasma work, and the consultant bridges the plasma methodology.
 
 ### Patent portfolio
 
-As listed in the previous README; statuses are not verified here, and every row is an application or a register entry, not a statement that the company holds it.
+As listed in the previous README; <!-- claim:f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified -->statuses are not verified here, and every row is an application or a register entry<!-- /claim:f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified -->, not a statement that the company holds it.
 
 | Patent | Application | Link |
 |---|---|---|
