@@ -309,6 +309,15 @@ Full page: [Ethics, IP and security](guide/ETHICS.md)
 The address row of the previous README is kept in [`archive/README_2026-11-19_pre-showcase.md`](archive/README_2026-11-19_pre-showcase.md) and is not repeated here.
 <!-- /excerpt -->
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: hubs and memory
+
+- [ASRP shared memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): facts with their source and status; for AI agents, [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [This study in the ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md)
+- [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of studies and publications
+- [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): patent applications (not granted patents)
+- How to cite: [`CITATION.cff`](CITATION.cff)
+
 ---
 
 <!-- legacy-anchors --><a name="tbd--в-работе"></a>
