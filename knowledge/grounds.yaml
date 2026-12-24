@@ -76,7 +76,7 @@ marks:
   sha: {en: 'h1:a3ba3282c8012d516dde45f7db7fedfbc743dbb7c49ebfaf0c11a7b0f5157a22', ru: 'h1:00205b8ee5b02d2c80dab710192a7056f75e83c5af91eb3ab045e742843e2acf'}
 - id: f-microscopy-exp29-data-layout-13-bins
   at: guide/PILOT.md
-  sha: {en: 'h1:8136aaa4f2997e9e9ecce4260e7769cebab13679923e50d44265743da60b1ba5', ru: 'h1:649ebc5bb183b83e9a07f3fcc8c46d98737b96c93ad278d47df9028539363417'}
+  sha: {en: 'h1:8136aaa4f2997e9e9ecce4260e7769cebab13679923e50d44265743da60b1ba5', ru: 'h1:8c6b3c54e887298f3e1827e5ac26febcd53e909bc3bb8fb87f1a0ea58fc667ed'}
 - id: f-readme-plan-evidence-pilot-data-no-effect-support
   at: guide/PILOT.md
   sha: {en: 'h1:6214a06eb62b6e47c6d3943fa668dad76dc53c31349b8de9ce9515f1f7dbf370', ru: 'h1:e1a4861e615caeae6d997898e0d924189ffe28d21aacd7c23e86235ff64fccf7'}
