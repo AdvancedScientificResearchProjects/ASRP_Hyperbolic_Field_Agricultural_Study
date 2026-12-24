@@ -182,7 +182,7 @@ statements:
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:365a4a7f181d8749d5d100c3a844182deccc2d96a9a43933b239ae1913f3f7e7', ru: 'h1:583fafe5613868921cca92974bd5f32b9ecf7033545408595710cf683156688a'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: preliminary, not evidence of efficacy."
-  - rel: relies_on
+  - rel: cites
     target: 'hyperbolic-agricultural:f-channel17-series-agent-physiologist-http-401'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:09ad0b278d4e5ddc3bf5b658de7b122cc9d7d5def745803b2836e222c3c01eca', ru: 'h1:36b92db810a3ccc2b853982920f30cd46d7059dbb1977c32bc53926fb3059012'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
@@ -428,20 +428,20 @@ statements:
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:df6b2d014dc968c9a490f8a7bf611cb0e116328fe06bc9f2df3b29dccfff1696', ru: 'h1:5051d034d00741cc767ad691c39c7330bd8fe2e7ea20386bc9b0456db9036304'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: percipient layer is volunteer impressions, not patient data."
-- id: s-agricultural-no-publication-cited
+- id: s-agricultural-publication-not-confirmatory
   at: guide/ETHICS.md
   kind: claim
   basis: own
   grounds:
-  - rel: contradicts
+  - rel: cites
     target: 'hyperbolic-agricultural:f-channel17-series-critique-repo-phrase-outdated'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2a95a876aa84006ea19513ea93d247c8e93e59fcf5f9d99b6544a31448bc32f2', ru: 'h1:5c8b4fb3e572b1b3c181dbc9c630722a6eb9160f1e1f4a648687afbd5e9f04f0'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: qualifies
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: cites
     target: 'asrp:fact/pub-chrono-regulatory.doi-first-hyperbolic-pub'
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f3104a1df127317082431fc8b0a00f62338b850bf2e675f84f330fdeaa474116', ru: null}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
-    note_en: "Covers only: the repository cites no publications."
+    note_en: "Covers only: a combined report on plasma, yeast and plants and its DOI."
 - id: s-agricultural-microscopy-exg-green
   at: guide/EVIDENCE.md
   kind: claim
