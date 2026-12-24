@@ -322,12 +322,27 @@ statements:
 - id: s-agricultural-reports-say-preliminary
   at: guide/EVIDENCE.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: 'hyperbolic-agricultural:p-pilot-preliminary'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ba07753889c1b0538bf49840f9037808f95630362b859c98bae3c890bf8c6197', ru: 'h1:cd06c24a1f6ec6cbebd94a1ef3f5ff924b1fa5556ce232ff9d67c2910727f8dc'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-radish-blind-llm-verdict-preliminary-not-effect'
+    pin: {commit: 1820730eb54ced601f9f69dc33ed6568946bc016, sha: {en: 'h1:5796ebd7ff50d9e6848fa84e8733391af92a8cf17129a87abc9f5c2a60d972df', ru: 'h1:72f12d9d1b8acafd163ca12113762c184daff37ca61d81603a52febfc712370f'}}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: the blind-LLM photo report (2026-06-16)."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-pattern-embedding-conclusion-distinguishable-not-causal'
+    pin: {commit: 1820730eb54ced601f9f69dc33ed6568946bc016, sha: {en: 'h1:d4f2d824a031881e2443c665488ec27f2d81f7691d4dfc9d794544a3cc31b5be', ru: 'h1:fdff17dea3ec185ff7ec527ef8a365f6524d38cf1ef4cd8cef8507e4f4652d54'}}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: the pattern-embedding report (2026-07-03)."
+  - rel: relies_on
+    target: 'hyperbolic-agricultural:f-microscopy-exp29-microscopy-prelim-status'
+    pin: {commit: 1820730eb54ced601f9f69dc33ed6568946bc016, sha: {en: 'h1:91014bdcc7e38b70e7cd90bf432b4b05e6b3a00554d5575cc10e5fc2060062a1', ru: 'h1:14d7c729bde64a4311ffe89c0c065b0ce5d8b36e42fd350dd89e0508af541170'}}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: the microscopy report (2026-07-02) calls its analysis preliminary."
 - id: s-agricultural-emitter-patent-family
   at: guide/ECOSYSTEM.md
   kind: claim
