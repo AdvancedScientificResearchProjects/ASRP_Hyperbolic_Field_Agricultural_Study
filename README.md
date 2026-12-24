@@ -5,7 +5,13 @@
 
 <div align="center">
 
-<img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="Hyperbolic field on plants: a grid of the 13 planned trial groups, every cell empty, reading 0 of 13 groups with data; title; three figures: 13 groups with 13 empty, 23 pilot photos, 10 runs on one frame (generated illustration)">
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="Hyperbolic field on plants: a grid of the 13 planned trial groups, every cell empty, reading 0 of 13 groups with data; title; three figures: 13 groups with 13 empty, 23 pilot photos, 10 runs on one frame (generated illustration)"></picture>
+
+<details><summary>Figure description</summary>
+
+Generated illustration, not a screenshot. A grid of the 13 planned RCT groups (control and three channels by four modes), every cell drawn empty because 13 of 13 data bins hold no photo; the title; three figures computed from the repository: 13 groups planned with 13 empty, 23 pilot photos, 10 blind-model runs on one frame.
+
+</details>
 
 # HYPERBOLIC FIELD AGRICULTURAL STUDY
 
@@ -45,17 +51,17 @@
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Quick navigation
 
-| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section | What is inside |
-|:---:|---|---|
-| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** | what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements |
-| <img src="guide/assets/icons/design.svg" width="44" alt="plan icon"> | **[The plan](guide/DESIGN.md)** | protocol <!--n:protocol_version-->v8.3<!--/n-->: groups, channel 14, <!--n:substrates-->8<!--/n--> substrates, water protocol, schedule |
-| <img src="guide/assets/icons/pilot.svg" width="44" alt="pilot icon"> | **[Pilot data](guide/PILOT.md)** | <!--n:photos-->23<!--/n--> photos, exp29, the radish panel, two microscopy analyses, the percipient layer |
-| <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** | claimed versus shown, each row with its source file |
-| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** | patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies |
-| <img src="guide/assets/icons/design.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** | every figure and photo set of the repository, with what it shows and where it lives |
-| <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** | where things are, the data layout, the folder tree |
-| <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** | gaps and inconsistencies found, what was not verified |
-| <img src="guide/assets/icons/archive.svg" width="44" alt="ethics icon"> | **[Ethics, IP and security](guide/ETHICS.md)** | what the study handles, classification, contact, disclaimer |
+| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Section · What is inside |
+|:---:|---|
+| <img src="guide/assets/icons/study.svg" width="44" alt="study icon"> | **[The study](guide/STUDY.md)** · what it is, why it exists, key metrics, <!--n:goals-->7<!--/n--> goals, measurements |
+| <img src="guide/assets/icons/design.svg" width="44" alt="plan icon"> | **[The plan](guide/DESIGN.md)** · protocol <!--n:protocol_version-->v8.3<!--/n-->: groups, channel 14, <!--n:substrates-->8<!--/n--> substrates, water protocol, schedule |
+| <img src="guide/assets/icons/pilot.svg" width="44" alt="pilot icon"> | **[Pilot data](guide/PILOT.md)** · <!--n:photos-->23<!--/n--> photos, exp29, the radish panel, two microscopy analyses, the percipient layer |
+| <img src="guide/assets/icons/evidence.svg" width="44" alt="evidence icon"> | **[Evidence](guide/EVIDENCE.md)** · claimed versus shown, each row with its source file |
+| <img src="guide/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[IP, team and ecosystem](guide/ECOSYSTEM.md)** · patent application, team, <!--n:issues_total-->7<!--/n--> issues, space context, sibling studies |
+| <img src="guide/assets/icons/design.svg" width="44" alt="figures icon"> | **[Figure gallery](guide/FIGURES.md)** · every figure and photo set of the repository, with what it shows and where it lives |
+| <img src="guide/assets/icons/navigation.svg" width="44" alt="navigation icon"> | **[Navigation and structure](guide/NAVIGATION.md)** · where things are, the data layout, the folder tree |
+| <img src="guide/assets/icons/open.svg" width="44" alt="open icon"> | **[Open questions](guide/OPEN.md)** · gaps and inconsistencies found, what was not verified |
+| <img src="guide/assets/icons/archive.svg" width="44" alt="ethics icon"> | **[Ethics, IP and security](guide/ETHICS.md)** · what the study handles, classification, contact, disclaimer |
 
 Full list: [guide index](guide/README.md).
 
@@ -121,7 +127,13 @@ Full page: [The study](guide/STUDY.md)
 
 <!-- excerpt DESIGN 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/design-matrix.en.svg"><img src="guide/assets/diagrams/design-matrix.en.svg" width="100%" alt="Grid of the 13 planned groups: control and channels 17, 19, 21 in four modes each, every cell reading zero photos; on the right the design factors, 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds, and channel 14 as a separate hypothesis"></a>
+<a href="guide/assets/diagrams/design-matrix.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/design-matrix-mobile.en.svg"><img src="guide/assets/diagrams/design-matrix.en.svg" width="100%" alt="Grid of the 13 planned groups: control and channels 17, 19, 21 in four modes each, every cell reading zero photos; on the right the design factors, 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds, and channel 14 as a separate hypothesis"></picture></a>
+
+<details><summary>Figure description</summary>
+
+A table of the 13 planned groups of protocol v8.3: one control group, and channels 17, 19 and 21 each in four modes, direct, water, crystal and combined. Every cell reads zero photos, 13 of 13 bins are empty placeholders. On the right the design factors: 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds in total, a design number and not an executed trial. Channel 14, mutagenesis, is a separate hypothesis without a group.
+
+</details>
 </div>
 
 The planned trial has <!--n:rct_bins-->13<!--/n--> groups: one control and channels 17, 19 and 21, each in four modes (**direct** exposure, **water**, **crystal**, **combined**). With <!--n:crops-->6<!--/n--> crops, <!--n:substrates-->8<!--/n--> substrates and <!--n:seeds_per_group-->200<!--/n--> seeds per group and crop the design counts **<!--n:seeds_total-->15,600<!--/n-->** seeds. The protocol text of v8.3 itself is **not in this repository**; the plan is known from the previous README and the data layout. Everything below is a plan; the folders `data/<channel>-<mode>/` exist as <!--n:rct_bins_empty-->13<!--/n--> empty placeholders.
@@ -136,7 +148,13 @@ Full page: [The plan](guide/DESIGN.md)
 
 <!-- excerpt PILOT 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/timeline.en.svg"><img src="guide/assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></a>
+<a href="guide/assets/diagrams/timeline.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/timeline-mobile.en.svg"><img src="guide/assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes, not to scale. Plan lane: five quarters from protocol finalisation in 2026 Q1 to publication in 2027 Q1. Pilot lane: eight dated events from the first photo on 2026-05-02 to the earlier-samples batch of 2026-07-08, including the radish blind panel, exp29 set-up, microscopy pilot and pattern analysis"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two lanes, not to scale. Lane one, the plan: 2026 Q1 Mar: protocol v8.3 finalised; 2026 Q2 Apr equipment setup, May pilot, Jun main experiment starts; 2026 Q3 Jul-Aug main experiment, Sep growth monitoring; 2026 Q4 Oct-Nov growth monitoring, Dec data analysis starts; 2027 Q1 Jan data analysis, Feb-Mar publication. Lane two, the pilot layer: 2026-05-02 First photo of the 23-photo set; 2026-06-04 Labelled pea pair; mould confound in the control; 2026-06-16 Radish blind panel: one frame, one model; 2026-06-29 Exp29 laid down (2 x 2 seed x water); 2026-07-02 Microscopy pilot, 8 frames; 2026-07-03 Pattern analysis, 52 frames; 2026-07-07 Blind plant protocol with percipients designed; no result; 2026-07-08 Earlier-samples batch received; not analysed.
+
+</details>
 </div>
 
 The repository holds **no RCT data**. What it holds is a **pilot layer** collected between <!--n:photo_first-->2026-05-02<!--/n--> and 2026-07-08, in six parts: a set of <!--n:photos-->23<!--/n--> tray photographs, the laid-down germination experiment exp29, a blind-model comparison on one radish frame, two microscopy analyses, a subjective percipient layer and an incoming batch under review. The repository's own reports call every one of them preliminary; none is a controlled, replicated result. Per-part detail and the verdict of each report are below; the claim-by-claim table is on the [Evidence](guide/EVIDENCE.md) page.
@@ -160,7 +178,13 @@ Full page: [Pilot data](guide/PILOT.md)
 
 <!-- excerpt EVIDENCE 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: RCT of 13 groups planned with no group holding data; germination and growth targets with no counts; regolith survival target with no data; exp29 laid down without a growth result; radish panel 10 of 10 runs on one frame by one model with pixel metrics disagreeing; microscopy colour not reproduced on 52 frames; pattern classifier at frame level and leakage inflated; percipient layer subjective"></a>
+<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Eight rows: RCT of 13 groups planned with no group holding data; germination and growth targets with no counts; regolith survival target with no data; exp29 laid down without a growth result; radish panel 10 of 10 runs on one frame by one model with pixel metrics disagreeing; microscopy colour not reproduced on 52 frames; pattern classifier at frame level and leakage inflated; percipient layer subjective"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Eight rows: topic, what the plan or a report claims, what the files show, and a status word. RCT: 13 groups planned, no group holds data. Germination and growth targets: planned ranges, no counts. Regolith survival above 80 percent: a target, no data. Exp29: laid down, no growth result. Radish panel: 10 of 10 runs picked the treated side on one frame by one model, pixel metrics did not confirm. Microscopy greenness: not reproduced on 52 frames. Pattern classifier: frame level, leakage inflated. Percipient layer: subjective.
+
+</details>
 </div>
 
 **In one sentence:** the study has a complete plan and a small pilot layer, and **no result**. The plan states targets; the pilot reports say, in their own conclusions, that their signals are preliminary and not proof of a treatment effect. What follows is the full table, each row with the file it comes from. A plan, a protocol or a "will" is never counted as a result.
@@ -179,7 +203,13 @@ Full page: [Evidence](guide/EVIDENCE.md)
 
 <!-- excerpt ECOSYSTEM 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/family-map.en.svg"><img src="guide/assets/diagrams/family-map.en.svg" width="100%" alt="A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent; below it four study cards, blood plasma, yeast, DAAT crystal and this plant study, which asserts no separate IP claim"></a>
+<a href="guide/assets/diagrams/family-map.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/family-map-mobile.en.svg"><img src="guide/assets/diagrams/family-map.en.svg" width="100%" alt="A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent; below it four study cards, blood plasma, yeast, DAAT crystal and this plant study, which asserts no separate IP claim"></picture></a>
+
+<details><summary>Figure description</summary>
+
+A hub card for the emitter and channel technology behind patent application KZ 2025/1095.1, an application and not a granted patent, applicants being individuals. Four study cards below it: blood plasma, yeast, DAAT crystal, and this agricultural study, highlighted, which makes no separate IP claim. Sibling studies are listed in the previous README only; no repository link shows shared data or results.
+
+</details>
 </div>
 
 This study belongs to ASRP's **hyperbolic-field** research family and uses the emitter and channel technology that is the IP basis of the **Fractal Biomedical System (FBHFS)** filing, shared across the hyperbolic-field studies (blood plasma, yeast, crystal, agriculture). That filing is **patent application KZ 2025/1095.1: an application, not a granted patent**. The previous README describes it as in substantive examination; this repository holds no independent confirmation of that status. This agricultural study is exploratory and asserts no separate IP claim of its own.
@@ -190,7 +220,13 @@ The repository does not name the applicants. An application is not a granted pat
 |---|---|---|
 | **Fractal Biomedical System** | KZ 2025/1095.1 | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
-![Patent application KZ 2025/1095.1, emitter technology and three studies](guide/assets/diagrams/patent-link.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/patent-link-mobile.en.svg"><img src="guide/assets/diagrams/patent-link.en.svg" alt="Patent application KZ 2025/1095.1, emitter technology and three studies"></picture>
+
+<details><summary>Figure description</summary>
+
+Redrawn schema. Application KZ 2025/1095.1, Fractal Biomedical Hyperbolic Field System, substantive exam, an application and not a granted patent, as the previous README states it. It leads to Hyperbolic Field Emitter Technology, which leads to three studies: this agricultural study, blood plasma, DAAT crystal.
+
+</details>
 
 Original figure: [`charts/mermaid/root_3.png`](charts/mermaid/root_3.png)
 <!-- /excerpt -->
@@ -245,12 +281,12 @@ The main gaps, each described with its source on [Open questions](guide/OPEN.md)
 ## Security
 
 <!-- excerpt ETHICS 1 -->
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+**Level · Access · Marking · Description**
+
+- **PUBLIC** · Open · GREEN · General information
+- **RESEARCH** · Team Only · YELLOW · Research data
+- **RESTRICTED** · Core Team · RED · Sensitive analysis
+- **INTERNAL** · Director Only · BLACK · Director-level review only
 
 The repository does not say which of its folders sits on which level; that mapping is an [open question](guide/OPEN.md).
 <!-- /excerpt -->

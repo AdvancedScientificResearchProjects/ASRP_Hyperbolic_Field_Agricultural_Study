@@ -34,3 +34,4 @@ Detail pages behind the [front-page README](../README.md). Numbers on these page
 |---|---|---|
 | <img src="assets/icons/archive.svg" width="30" alt="archive icon"> | [archive/](../archive/README_2026-11-19_pre-showcase.md) | the previous README, kept byte for byte |
 | <img src="assets/icons/study.svg" width="30" alt="data icon"> | [data/README.md](../data/README.md) | the data hub of the repository |
+| <img src="assets/icons/navigation.svg" width="30" alt="phone icon"> | [Phone checklist](PHONE_CHECK.md) | what to open on a phone and what to look at |

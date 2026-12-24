@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1019" width="400" height="1019" role="img" aria-labelledby="t d">
+<title id="t">Treatment groups</title>
+<desc id="d">Redrawn schema. Control C0 and three channels, 17, 19 and 21, each with four modes: direct, water, crystal, combined. Control and all three channels lead to one box, Measurements. 13 groups planned, 13 without data.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1019' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>PLANNED DESIGN</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Treatment groups</text>
+<text x='20.0' y='87' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Redrawn from charts/mermaid/root_1.png;</text>
+<text x='20.0' y='107' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>same boxes and edges</text>
+<rect x='48.0' y='125.0' width='332.0' height='48.0' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='214.0' y='155.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>C0: Control</text>
+<rect x='48' y='187' width='332' height='214' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='64' y='215' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffa657' text-anchor='start' font-weight='800' letter-spacing='0.6'>Channel 17</text>
+<rect x='62.0' y='227.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='214.0' y='251.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Direct</text>
+<rect x='62.0' y='269.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='214.0' y='293.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Water</text>
+<rect x='62.0' y='311.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='214.0' y='335.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Crystal</text>
+<rect x='62.0' y='353.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='214.0' y='377.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Combined</text>
+<rect x='48' y='415' width='332' height='214' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#6f9bff'/>
+<text x='64' y='443' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#6f9bff' text-anchor='start' font-weight='800' letter-spacing='0.6'>Channel 19</text>
+<rect x='62.0' y='455.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='214.0' y='479.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Direct</text>
+<rect x='62.0' y='497.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='214.0' y='521.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Water</text>
+<rect x='62.0' y='539.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='214.0' y='563.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Crystal</text>
+<rect x='62.0' y='581.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='214.0' y='605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Combined</text>
+<rect x='48' y='643' width='332' height='214' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#34d399'/>
+<text x='64' y='671' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#34d399' text-anchor='start' font-weight='800' letter-spacing='0.6'>Channel 21</text>
+<rect x='62.0' y='683.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='214.0' y='707.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Direct</text>
+<rect x='62.0' y='725.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='214.0' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Water</text>
+<rect x='62.0' y='767.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='214.0' y='791.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Crystal</text>
+<rect x='62.0' y='809.0' width='304.0' height='36.0' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='214.0' y='833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Combined</text>
+<line x1='28.0' y1='149.0' x2='28.0' y2='875.0' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='28.0' y1='149.0' x2='48.0' y2='149.0' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='28.0' y1='207.0' x2='48.0' y2='207.0' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='28.0' y1='435.0' x2='48.0' y2='435.0' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='28.0' y1='663.0' x2='48.0' y2='663.0' stroke='#8ea0d6' stroke-width='2'/>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M28.0,875.0 L28.0,889.0 L200.0,889.0 L200.0,903.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='90.0' y='905.0' width='220.0' height='48.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='936.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Measurements</text>
+<text x='20.0' y='980' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>A plan: 13 of 13 group folders hold no data. Channel</text>
+<text x='20.0' y='999' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>14 (mutagenic) is not in the original figure.</text>
+</svg>

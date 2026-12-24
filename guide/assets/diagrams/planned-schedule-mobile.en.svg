@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 841" width="400" height="841" role="img" aria-labelledby="t d">
+<title id="t">Planned schedule, five quarters</title>
+<desc id="d">Redrawn schema, five quarters left to right: 2026 Q1: Mar: Protocol Finalization v8.3; 2026 Q2: Apr: Equipment Setup, May: Pilot Experiment, Jun: Main Experiment Start; 2026 Q3: Jul-Aug: Main Experiment, Sep: Growth Monitoring; 2026 Q4: Oct-Nov: Growth Monitoring, Dec: Data Analysis Start; 2027 Q1: Jan: Data Analysis, Feb-Mar: Publication. All of it is a plan.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='841' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>PLAN</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Planned schedule, five</text>
+<text x='20.0' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>quarters</text>
+<text x='20.0' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Redrawn from charts/mermaid/root_2.png;</text>
+<text x='20.0' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>same quarters and phases</text>
+<rect x='20.0' y='154.0' width='360.0' height='85.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='183.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q1</text>
+<text x='32.0' y='203.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Mar: Protocol Finalization v8.3</text>
+<path d='M38.0,213.3 L44.0,219.3 L38.0,225.3 L32.0,219.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='224.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,241.0 L200.0,261.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='263.0' width='360.0' height='125.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q2</text>
+<text x='32.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Apr: Equipment Setup</text>
+<text x='32.0' y='332.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>May: Pilot Experiment</text>
+<text x='32.0' y='352.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Jun: Main Experiment Start</text>
+<path d='M38.0,362.3 L44.0,368.3 L38.0,374.3 L32.0,368.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='373.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<path d='M200.0,390.0 L200.0,410.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='412.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q3</text>
+<text x='32.0' y='461.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Jul-Aug: Main Experiment</text>
+<text x='32.0' y='481.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Sep: Growth Monitoring</text>
+<path d='M38.0,491.3 L44.0,497.3 L38.0,503.3 L32.0,497.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<path d='M200.0,519.0 L200.0,539.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='541.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='570.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2026 Q4</text>
+<text x='32.0' y='590.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Oct-Nov: Growth Monitoring</text>
+<text x='32.0' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Dec: Data Analysis Start</text>
+<path d='M38.0,620.3 L44.0,626.3 L38.0,632.3 L32.0,626.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='631.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<path d='M200.0,648.0 L200.0,668.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='670.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2027 Q1</text>
+<text x='32.0' y='719.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Jan: Data Analysis</text>
+<text x='32.0' y='739.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Feb-Mar: Publication</text>
+<path d='M38.0,749.3 L44.0,755.3 L38.0,761.3 L32.0,755.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='760.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<text x='20.0' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>As drawn in the previous README; the repository</text>
+<text x='20.0' y='821' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>does not say whether the schedule was kept.</text>
+</svg>

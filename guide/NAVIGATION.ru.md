@@ -10,15 +10,15 @@
 
 ## Где что лежит
 
-| Нужно | Куда идти |
-|---|---|
-| Что за исследование и что в плане | [Исследование](STUDY.ru.md), [План](DESIGN.ru.md) |
-| Сырые наблюдения | `data/photos/` (<!--n:photos-->23<!--/n--> фото, `manifest.json`), `data/exp29-setup/` |
-| Что проанализировано | `reports/` (<!--n:reports_dated-->4<!--/n--> датированных анализа; пары EN и RU, кроме одного отчёта только на русском), `results/llm_blind/` |
-| Единственный протокол в виде файла | `protocols/2026-06-29_exp29-irradiated-germination.md` (только на русском) |
-| Код | `scripts/llm_analysis/run_blind_panel.py` и папки `scripts/` внутри отчётов (<!--n:analysis_scripts-->10<!--/n--> файлов Python всего) |
-| Диаграммы плана | `charts/mermaid/root_1.png` — `root_3.png` |
-| Прежний README | `archive/README_2026-11-19_pre-showcase.md` |
+**Нужно · Куда идти**
+
+- Что за исследование и что в плане · [Исследование](STUDY.ru.md), [План](DESIGN.ru.md)
+- Сырые наблюдения · `data/photos/` (<!--n:photos-->23<!--/n--> фото, `manifest.json`), `data/exp29-setup/`
+- Что проанализировано · `reports/` (<!--n:reports_dated-->4<!--/n--> датированных анализа; пары EN и RU, кроме одного отчёта только на русском), `results/llm_blind/`
+- Единственный протокол в виде файла · `protocols/2026-06-29_exp29-irradiated-germination.md` (только на русском)
+- Код · `scripts/llm_analysis/run_blind_panel.py` и папки `scripts/` внутри отчётов (<!--n:analysis_scripts-->10<!--/n--> файлов Python всего)
+- Диаграммы плана · `charts/mermaid/root_1.png` — `root_3.png`
+- Прежний README · `archive/README_2026-11-19_pre-showcase.md`
 
 ## Структура данных
 

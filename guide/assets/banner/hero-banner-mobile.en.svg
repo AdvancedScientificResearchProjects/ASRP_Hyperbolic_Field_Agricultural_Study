@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 669" width="400" height="669" role="img" aria-labelledby="t d">
+<title id="t">Hyperbolic Field on Plants</title>
+<desc id="d">Generated illustration, not a screenshot. A grid of the 13 planned RCT groups (control and three channels by four modes), every cell drawn empty because 13 of 13 data bins hold no photo; the title; three figures computed from the repository: 13 groups planned with 13 empty, 23 pilot photos, 10 blind-model runs on one frame.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='669' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>AGRICULTURAL STUDY</text>
+<text x='20.0' y='102' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='34' fill='#e6ecff' text-anchor='start' font-weight='800'>Hyperbolic Field</text>
+<text x='20.0' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='34' fill='#e6ecff' text-anchor='start' font-weight='800'>on Plants</text>
+<text x='20.0' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>A 13-group trial is planned in full;</text>
+<text x='20.0' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>so far only a pilot layer exists</text>
+<text x='20.0' y='224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700' letter-spacing='2'>NO RCT RESULTS YET</text>
+<rect x='20' y='240' width='136' height='36' rx='8' fill='none' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='88.0' y='263' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>control</text>
+<rect x='20' y='290' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='290' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='290' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='290' width='64' height='36' rx='8' fill='none' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch17</text>
+<rect x='20' y='334' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='334' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='334' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='334' width='64' height='36' rx='8' fill='none' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch19</text>
+<rect x='20' y='378' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='92' y='378' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='164' y='378' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<rect x='236' y='378' width='64' height='36' rx='8' fill='none' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='5 5'/>
+<text x='312' y='402' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700'>ch21</text>
+<text x='20.0' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#ffa657' text-anchor='start' font-weight='800'>0 / 13</text>
+<text x='136' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>groups with data</text>
+<rect x='20' y='484.0' width='320.7' height='36' rx='18' fill='#0b1430' stroke='#ffa657'/>
+<text x='180.3' y='507.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>13 groups planned, 13 without data</text>
+<rect x='20' y='530.0' width='153.1' height='36' rx='18' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='96.6' y='553.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>23 pilot photos</text>
+<rect x='20' y='576.0' width='204.8' height='36' rx='18' fill='#0b1430' stroke='#34d399'/>
+<text x='122.4' y='599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>10 runs on one frame</text>
+<text x='20.0' y='649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>grid = the planned groups; every cell is still empty</text>
+</svg>

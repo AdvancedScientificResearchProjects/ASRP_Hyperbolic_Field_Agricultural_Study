@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 699" width="400" height="699" role="img" aria-labelledby="t d">
+<title id="t">The planned 13 groups: all bins empty</title>
+<desc id="d">A table of the 13 planned groups of protocol v8.3: one control group, and channels 17, 19 and 21 each in four modes, direct, water, crystal and combined. Every cell reads zero photos, 13 of 13 bins are empty placeholders. On the right the design factors: 6 crops, 8 substrates, 200 seeds per group and crop, 15,600 seeds in total, a design number and not an executed trial. Channel 14, mutagenesis, is a separate hypothesis without a group.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='699' rx='18' fill='url(#bg)'/>
+
+<text x='20.0' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>DESIGN</text>
+<text x='20.0' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>The planned 13 groups: all</text>
+<text x='20.0' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>bins empty</text>
+<text x='20.0' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Protocol v8.3 layout (data/ bins); photos are not</text>
+<text x='20.0' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>attributed to groups</text>
+<rect x='64.0' y='154.0' width='156.0' height='55.0' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='142.0' y='178.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>control</text>
+<text x='142.0' y='198.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<text x='102.0' y='233' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='700'>direct</text>
+<text x='182.0' y='233' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='700'>water</text>
+<text x='262.0' y='233' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='700'>crystal</text>
+<text x='342.0' y='233' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='700'>combined</text>
+<text x='20' y='270.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>ch17</text>
+<rect x='64.0' y='243.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='102.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='144.0' y='243.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='182.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='224.0' y='243.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='262.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='304.0' y='243.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='342.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<text x='20' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>ch19</text>
+<rect x='64.0' y='289.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='102.0' y='315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='144.0' y='289.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='182.0' y='315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='224.0' y='289.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='262.0' y='315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='304.0' y='289.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='342.0' y='315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<text x='20' y='362.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>ch21</text>
+<rect x='64.0' y='335.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='102.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='144.0' y='335.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='182.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='224.0' y='335.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='262.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='304.0' y='335.0' width='76.0' height='40.0' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='342.0' y='361.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 photos</text>
+<rect x='20.0' y='393.0' width='360.0' height='125.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Design factors</text>
+<text x='32.0' y='442.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>6 crops · 8 substrates</text>
+<text x='32.0' y='462.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>200 seeds per group and crop</text>
+<text x='32.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>13 x 200 x 6 = 15,600 seeds</text>
+<path d='M38.0,492.3 L44.0,498.3 L38.0,504.3 L32.0,498.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>DESIGN NUMBER, NOT A TRIAL</text>
+<rect x='20.0' y='528.0' width='360.0' height='105.0' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='32.0' y='557.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Channel 14 (mutagenesis)</text>
+<text x='32.0' y='577.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>a separate hypothesis, no group, no data</text>
+<text x='32.0' y='597.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>combinations 14, 14+17, 14+19</text>
+<path d='M38.0,607.3 L44.0,613.3 L38.0,619.3 L32.0,613.3 Z' fill='none' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='50.0' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>HYPOTHESIS ONLY</text>
+<text x='20.0' y='660' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Two photos are tagged ch17 in the manifest free</text>
+<text x='20.0' y='679' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>text only; no photo sits in any bin.</text>
+</svg>
