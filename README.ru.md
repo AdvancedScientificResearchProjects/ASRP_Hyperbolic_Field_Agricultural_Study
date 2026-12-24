@@ -1,7 +1,7 @@
 **[English](README.md) | Русский**
 
 > **Новое · 28.11.2026:** <!-- claim:s-agricultural-new-ch17-seedlings-report -->[Сеянцы Валерии — CH17, кристаллы и катушки](studies/2026-11-28-channel17/README.md)<!-- /claim:s-agricultural-new-ch17-seedlings-report --> · [27 кадров видео](studies/2026-11-28-channel17/GALLERY.md) · [Разбор опубликованной статьи](studies/2026-11-28-channel17/ARTICLE_REVIEW.ru.md) · [Журнал исследований](studies/README.md).
-> Предварительное наблюдение, не подтверждение эффекта; агентная проверка частично заблокирована.<!-- /claim:s-agricultural-new-observation-not-efficacy --> <!-- claim:s-agricultural-new-media-separate-from-23 -->Новые 2 фото и 1 видео учитываются отдельно от исторических 23 фото ниже.<!-- /claim:s-agricultural-new-media-separate-from-23 -->
+> Предварительное наблюдение, не подтверждение эффекта; проверка иерархией агентов частично заблокирована аутентификацией провайдера.<!-- /claim:s-agricultural-new-observation-not-efficacy --> <!-- claim:s-agricultural-new-media-separate-from-23 -->Новые 2 фото и 1 видео учитываются отдельно от исторических 23 фото ниже.<!-- /claim:s-agricultural-new-media-separate-from-23 -->
 
 <div align="center">
 
@@ -159,7 +159,7 @@
 
 - Существует только **одна маркированная в кадре пара**: рукописное сравнение *облучённые* vs *контроль* (горох/микрозелень) от 04.06.2026 (один повтор, канал не указан).<!-- /claim:f-ecosystem-open-photos-percipient-photo-only-inframe-labels-pea-pair --> <!-- claim:f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound -->В контрольном кадре на лотке микрозелени **обильная белая плесень — неконтролируемый конфаундер**, а не эффект обработки.<!-- /claim:f-ecosystem-open-photos-percipient-photo-control-frame-mould-confound -->
 - Ещё две фотографии микрозелени от 10.06.2026 помечены `irradiated-ch17` **только в свободном тексте манифеста** (нет метки в кадре, нет парного контроля).<!-- /claim:f-ecosystem-open-photos-percipient-photo-ch17-label-free-text-only -->
-- **Для CH19 и CH21 фотографий ноль.** <!-- claim:f-microscopy-exp29-data-layout-13-bins -->Все <!--n:rct_bins-->13<!--/n--> корзин RCT (`control` + `ch17/ch19/ch21 × direct/water/crystal/combined`) — пустые плейсхолдеры, ожидающие атрибуции руководителя.<!-- /claim:f-microscopy-exp29-data-layout-13-bins -->
+- **Для CH19 и CH21 фотографий ноль.** <!-- claim:f-microscopy-exp29-data-layout-13-bins -->Все <!--n:rct_bins-->13<!--/n--> корзин RCT (`control` + `ch17/ch19/ch21 × direct/water/crystal/combined`) — пустые плейсхолдеры, ожидающие атрибуции исследователя.<!-- /claim:f-microscopy-exp29-data-layout-13-bins -->
 
 > **Оговорка:** <!-- claim:f-readme-plan-evidence-pilot-data-no-effect-support -->ничто в текущих данных не подтверждает какое-либо утверждение о размере эффекта, проценте всхожести, дозозависимости или специфике канала.<!-- /claim:f-readme-plan-evidence-pilot-data-no-effect-support --> См. [`data/README.md`](data/README.md) — чего хаб данных НЕ утверждает, и [`data/photos/README.md`](data/photos/README.md) — поэлементный список.
 <!-- /excerpt -->
