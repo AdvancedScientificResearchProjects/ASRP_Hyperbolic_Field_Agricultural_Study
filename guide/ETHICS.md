@@ -27,7 +27,7 @@ The repository does not say which of its folders sits on which level; that mappi
 
 - **Patent:** the only patent link is application KZ 2025/1095.1 (FBHFS), an **application, not a granted patent**; this study asserts no separate IP claim (see [ecosystem page](ECOSYSTEM.md#patent-connection)).
 - **Applicants:** not named in this repository. No page here says the company holds a patent.
-- **Publications:** the repository cites none and its own reports are internal and preliminary.
+- **Publications:** the reports in this repository are internal and preliminary. ASRP's own journal published a combined report that also covers plants ([10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)); publication does not make these results confirmatory.
 
 ## Open items for the owner (the repository is public)
 
