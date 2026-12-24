@@ -553,17 +553,18 @@ statements:
   - rel: relies_on
     target: 'hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:5eeed96d08b66a12c45ef205729b20c6b93a33354406f4b4b0bb0052ec7cba41', ru: 'h1:938160e1c95d70cbc4d7668b25cc16a7fea73ce6b49ccc10ad2cdd6e1b294641'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: runs not independent, p-value descriptive only."
   - rel: relies_on
     target: 'hyperbolic-agricultural:f-radish-blind-llm-single-model-family'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2a534a7f404fbe560fccd75903ef705f70339b39a2b46d389f0a26baf3924adb', ru: 'h1:c52a5759b1bd93c969ec7399f944ced30b68c90e227c8c627f783cd0279de5b8'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: one model family, runs measure consistency."
   - rel: relies_on
     target: 'hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication'
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:40c1ee5bd46e57df23dd7a6ebefd5a554d3907525d6ab722f56b6af7661a3e33', ru: 'h1:25b3ba64be94b1e20a6052ccf67c915f8e08f8d6f7d3df3ae29553198d29df40'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: one frame."
 - id: s-agricultural-blind-plant-protocol-key
   at: guide/PILOT.md
   kind: claim
