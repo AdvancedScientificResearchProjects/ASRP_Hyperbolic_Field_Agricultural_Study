@@ -21,7 +21,7 @@ In each, the light and the dark theme.
 
 ## What to open
 
-1. The root [`README.md`](../README.md): the banner and four figures.
+1. The root [`README.md`](../README.md): the banner and five figures.
 2. [The plan](DESIGN.md): three figures in a row.
 3. [Evidence](EVIDENCE.md): the claimed-versus-shown figure and the former wide table, now a list.
 4. [IP, team and ecosystem](ECOSYSTEM.md): two figures, the team list and narrower tables.

@@ -10,7 +10,7 @@
 
 ## What needs the owner or the researcher
 
-These are gaps and inconsistencies found while restructuring. Source files were **not** changed to fix them.
+These are gaps and inconsistencies found while restructuring. Source files were **not** changed to fix them. `README.md:N` below means a line of the earlier README, kept as [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md).
 
 1. **The protocol text is not here.** Protocol v8.3 is called complete, but its text is not in the repository (only the exp29 protocol is). The goal ranges and the <!--n:seeds_total-->15,600<!--/n-->-seed design cannot be traced to it. (`README.md:58`)
 2. **Status header lags the work.** The previous README is dated July 2026 and reads "Protocol Complete, Equipment Setup Pending", while exp29, the microscopy reports and the radish panel are already in the repository; the emitter hardware is not described anywhere. (`README.md:362`)
@@ -22,7 +22,7 @@ These are gaps and inconsistencies found while restructuring. Source files were 
 8. **Patent status.** The previous README says "substantive examination"; the repository has no independent confirmation, and it names no applicants (see [IP, team and ecosystem](ECOSYSTEM.md#patent-connection)). (`README.md:241`)
 9. **Hot-linked diagrams.** <!-- claim:s-agricultural-hotlinked-old-diagrams -->The old front page loaded its three diagrams from an older public repository name<!-- /claim:s-agricultural-hotlinked-old-diagrams -->; the showcase points to the committed files instead. (`README.md:129`)
 10. **Which folders are on which security level.** The 4-level classification is stated, but no folder is assigned a level. (`README.md:303`)
-11. **Planned versus real schedule.** Phase issues #4 to #8 are open with Q2-Q3 2026 due dates and the plan diagram expects the main experiment to start in June 2026; <!-- claim:f-ecosystem-open-photos-percipient-no-main-experiment-recorded -->the repository records no main experiment<!-- /claim:f-ecosystem-open-photos-percipient-no-main-experiment-recorded -->. (`README.md:100`)
+11. **Planned versus real schedule.** Phase issues #4 to #8 are open with Q2-Q3 2026 due dates and the plan diagram expects the main experiment to start in June 2026; <!-- claim:f-ecosystem-open-photos-percipient-no-main-experiment-recorded -->the repository records no main experiment<!-- /claim:f-ecosystem-open-photos-percipient-no-main-experiment-recorded -->. (`README.md:100`, `README.md:279`)
 12. **Percipient layer.** <!-- claim:f-ecosystem-open-photos-percipient-percipient-consent-not-recorded -->Whether participants consented to being referred to in this (public) repository is not recorded here<!-- /claim:f-ecosystem-open-photos-percipient-percipient-consent-not-recorded -->; the files are not described on these pages. (`reports/percipient_reports/`)
 13. **GitHub issues.** The issue table was copied from the previous README; the issues were not re-read.
 

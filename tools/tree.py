@@ -36,6 +36,12 @@ SPEC = [
         ("reports/2026-07-03_pattern-embedding-analysis/", "{frames_total} frames: embeddings, nuclei, patterns", "{frames_total} кадра: эмбеддинги, ядра, паттерны"),
         ("reports/percipient_reports/", "subjective percipient layer (participant folders not described)", "субъективный перципиентный слой (папки участников не описаны)"),
     ]),
+    ("studies/", "studies after the pilots, one dated folder each", "исследования после пилотов, по папке на дату"),
+    ("5213442487886753112.jpg", "copy of a photo kept in studies/2026-11-28-channel17/originals", "копия фото из studies/2026-11-28-channel17/originals"),
+    ("5213442487886753113.jpg", "copy of a photo from the same folder", "копия фото из той же папки"),
+    ("-1995808606098125509.mp4", "copy of the video from the same folder", "копия видео из той же папки"),
+    ("knowledge/", "sources, findings and argument records for checking", "записи источников, выводов и доводов для проверки"),
+    ("CITATION.cff", "how to cite this repository", "как ссылаться на репозиторий"),
     ("results/", "llm_blind: {llm_runs} runs and their key", "llm_blind: {llm_runs} прогонов и ключ"),
     ("scripts/", "llm_analysis: the blind-panel script", "llm_analysis: скрипт слепой панели"),
 ]

@@ -264,6 +264,12 @@ ASRP_Hyperbolic_Field_Agricultural_Study/
 │   ├── 2026-07-02_microscopy-cell-structure/   # microscopy pilot, colour and cell shape
 │   ├── 2026-07-03_pattern-embedding-analysis/  # 52 frames: embeddings, nuclei, patterns
 │   └── percipient_reports/                     # subjective percipient layer (participant folders not described)
+├── studies/                                    # studies after the pilots, one dated folder each
+├── 5213442487886753112.jpg                     # copy of a photo kept in studies/2026-11-28-channel17/originals
+├── 5213442487886753113.jpg                     # copy of a photo from the same folder
+├── -1995808606098125509.mp4                    # copy of the video from the same folder
+├── knowledge/                                  # sources, findings and argument records for checking
+├── CITATION.cff                                # how to cite this repository
 ├── results/                                    # llm_blind: 10 runs and their key
 └── scripts/                                    # llm_analysis: the blind-panel script
 ```

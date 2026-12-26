@@ -87,9 +87,9 @@
 | Репозиторий | Направление · Ссылка |
 |---|---|
 | **Hyperbolic Field Blood Plasma Study** | Свёртываемость плазмы · [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Взаимодействие кристалл-человек · [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
+| **Hyperbolic Field DAAT Crystal Study** | Взаимодействие кристалл-человек · ещё не опубликовано, открытой страницы нет |
 | **Hyperbolic Field Saccharomyces Study** | Ферментация дрожжей · [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Искусство и сознание · [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| **ASRP.art** | Искусство и сознание · ещё не опубликовано, открытой страницы нет |
 | **UAP Reverse Engineering** | Анализ НЛО · [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
 | **PLFM RADAR** | Фазированная антенная решётка · [Просмотр](https://github.com/AdvancedScientificResearchProjects/PLFM_RADAR) |
 

@@ -40,7 +40,7 @@
 
 ## Коротко
 
-- **Что это.** <!-- claim:s-agricultural-design-definition -->Дизайн запланированного рандомизированного испытания влияния гиперболических полей на прорастание семян и рост растений<!-- /claim:s-agricultural-design-definition --> (<!--n:rct_bins-->13<!--/n--> групп, <!--n:crops-->6<!--/n--> культур, <!--n:substrates-->8<!--/n--> субстратов, <!--n:seeds_total-->15,600<!--/n--> семян, протокол <!--n:protocol_version-->v8.3<!--/n-->) плюс небольшой пилотный слой.
+- **Что это.** <!-- claim:s-agricultural-design-definition -->Дизайн запланированного рандомизированного испытания влияния гиперболических полей на прорастание семян и рост растений<!-- /claim:s-agricultural-design-definition --> (<!--n:rct_bins-->13<!--/n--> групп, <!--n:crops-->6<!--/n--> культур, <!--n:substrates-->8<!--/n--> субстратов, <!--n:seeds_total_ru-->15 600<!--/n--> семян, протокол <!--n:protocol_version-->v8.3<!--/n-->) плюс небольшой пилотный слой.
 - **Что показано.** Ничего, что решает вопрос. <!-- claim:s-agricultural-bins-empty-pilot-inventory --><!--n:rct_bins_empty-->13<!--/n--> из <!--n:rct_bins-->13<!--/n--> корзин данных пусты; есть <!--n:photos-->23<!--/n--> фото лотков, один заложенный эксперимент прорастания (exp29) без результата<!-- /claim:s-agricultural-bins-empty-pilot-inventory -->, <!-- claim:s-agricultural-radish-ten-of-ten -->слепое сравнение моделей на одном кадре (<!--n:llm_correct-->10<!--/n--> из <!--n:llm_runs-->10<!--/n--> прогонов выбрали обработанную сторону, пиксельные метрики не согласились)<!-- /claim:s-agricultural-radish-ten-of-ten --> и два микроскопических анализа.
 - **Что не установлено.** Любой эффект на всхожесть, рост, урожай, выживаемость в реголите или воду.<!-- /claim:s-agricultural-no-effect-established --> Сами отчёты называют свои сигналы предварительными: <!-- claim:f-pattern-embedding-conclusion-distinguishable-not-causal -->классификатор паттернов на <!--n:frames_total-->52<!--/n--> кадрах «надёжно различает на уровне кадров, но это не доказательство эффекта обработки»<!-- /claim:f-pattern-embedding-conclusion-distinguishable-not-causal -->.
 - **ИС.** Исследование опирается на технологию эмиттера, описанную в <!-- claim:s-agricultural-ip-application-not-granted -->патентной заявке KZ 2025/1095.1, **заявке, а не выданном патенте**, и не заявляет отдельных прав на ИС.<!-- /claim:s-agricultural-ip-application-not-granted -->
@@ -94,7 +94,7 @@
 | **Группы обработки** | <!-- claim:f-readme-plan-evidence-groups-13 --><!--n:rct_bins-->13<!--/n--> (1 контроль + 12 обработка)<!-- /claim:f-readme-plan-evidence-groups-13 --> |
 | <!-- claim:s-agricultural-crops-6 -->**Культуры**<!-- /claim:s-agricultural-crops-6 --> | <!--n:crops-->6<!--/n--> |
 | **Семян на группу** | <!-- claim:f-readme-plan-evidence-seeds-200-per-group-crop --><!--n:seeds_per_group-->200<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-200-per-group-crop --> |
-| **Всего семян** | <!-- claim:f-readme-plan-evidence-seeds-total-15600 --><!--n:seeds_total-->15,600<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-total-15600 --> |
+| **Всего семян** | <!-- claim:f-readme-plan-evidence-seeds-total-15600 --><!--n:seeds_total_ru-->15 600<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-total-15600 --> |
 | **Субстраты** | <!-- claim:f-readme-plan-evidence-substrates-8 --><!--n:substrates-->8<!--/n--> (включая симулянты марсианского/лунного реголита)<!-- /claim:f-readme-plan-evidence-substrates-8 --> |
 | **Каналы** | <!-- claim:s-agricultural-channels-17-19-21-14 -->17, 19, 21 (+ канал 14 мутагенный)<!-- /claim:s-agricultural-channels-17-19-21-14 --> |
 | **Патент** | KZ 2025/1095.1 (заявка, а не выданный патент) |
@@ -122,16 +122,16 @@
 
 <!-- excerpt DESIGN 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/design-matrix.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/design-matrix-mobile.ru.svg"><img src="guide/assets/diagrams/design-matrix.ru.svg" width="100%" alt="Сетка 13 запланированных групп: контроль и каналы 17, 19, 21 по четыре режима, в каждой ячейке ноль фото; справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, 15,600 семян, и канал 14 как отдельная гипотеза"></picture></a>
+<a href="guide/assets/diagrams/design-matrix.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/design-matrix-mobile.ru.svg"><img src="guide/assets/diagrams/design-matrix.ru.svg" width="100%" alt="Сетка 13 запланированных групп: контроль и каналы 17, 19, 21 по четыре режима, в каждой ячейке ноль фото; справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, 15 600 семян, и канал 14 как отдельная гипотеза"></picture></a>
 
 <details><summary>Описание рисунка</summary>
 
-Таблица 13 запланированных групп протокола v8.3: одна контрольная группа и каналы 17, 19 и 21 в четырёх режимах каждый: прямой, вода, кристалл, комбинированный. В каждой ячейке ноль фото, 13 из 13 корзин пустые плейсхолдеры. Справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, всего 15,600 семян, это число дизайна, а не выполненное испытание. Канал 14, мутагенез, это отдельная гипотеза без группы.
+Таблица 13 запланированных групп протокола v8.3: одна контрольная группа и каналы 17, 19 и 21 в четырёх режимах каждый: прямой, вода, кристалл, комбинированный. В каждой ячейке ноль фото, 13 из 13 корзин пустые плейсхолдеры. Справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, всего 15 600 семян, это число дизайна, а не выполненное испытание. Канал 14, мутагенез, это отдельная гипотеза без группы.
 
 </details>
 </div>
 
-В плане <!--n:rct_bins-->13<!--/n--> групп: один контроль и каналы 17, 19 и 21, каждый в четырёх режимах (**прямое** воздействие, **вода**, **кристалл**, **комбинированный**).<!-- /claim:f-readme-plan-evidence-groups-13 --> При <!--n:crops-->6<!--/n--> культурах, <!--n:substrates-->8<!--/n--> субстратах и <!--n:seeds_per_group-->200<!--/n--> семенах на группу и культуру дизайн насчитывает **<!--n:seeds_total-->15,600<!--/n-->** семян. <!-- claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing -->Текста протокола v8.3 **в репозитории нет**; план известен по прежнему README и раскладке данных.<!-- /claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing --> Всё ниже — план; папки `data/<канал>-<режим>/` существуют как <!--n:rct_bins_empty-->13<!--/n--> пустых плейсхолдеров.
+В плане <!--n:rct_bins-->13<!--/n--> групп: один контроль и каналы 17, 19 и 21, каждый в четырёх режимах (**прямое** воздействие, **вода**, **кристалл**, **комбинированный**).<!-- /claim:f-readme-plan-evidence-groups-13 --> При <!--n:crops-->6<!--/n--> культурах, <!--n:substrates-->8<!--/n--> субстратах и <!--n:seeds_per_group-->200<!--/n--> семенах на группу и культуру дизайн насчитывает **<!--n:seeds_total_ru-->15 600<!--/n-->** семян. <!-- claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing -->Текста протокола v8.3 **в репозитории нет**; план известен по прежнему README и раскладке данных.<!-- /claim:f-ecosystem-open-photos-percipient-protocol-v83-text-missing --> Всё ниже — план; папки `data/<канал>-<режим>/` существуют как <!--n:rct_bins_empty-->13<!--/n--> пустых плейсхолдеров.
 <!-- /excerpt -->
 
 Полная страница: [План](guide/DESIGN.ru.md)
@@ -256,6 +256,12 @@ ASRP_Hyperbolic_Field_Agricultural_Study/
 │   ├── 2026-07-02_microscopy-cell-structure/   # микроскопия, пилот: цвет и форма клеток
 │   ├── 2026-07-03_pattern-embedding-analysis/  # 52 кадра: эмбеддинги, ядра, паттерны
 │   └── percipient_reports/                     # субъективный перципиентный слой (папки участников не описаны)
+├── studies/                                    # исследования после пилотов, по папке на дату
+├── 5213442487886753112.jpg                     # копия фото из studies/2026-11-28-channel17/originals
+├── 5213442487886753113.jpg                     # копия фото из той же папки
+├── -1995808606098125509.mp4                    # копия видео из той же папки
+├── knowledge/                                  # записи источников, выводов и доводов для проверки
+├── CITATION.cff                                # как ссылаться на репозиторий
 ├── results/                                    # llm_blind: 10 прогонов и ключ
 └── scripts/                                    # llm_analysis: скрипт слепой панели
 ```

@@ -24,7 +24,7 @@ Eight rows: topic, what the plan or a report claims, what the files show, and a 
 
 ## What the files show
 
-Status words: **documented** = a statement the repository's own files support (often a limit, since the data is thin); **claimed** = stated but not shown; **not yet done** = planned or begun, with no result in the repository. Sources are `path:line`.
+Status words: **documented** = a statement the repository's own files support (often a limit, since the data is thin); **claimed** = stated but not shown; **not yet done** = planned or begun, with no result in the repository. Sources are `path:line`; `README.md:N` means a line of the earlier README, kept as [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md).
 
 **Status · Statement · Source**
 
@@ -54,7 +54,7 @@ Status words: **documented** = a statement the repository's own files support (o
 - claimed · <!-- claim:p-percipient -->Percipient impressions on plant trays: subjective, n=3, post-hoc codes; hypothesis generation only<!-- /claim:p-percipient --> · `reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:5`
 - claimed · <!-- claim:f-ecosystem-open-photos-percipient-percipient-fractal-sessions-led-not-blind -->Fractal "censor" sessions were not blind; the summary rates them as suggestion with zero evidential value<!-- /claim:f-ecosystem-open-photos-percipient-percipient-fractal-sessions-led-not-blind --> · `reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:49`
 - not yet done · Exp29 was laid down on 2026-06-29; its growth-stage result is expected, not present · `protocols/2026-06-29_exp29-irradiated-germination.md:4`
-- not yet done · The ~7-month schedule is planned; issues #4 to #8 are still open · `README.md:100`
+- not yet done · The ~7-month schedule is planned; issues #4 to #8 are still open · `README.md:100`, `README.md:279`
 - not yet done · Cross-model, replicated, fixed-geometry imaging and independent morphometry for the radish pilot · `reports/2026-06-16_llm-blind-photo/report_en.md:119`
 - not yet done · Urgent analysis and blind channel prediction of the 2026-07-08 batch · `data/incoming/2026-07-08_earlier-samples/MANIFEST.md:47`
 - not yet done · A blind plant protocol with percipients was being designed on 2026-07-07; the key holds <!--n:plant_key_rows-->6<!--/n--> frames and no results · `reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:8`
