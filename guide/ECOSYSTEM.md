@@ -87,9 +87,9 @@ External programmes named in the previous README as context only; the study has 
 | Repository | Direction · Link |
 |---|---|
 | **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation · [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction · [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
+| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction · not yet published, no public page |
 | **Hyperbolic Field Saccharomyces Study** | Yeast fermentation · [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) |
-| **ASRP.art** | Art & consciousness · [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| **ASRP.art** | Art & consciousness · not yet published, no public page |
 | **UAP Reverse Engineering** | UAP analysis · [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
 | **PLFM RADAR** | Phased array radar · [View](https://github.com/AdvancedScientificResearchProjects/PLFM_RADAR) |
 

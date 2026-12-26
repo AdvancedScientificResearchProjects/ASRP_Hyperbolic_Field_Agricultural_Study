@@ -73,6 +73,7 @@ def facts():
     f["goals"] = str(len(re.findall(r"^\| \*\*G\d\*\*", arch, re.M)))
     f["seeds_per_group"] = must(r"\*\*Seeds per Group[^|]*\| (\d+)", arch, "seeds per group").group(1)
     f["seeds_total"] = must(r"\*\*Total Seeds[^|]*\| ([\d,]+)", arch, "total seeds").group(1)
+    f["seeds_total_ru"] = f["seeds_total"].replace(",", "\u00a0")   # in Russian a comma is the decimal sign
     if int(f["seeds_total"].replace(",", "")) != int(f["rct_bins"]) * int(f["seeds_per_group"]) * int(f["crops"]):
         raise SystemExit("facts.py: seeds total no longer equals groups x seeds x crops")
     f["protocol_version"] = must(r"\*\*Protocol Version[^|]*\| (v[\d.]+)", arch, "protocol version").group(1)

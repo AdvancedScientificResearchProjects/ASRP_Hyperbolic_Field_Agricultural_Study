@@ -32,7 +32,7 @@
 | **Группы обработки** | <!-- claim:f-readme-plan-evidence-groups-13 --><!--n:rct_bins-->13<!--/n--> (1 контроль + 12 обработка)<!-- /claim:f-readme-plan-evidence-groups-13 --> |
 | <!-- claim:s-agricultural-crops-6 -->**Культуры**<!-- /claim:s-agricultural-crops-6 --> | <!--n:crops-->6<!--/n--> |
 | **Семян на группу** | <!-- claim:f-readme-plan-evidence-seeds-200-per-group-crop --><!--n:seeds_per_group-->200<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-200-per-group-crop --> |
-| **Всего семян** | <!-- claim:f-readme-plan-evidence-seeds-total-15600 --><!--n:seeds_total-->15,600<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-total-15600 --> |
+| **Всего семян** | <!-- claim:f-readme-plan-evidence-seeds-total-15600 --><!--n:seeds_total_ru-->15 600<!--/n--><!-- /claim:f-readme-plan-evidence-seeds-total-15600 --> |
 | **Субстраты** | <!-- claim:f-readme-plan-evidence-substrates-8 --><!--n:substrates-->8<!--/n--> (включая симулянты марсианского/лунного реголита)<!-- /claim:f-readme-plan-evidence-substrates-8 --> |
 | **Каналы** | <!-- claim:s-agricultural-channels-17-19-21-14 -->17, 19, 21 (+ канал 14 мутагенный)<!-- /claim:s-agricultural-channels-17-19-21-14 --> |
 | **Патент** | KZ 2025/1095.1 (заявка, а не выданный патент) |

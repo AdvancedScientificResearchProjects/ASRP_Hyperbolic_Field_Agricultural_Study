@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" role="img" aria-labelledby="t d">
 <title id="t">Запланированные 13 групп: все корзины пусты</title>
-<desc id="d">Таблица 13 запланированных групп протокола v8.3: одна контрольная группа и каналы 17, 19 и 21 в четырёх режимах каждый: прямой, вода, кристалл, комбинированный. В каждой ячейке ноль фото, 13 из 13 корзин пустые плейсхолдеры. Справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, всего 15,600 семян, это число дизайна, а не выполненное испытание. Канал 14, мутагенез, это отдельная гипотеза без группы.</desc>
+<desc id="d">Таблица 13 запланированных групп протокола v8.3: одна контрольная группа и каналы 17, 19 и 21 в четырёх режимах каждый: прямой, вода, кристалл, комбинированный. В каждой ячейке ноль фото, 13 из 13 корзин пустые плейсхолдеры. Справа факторы дизайна: 6 культур, 8 субстратов, 200 семян на группу и культуру, всего 15 600 семян, это число дизайна, а не выполненное испытание. Канал 14, мутагенез, это отдельная гипотеза без группы.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1100' height='500' rx='18' fill='url(#bg)'/>
 
@@ -45,7 +45,7 @@
 <text x='636' y='135.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Факторы дизайна</text>
 <text x='636' y='155.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>6 культур · 8 субстратов</text>
 <text x='636' y='175.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>200 семян на группу и культуру</text>
-<text x='636' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>13 x 200 x 6 = 15,600 семян</text>
+<text x='636' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>13 x 200 x 6 = 15 600 семян</text>
 <text x='636' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>◇ ЧИСЛО ДИЗАЙНА, НЕ ИСПЫТАНИЕ</text>
 <rect x='622' y='302' width='454' height='170' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
 <text x='636' y='333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Канал 14 (мутагенез)</text>
